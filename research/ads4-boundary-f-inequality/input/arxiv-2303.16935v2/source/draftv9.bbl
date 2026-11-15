@@ -1,0 +1,285 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{affleck1991universal}
+I.~Affleck and A.~W. Ludwig, ``Universal noninteger ‘‘ground-state
+  degeneracy’’in critical quantum systems,'' {\em Physical Review Letters}
+  {\bfseries 67} no.~2, (1991) 161.
+
+\bibitem{friedan2004boundary}
+D.~Friedan and A.~Konechny, ``Boundary entropy of one-dimensional quantum
+  systems at low temperature,'' {\em Physical review letters} {\bfseries 93}
+  no.~3, (2004) 030402.
+
+\bibitem{Zamolodchikov:1986gt}
+A.~B. Zamolodchikov, ``{Irreversibility of the Flux of the Renormalization
+  Group in a 2D Field Theory},'' {\em JETP Lett.} {\bfseries 43} (1986)
+  730--732.
+[Pisma Zh. Eksp. Teor. Fiz.43,565(1986)].
+%%CITATION = JTPLA,43,730;%%.
+
+\bibitem{Cardy:1988cwa}
+J.~L. Cardy, ``{Is There a c Theorem in Four-Dimensions?},''
+\href{http://dx.doi.org/10.1016/0370-2693(88)90054-8}{{\em Phys. Lett.}
+  {\bfseries B215} (1988) 749--752}.
+%%CITATION = PHLTA,B215,749;%%.
+
+\bibitem{holzhey1994geometric}
+C.~Holzhey, F.~Larsen, and F.~Wilczek, ``Geometric and renormalized entropy in
+  conformal field theory,'' {\em Nuclear physics b} {\bfseries 424} no.~3,
+  (1994) 443--467.
+
+\bibitem{solodukhin2008entanglement}
+S.~N. Solodukhin, ``Entanglement entropy, conformal invariance and extrinsic
+  geometry,'' {\em Physics Letters B} {\bfseries 665} no.~4, (2008) 305--309.
+
+\bibitem{casini2011towards}
+H.~Casini, M.~Huerta, and R.~C. Myers, ``Towards a derivation of holographic
+  entanglement entropy,'' {\em Journal of High Energy Physics} {\bfseries 2011}
+  no.~5, (2011) 1--41.
+
+\bibitem{Myers:2010xs}
+R.~C. Myers and A.~Sinha, ``{Seeing a c-theorem with holography},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.82.046006}{{\em Phys. Rev.}
+  {\bfseries D82} (2010) 046006},
+\href{http://arxiv.org/abs/1006.1263}{{\ttfamily arXiv:1006.1263 [hep-th]}}.
+%%CITATION = ARXIV:1006.1263;%%.
+
+\bibitem{Jafferis:2011zi}
+D.~L. Jafferis, I.~R. Klebanov, S.~S. Pufu, and B.~R. Safdi, ``{Towards the
+  F-Theorem: N=2 Field Theories on the Three-Sphere},''
+  \href{http://dx.doi.org/10.1007/JHEP06(2011)102}{{\em JHEP} {\bfseries 06}
+  (2011) 102},
+\href{http://arxiv.org/abs/1103.1181}{{\ttfamily arXiv:1103.1181 [hep-th]}}.
+%%CITATION = ARXIV:1103.1181;%%.
+
+\bibitem{calabrese2004entanglement}
+P.~Calabrese and J.~Cardy, ``Entanglement entropy and quantum field theory,''
+  {\em Journal of Statistical Mechanics: Theory and Experiment} {\bfseries
+  2004} no.~06, (2004) P06002.
+
+\bibitem{Jensen:2018rxu}
+K.~Jensen, A.~O'Bannon, B.~Robinson, and R.~Rodgers, ``{From the Weyl Anomaly
+  to Entropy of Two-Dimensional Boundaries and Defects},''
+  \href{http://dx.doi.org/10.1103/PhysRevLett.122.241602}{{\em Phys. Rev.
+  Lett.} {\bfseries 122} no.~24, (2019) 241602},
+  \href{http://arxiv.org/abs/1812.08745}{{\ttfamily arXiv:1812.08745
+  [hep-th]}}.
+
+\bibitem{kobayashi2019towards}
+N.~Kobayashi, T.~Nishioka, Y.~Sato, and K.~Watanabe, ``Towards a c-theorem in
+  defect cft,'' {\em Journal of High Energy Physics} {\bfseries 2019} no.~1,
+  (2019) 1--47.
+
+\bibitem{komargodski2011renormalization}
+Z.~Komargodski and A.~Schwimmer, ``On renormalization group flows in four
+  dimensions,'' {\em Journal of High Energy Physics} {\bfseries 2011} no.~12,
+  (2011) 1--20.
+
+\bibitem{jensen2016constraint}
+K.~Jensen and A.~O’Bannon, ``Constraint on defect and boundary
+  renormalization group flows,'' {\em Physical Review Letters} {\bfseries 116}
+  no.~9, (2016) 091601.
+
+\bibitem{Shachar:2022fqk}
+T.~Shachar, R.~Sinha, and M.~Smolkin, ``{RG flows on two-dimensional spherical
+  defects},'' \href{http://arxiv.org/abs/2212.08081}{{\ttfamily
+  arXiv:2212.08081 [hep-th]}}.
+
+\bibitem{wang2022defect}
+Y.~Wang, ``Defect a-theorem and a-maximization,'' {\em Journal of High Energy
+  Physics} {\bfseries 2022} no.~2, (2022) 1--46.
+
+\bibitem{cuomo2022renormalization}
+G.~Cuomo, Z.~Komargodski, and A.~Raviv-Moshe, ``Renormalization group flows on
+  line defects,'' {\em Physical Review Letters} {\bfseries 128} no.~2, (2022)
+  021603.
+
+\bibitem{Casini:2004bw}
+H.~Casini and M.~Huerta, ``{A Finite entanglement entropy and the c-theorem},''
+  \href{http://dx.doi.org/10.1016/j.physletb.2004.08.072}{{\em Phys. Lett.}
+  {\bfseries B600} (2004) 142--150},
+\href{http://arxiv.org/abs/hep-th/0405111}{{\ttfamily arXiv:hep-th/0405111
+  [hep-th]}}.
+%%CITATION = HEP-TH/0405111;%%.
+
+\bibitem{Casini:2012ei}
+H.~Casini and M.~Huerta, ``{On the RG running of the entanglement entropy of a
+  circle},'' \href{http://dx.doi.org/10.1103/PhysRevD.85.125016}{{\em Phys.
+  Rev.} {\bfseries D85} (2012) 125016},
+\href{http://arxiv.org/abs/1202.5650}{{\ttfamily arXiv:1202.5650 [hep-th]}}.
+%%CITATION = ARXIV:1202.5650;%%.
+
+\bibitem{casini2017markov}
+H.~Casini, E.~Test{\'e}, and G.~Torroba, ``Markov property of the conformal
+  field theory vacuum and the a theorem,'' {\em Physical review letters}
+  {\bfseries 118} no.~26, (2017) 261602.
+
+\bibitem{casini2016g}
+H.~Casini, I.~S. Landea, and G.~Torroba, ``The g-theorem and quantum
+  information theory,'' {\em Journal of High Energy Physics} {\bfseries 2016}
+  no.~10, (2016) 1--34.
+
+\bibitem{casini2023entropic}
+H.~Casini, I.~S. Landea, and G.~Torroba, ``Entropic g theorem in general
+  spacetime dimensions,'' {\em Physical Review Letters} {\bfseries 130} no.~11,
+  (2023) 111603.
+
+\bibitem{casini2017relative}
+H.~Casini, E.~Test{\'e}, and G.~Torroba, ``Relative entropy and the rg flow,''
+  {\em Journal of High Energy Physics} {\bfseries 2017} no.~3, (2017) 1--24.
+
+\bibitem{casini2019irreversibility}
+H.~Casini, I.~S. Landea, and G.~Torroba, ``Irreversibility in quantum field
+  theories with boundaries,'' {\em Journal of High Energy Physics} {\bfseries
+  2019} no.~4, (2019) 1--18.
+
+\bibitem{bousso2016quantum}
+R.~Bousso, Z.~Fisher, S.~Leichenauer, and A.~C. Wall, ``Quantum focusing
+  conjecture,'' {\em Physical Review D} {\bfseries 93} no.~6, (2016) 064044.
+
+\bibitem{koeller2016holographic}
+J.~Koeller and S.~Leichenauer, ``Holographic proof of the quantum null energy
+  condition,'' {\em Physical Review D} {\bfseries 94} no.~2, (2016) 024026.
+
+\bibitem{casini2017modular}
+H.~Casini, E.~Test{\'e}, and G.~Torroba, ``Modular hamiltonians on the null
+  plane and the markov property of the vacuum state,'' {\em Journal of Physics
+  A: Mathematical and Theoretical} {\bfseries 50} no.~36, (2017) 364001.
+
+\bibitem{casini2018all}
+H.~Casini, E.~Test{\'e}, and G.~Torroba, ``All the entropies on the
+  light-cone,'' {\em Journal of High Energy Physics} {\bfseries 2018} no.~5,
+  (2018) 5.
+
+\bibitem{mezei2015entanglement}
+M.~Mezei, ``Entanglement entropy across a deformed sphere,'' {\em Physical
+  Review D} {\bfseries 91} no.~4, (2015) 045038.
+
+\bibitem{faulkner2016shape}
+T.~Faulkner, R.~G. Leigh, and O.~Parrikar, ``Shape dependence of entanglement
+  entropy in conformal field theories,'' {\em Journal of High Energy Physics}
+  {\bfseries 2016} no.~4, (2016) 1--39.
+
+\bibitem{petz2007quantum}
+D.~Petz, {\em Quantum information theory and quantum statistics}.
+\newblock Springer Science \& Business Media, 2007.
+
+\bibitem{bousso2016proof}
+R.~Bousso, Z.~Fisher, J.~Koeller, S.~Leichenauer, and A.~C. Wall, ``Proof of
+  the quantum null energy condition,'' {\em Physical Review D} {\bfseries 93}
+  no.~2, (2016) 024017.
+
+\bibitem{balakrishnan2019general}
+S.~Balakrishnan, T.~Faulkner, Z.~U. Khandker, and H.~Wang, ``A general proof of
+  the quantum null energy condition,'' {\em Journal of High Energy Physics}
+  {\bfseries 2019} no.~9, (2019) 1--86.
+
+\bibitem{balakrishnan2022entropy}
+S.~Balakrishnan, V.~Chandrasekaran, T.~Faulkner, A.~Levine, and
+  A.~Shahbazi-Moghaddam, ``Entropy variations and light ray operators from
+  replica defects,'' {\em Journal of High Energy Physics} {\bfseries 2022}
+  no.~9, (2022) 1--42.
+
+\bibitem{leichenauer2018energy}
+S.~Leichenauer, A.~Levine, and A.~Shahbazi-Moghaddam, ``Energy density from
+  second shape variations of the von neumann entropy,'' {\em Physical Review D}
+  {\bfseries 98} no.~8, (2018) 086013.
+
+\bibitem{wall2012proof}
+A.~C. Wall, ``Proof of the generalized second law for rapidly changing fields
+  and arbitrary horizon slices,'' {\em Physical Review D} {\bfseries 85}
+  no.~10, (2012) 104049.
+
+\bibitem{Longo:2018obd}
+R.~Longo, ``{Entropy distribution of localised states},''
+  \href{http://dx.doi.org/10.1007/s00220-019-03332-8}{{\em Commun. Math. Phys.}
+  {\bfseries 373} no.~2, (2019) 473--505},
+  \href{http://arxiv.org/abs/1809.03358}{{\ttfamily arXiv:1809.03358
+  [hep-th]}}.
+
+\bibitem{Casini:2016fgb}
+H.~Casini, I.~S. Landea, and G.~Torroba, ``{The g-theorem and quantum
+  information theory},'' \href{http://dx.doi.org/10.1007/JHEP10(2016)140}{{\em
+  JHEP} {\bfseries 10} (2016) 140},
+\href{http://arxiv.org/abs/1607.00390}{{\ttfamily arXiv:1607.00390 [hep-th]}}.
+%%CITATION = ARXIV:1607.00390;%%.
+
+\bibitem{billo2016defects}
+M.~Billo, V.~Gon{\c{c}}alves, E.~Lauria, and M.~Meineri, ``Defects in conformal
+  field theory,'' {\em Journal of High Energy Physics} {\bfseries 2016} no.~4,
+  (2016) 1--56.
+
+\bibitem{mezei2019quantum}
+M.~Mezei and J.~Virrueta, ``The quantum null energy condition and entanglement
+  entropy in quenches,'' {\em arXiv preprint arXiv:1909.00919} (2019) .
+
+\bibitem{Casini:2014yca}
+H.~Casini, F.~D. Mazzitelli, and E.~Teste, ``{Area terms in entanglement
+  entropy},'' \href{http://dx.doi.org/10.1103/PhysRevD.91.104035}{{\em Phys.
+  Rev.} {\bfseries D91} no.~10, (2015) 104035},
+\href{http://arxiv.org/abs/1412.6522}{{\ttfamily arXiv:1412.6522 [hep-th]}}.
+%%CITATION = ARXIV:1412.6522;%%.
+
+\bibitem{Casini:2016udt}
+H.~Casini, E.~Teste, and G.~Torroba, ``{Relative entropy and the RG flow},''
+  \href{http://dx.doi.org/10.1007/JHEP03(2017)089}{{\em JHEP} {\bfseries 03}
+  (2017) 089},
+\href{http://arxiv.org/abs/1611.00016}{{\ttfamily arXiv:1611.00016 [hep-th]}}.
+%%CITATION = ARXIV:1611.00016;%%.
+
+\bibitem{Daguerre:2022uxt}
+L.~Daguerre, M.~Ginzburg, and G.~Torroba, ``{Holographic entanglement entropy
+  inequalities beyond strong subadditivity},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2022)199}{{\em JHEP} {\bfseries 10}
+  (2022) 199}, \href{http://arxiv.org/abs/2208.03334}{{\ttfamily
+  arXiv:2208.03334 [hep-th]}}.
+
+\bibitem{Azeyanagi:2007qj}
+T.~Azeyanagi, A.~Karch, T.~Takayanagi, and E.~G. Thompson, ``{Holographic
+  calculation of boundary entropy},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/03/054}{{\em JHEP} {\bfseries
+  03} (2008) 054}, \href{http://arxiv.org/abs/0712.1850}{{\ttfamily
+  arXiv:0712.1850 [hep-th]}}.
+
+\bibitem{Yuan:2022oeo}
+M.-K. Yuan and Y.~Zhou, ``{Defect Localized Entropy: Renormalization Group and
+  Holography},'' \href{http://arxiv.org/abs/2209.08835}{{\ttfamily
+  arXiv:2209.08835 [hep-th]}}.
+
+\bibitem{myers2011holographic}
+R.~C. Myers and A.~Sinha, ``Holographic c-theorems in arbitrary dimensions,''
+  {\em Journal of High Energy Physics} {\bfseries 2011} no.~1, (2011) 1--53.
+
+\bibitem{wall2014maximin}
+A.~C. Wall, ``Maximin surfaces, and the strong subadditivity of the covariant
+  holographic entanglement entropy,'' {\em Classical and Quantum Gravity}
+  {\bfseries 31} no.~22, (2014) 225007.
+
+\bibitem{Aharony:2001pa}
+O.~Aharony, M.~Berkooz, and E.~Silverstein, ``{Multiple trace operators and
+  nonlocal string theories},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2001/08/006}{{\em JHEP} {\bfseries
+  08} (2001) 006}, \href{http://arxiv.org/abs/hep-th/0105309}{{\ttfamily
+  arXiv:hep-th/0105309}}.
+
+\bibitem{Witten:2001ua}
+E.~Witten, ``{Multitrace operators, boundary conditions, and AdS / CFT
+  correspondence},'' \href{http://arxiv.org/abs/hep-th/0112258}{{\ttfamily
+  arXiv:hep-th/0112258}}.
+
+\bibitem{faulkner2013quantum}
+T.~Faulkner, A.~Lewkowycz, and J.~Maldacena, ``Quantum corrections to
+  holographic entanglement entropy,'' {\em Journal of High Energy Physics}
+  {\bfseries 2013} no.~11, (2013) 1--18.
+
+\bibitem{akers2020quantum}
+C.~Akers, N.~Engelhardt, G.~Penington, and M.~Usatyuk, ``Quantum maximin
+  surfaces,'' {\em Journal of High Energy Physics} {\bfseries 2020} no.~8,
+  (2020) 1--43.
+
+\bibitem{benedetti2023mutual}
+V.~Benedetti, H.~Casini, and P.~J. Martinez, ``Mutual information of
+  generalized free fields,'' {\em Physical Review D} {\bfseries 107} no.~4,
+  (2023) 046003.
+
+\end{thebibliography}\endgroup
