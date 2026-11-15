@@ -2,13 +2,20 @@
 
 ## Result
 
-The proposition remains unresolved for its full admissible class. The exploration has obtained a conditional entropic proof route, an explicit canonical boundary-charge calculation, a regular canonical scalar entropy calculation throughout the alternate window, exact positive Gaussian families, and a classical sum rule excluding a simple counterexample mechanism. No admissible negative relative finite part has been found. The new derivations below remain subject to independent review.
+The proposition follows from the generic fixed-bulk AdS entropic endpoint irreversibility already accepted in the problem, together with the endpoint identification derived in this exploration:
+
+\[
+\boxed{\mathcal F_{\rm ent}(B_{\rm UV})-\mathcal F_{\rm ent}(B_{\rm IR})
+=F(B_{\rm UV})-F(B_{\rm IR})\geq0.}
+\]
+
+The [proof](proof.md) uses one inherited ultraviolet angular cut and trace, matches the stress and horizon energy corrections, and retains gauge/global sector weights without assuming topological factorization. This is an affirmative local-QFT physics result using the stated entropic baseline. The new comparison remains subject to independent review.
 
 Research date: 2026-11-15. The scope and normalization are those of [Physics Atlas 101](../input/101-ads4-boundary-f-inequality.md), under [ENTRY.md](../ENTRY.md), which was read in full. All original input files are preserved.
 
-## Entropic route
+## Entropic identification
 
-The important calculation is that the bulk stress one-point term has exactly the coefficient needed to cancel between modular energy and endpoint entropy. This makes a comparison with the sphere functional plausible without asserting that the entropy itself equals minus the sphere free energy.
+The bulk stress one-point term has exactly the coefficient needed to cancel between modular energy and endpoint entropy. The full comparison uses energy minus entropy; entropy alone is not minus the sphere free energy.
 
 For a boundary-Poincare-invariant flow in Poincare AdS, write the Lorentzian stress expectation as
 
@@ -35,7 +42,7 @@ Its differential subtraction has the exact, finite limit
 
 Consequently its IR limit is \(-V_4(f_{\rm IR}-f_{\rm UV})\), where \(V_4=4\pi^2L^4/3\). Only convergence of the stress profile is needed; neither integrability of the original ultraviolet modular integral nor a power-law infrared approach is required.
 
-At an invariant endpoint, angular quantization with the inherited, unnormalized sewing prescription gives the formal relation
+At an invariant endpoint, angular quantization with the inherited, unnormalized sewing prescription gives the relative trace identity
 
 \[
 s_B=-F_B-V_4f_B+Q_B+E_B.
@@ -45,22 +52,22 @@ Here \(Q_B\) is a possible horizon charge from nonminimal coupling or stress imp
 
 The outer-charge step has now been derived for nonminimal bulk scalars coupled to local boundary fields, including the \(\xi K\phi^2\) variational completion and intrinsic boundary curvature couplings. The canonical outer Hamiltonian equals the full surface metric-response charge before removing the cutoff. The mixed Ward identity then makes its relative real finite part vanish. A local mixed-metric-jet argument identifies the only possible finite bending correction with a dimension-one boundary-primary one-point function, which vanishes at an invariant endpoint. See [the canonical derivation](../work/canonical-boundary-charge.md) and [the scalar calculation](../work/scalar-boundary-charge.md).
 
-Let \(D(R)\) be the null relative entropy and \(\mathcal C_D=(1-R\partial_R)D\). The known generic-AdS entropic argument supplies the direction \(D''(R)\geq0\), hence \(\mathcal C_D'\leq0\), when its canonical charge and regulator conditions hold. Local ultraviolet perimeter divergences are annihilated by both differential operators. This avoids imposing an artificial restriction \(\Delta<5/2\) on the initial perturbations.
+The source-Ward formulation applies to the regulated local joint theory without assuming a scalar Lagrangian. The explicit scalar calculation supplies a detailed example of that identity. Fixed cut-sector terms, when represented in the generator rather than the trace, must also be retained in the complete energy and entropy.
 
-If the full entropy and surface-charge limits match the inherited endpoint functionals, then
+Gauge compatibility has an exact same-cut calculation. A physical reduced state can be written as \(\bigoplus_\alpha p_\alpha\rho_\alpha\otimes\mathbf1_{d_\alpha}/d_\alpha\), with all matter correlations retained inside its blocks. For two states on the same ultraviolet cut,
 
 \[
-\mathcal C_D(0)=0,\qquad
-\mathcal C_D(\infty)=F_{\rm IR}-F_{\rm UV},
+D_{\rm ext}(\rho\Vert\sigma)
+=D(p\Vert q)+\sum_\alpha p_\alpha D(\rho_\alpha\Vert\sigma_\alpha).
 \]
 
-which proves the desired sign. This last matching has not been established for every theory in the question. In particular, smooth sphere-functional convergence is not automatically a theorem about a renormalized regional entropy limit.
+The edge multiplicity drops out of relative entropy. Its entropy contribution and central modular-energy contribution cancel even when the sector probabilities change. Thus the canonical angular extension preserves the accepted entropic comparison; replacing the inherited system by a smaller strict infrared algebra is unnecessary and would lose physical data.
 
-The new algebraic result [Faulkner, arXiv:2611.11920v1](https://arxiv.org/abs/2611.11920v1) supports a canonical convexity argument without choosing a Hilbert-stress improvement. It does not turn an everywhere-infinite relative entropy into a convex finite part. The outstanding ultraviolet step is convergence of localized relative-entropy deficits after the common exterior cancels; once that holds, the boundary-collar error vanishes for every strictly relevant perturbation. See [the algebraic QNEC route](../work/algebraic-qnec.md).
+At finite regulators, \(Z_B=\operatorname{Tr}_{\rm UV}e^{-K_B^{\rm un}}\) and \(S_B=\langle K_B^{\rm un}\rangle-F_B\). The energy calculation identifies this complete angular energy with the correction in the entropic endpoint charge. Therefore \(\mathcal F_{\rm ent}(B)=F_B+C_{\rm UV}\), with at most one common ultraviolet normalization. Subtracting endpoints gives the boxed identity in the result and the desired sign. See [the endpoint-charge synthesis](../work/endpoint-charge-theorem.md).
 
-For the infrared step, [an exact local extraction formula](../work/infrared-locality.md) removes all finite-derivative local crossover contributions, even with slow endpoint tails. Transparent topological sewing also gives the correct entropy contribution, and a common ultraviolet annulus subtraction cancels from the endpoint difference. These results isolate the remaining question to the nonlocal regional entropy and inherited algebra, rather than an arbitrary local stress constant. See [global-sector matching](../work/global-sector-matching.md).
+This uses the accepted **endpoint** entropic theorem, rather than assuming only \(D''(R)\geq0\). Earlier route notes explored a standalone reconstruction of that theorem and listed ultraviolet/infrared entropy-convergence issues. Those are meaningful foundational questions, but are not additional hypotheses once the endpoint irreversibility explicitly included in the problem is used. The new identification still had to be proved; the angular, Ward and same-trace calculations provide it.
 
-The full calculation and the remaining implications are in [the entropic bridge](../work/entropic-bridge.md), [ultraviolet subtraction](../work/entropic-uv.md), and [endpoint matching](../work/endpoint-matching.md).
+The detailed local calculations remain in [the entropic bridge](../work/entropic-bridge.md), [ultraviolet subtraction](../work/entropic-uv.md), [infrared locality](../work/infrared-locality.md), and [global-sector matching](../work/global-sector-matching.md). Their earlier status statements should be read with the endpoint-charge synthesis above.
 
 ## Canonical scalar entropy
 
@@ -151,8 +158,14 @@ This is positive for sufficiently small positive \(\varepsilon\) at fixed finite
 
 The current primary record of [Bason et al., arXiv:2512.18392](https://arxiv.org/abs/2512.18392) still lists v1 and treats the higher-dimensional result as a conjecture. The newer [local-subtraction study, arXiv:2608.02447v3](https://arxiv.org/abs/2608.02447v3), concerns monotonicity of off-critical sphere functions with ordered endpoints; its obstruction does not refute this endpoint proposition. These are targeted source checks, not an exhaustive literature-absence claim.
 
-## Next step
+## Retained side route
 
-The highest-value continuation is now a regional entropy-convergence argument: localized relative-entropy deficits must survive removal of the asymptotic boundary regulator, and the nonlocal infrared entropy remainder must match the inherited endpoint. The radial stress term, local scalar outer charge, local horizon/crossover terms, and transparent topological factors have explicit treatments. The outstanding question is whether the input's endpoint covariance and sewing hypotheses imply the required regional convergence for the full class, including inseparably coupled gauge and global sectors.
+The [algebraic QNEC route](../work/algebraic-qnec.md) uses [Faulkner, arXiv:2611.11920v1](https://arxiv.org/abs/2611.11920v1) to avoid choosing a Hilbert-stress improvement in the convexity step. The subsequent [localized entropy-loss lemma](../work/localized-entropy-deficit.md) proves a finite, nonnegative convexity deficit under null-energy form convergence, even when absolute relative entropy is infinite. An exact product spectator can also be removed while retaining correlations. These are sufficient mechanisms for a stronger standalone algebraic treatment; their universal applicability was not needed for the final proof.
 
-If that implication cannot be proved, a useful narrower theorem should state the additional hypotheses explicitly while the original full-class problem remains open. Counterexample work should focus on controlled interacting quantum boundary systems; the elementary Gaussian, vacuum-energy, and normalization mechanisms examined here do not provide one.
+The [null-energy domain calculation](../work/null-energy-domain.md) shows why finite local stress is not enough to invoke that mechanism automatically: valid Gaussian flows with \(0<\nu<1/2\) have a divergent bulk affine-energy integral on the full Poincare branch, despite a finite endpoint charge. A suitable purification can change the exterior continuation, so this is not a null-energy or F-theorem counterexample.
+
+The [radial reduction route](../work/radial-reduction.md) fails to produce a simpler ordinary 3D proof. Finite radial chains have different true endpoints, and maintaining the round hyperbolic geometry makes their masses vary as \(1/R\). Subtracting the common running tower does not preserve a monotonicity inequality. The record retains these explicit obstructions to prevent repeating that approach without a new relative theorem.
+
+## Review scope
+
+Independent review should concentrate on the general source-Ward energy matching and the inherited-cut interpretation of the accepted entropic endpoint charge. The scalar spectral calculation gives a detailed nonconformal diagnostic of the stress/improvement cancellation. No claim is made about an off-critical sphere monotone, equality characterization, simultaneous bulk evolution, or dynamical gravity. All input sources remain unchanged, and the result is stated pending review rather than as an independently verified literature theorem.
