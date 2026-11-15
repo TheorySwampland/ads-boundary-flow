@@ -6,6 +6,8 @@ Research note, 2026-11-15. This records an exploration route, not an independent
 
 The AdS-invariant bulk stress one-point function is not an obstruction by itself. Its contribution to the endpoint angular energy has exactly the same coefficient as its contribution to the large-radius null-cone modular energy. Local horizon charges from stress improvements also have a matching endpoint constant. The companion [ultraviolet note](entropic-uv.md) removes the apparent restriction to perturbing dimensions below \(5/2\) and removes any power-law assumption on bulk-stress convergence. A complete bridge still needs the canonical outer Ward/QNEC identification and the full infrared entropy comparison, including global sectors.
 
+The continuation [canonical-boundary-charge.md](canonical-boundary-charge.md) derives the canonical outer-charge identification for curvature-coupled scalar systems with local boundary fields, and treats local bending terms through mixed metric jets. The canonical scalar entropy is independently calculated in [scalar-entropy-diagnostic.md](scalar-entropy-diagnostic.md). These results advance the local part of the bridge; [algebraic-qnec.md](algebraic-qnec.md) and [infrared-locality.md](infrared-locality.md) isolate the remaining regional entropy-convergence requirements.
+
 Write
 
 \[

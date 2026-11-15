@@ -4,6 +4,8 @@
 
 The entropic route has reduced the conjecture to a concrete matching problem. The stress one-point term is computable and need not obstruct the partition-function inequality. A complete proof still requires control of the full entropy and asymptotic boundary charge in the same regulator and sewing prescription as the input. This note records that remaining task; it does not assume the matching as a consequence of boundary Weyl invariance.
 
+Continuation: [canonical-boundary-charge.md](canonical-boundary-charge.md) now derives the outer-charge identity for nonminimal scalar systems with local boundary fields and supplies a local mixed-jet extension. [infrared-locality.md](infrared-locality.md) eliminates finite-derivative local crossover terms exactly. The residual general problem is regional entropy convergence and inherited gauge/global algebra, not an uncomputed scalar outer energy.
+
 The authoritative target is [the fixed proposition](../input/101-ads4-boundary-f-inequality.md). The endpoint conventions in items 4 and 5 are essential: the sphere functional retains its inherited normalization and topological factors, and its real part is invariant under smooth boundary Weyl transformations with bulk parameters held fixed.
 
 ## Conditional implication

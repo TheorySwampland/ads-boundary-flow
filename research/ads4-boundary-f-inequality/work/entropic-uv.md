@@ -2,6 +2,8 @@
 
 The restriction to relevant boundary perturbations of dimension below $5/2$ is not necessary for extracting the three-dimensional entropic charge, although it can be necessary for the *unsubtracted* null relative entropy to be finite. A perimeter subtraction removes the ultraviolet obstruction without changing the differential inequality or its endpoint constant. The algebra below also removes the need to assume a power-law rate of approach of the bulk stress one-point function to its infrared limit. These are conditional ingredients of the entropic proof route; matching the resulting charge to the specified partition function, including every surface and global-sector contribution, remains a separate requirement.
 
+The later [algebraic QNEC analysis](algebraic-qnec.md) makes an important logical qualification precise: the perimeter subtraction and collar power counting do not themselves prove convexity of a finite part when the raw relative entropy is infinite. The missing implication is convergence of localized relative-entropy deficits in a common normal approximation. Once that implication is established, the calculations here apply throughout $\Delta<3$; no extra restriction arises from the local cutoff terms.
+
 ## Source and scope
 
 The baseline is [Casini, Salazar Landea and Torroba, arXiv:2303.16935v2](../input/arxiv-2303.16935v2/source/draftv9.tex), especially Sections 2.2, 5.2, 5.3 and 7. Their boundary-dimension-three inequality is
