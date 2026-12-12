@@ -1,0 +1,104 @@
+\section{在继承的切割上作比较}\label{sec:cut}
+
+\subsection{迹所固定的量}
+
+引入如下区域构造假设。在每一级调节下，整条流都沿用紫外的切割变量、投影、扇区权重和缝合测度。
+端点处沿切开的角区间演化，生成元已包含 $2\pi$ 周期，缝合后恢复未归一化的光滑球。
+在反射缝合的约定下，这意味着
+\begin{equation}\label{eq:sew}
+ T_{B}=\exp(-K^{\mathrm{un}}_{B})\ge 0,\qquad
+ \tau(T_{B})=|Z_{B}|,\qquad
+ \varrho_{B}=\frac{T_{B}}{\tau(T_{B})}.
+\end{equation}
+这里 $\tau$ 为继承的迹。可以移除允许的整体标架相位，但缝合时必须保留影响扇区相对振幅的相位。
+正性、区域代数的选择以及恢复这一特定振幅都属于假设。不能把半球态另行归一化。
+
+对于密度为 $p$ 的态，记 $S_{\tau}(p)=-\tau(p\log p)$。
+对数限制在密度的支撑上，并要求调节后的各项有限，或在恒等式成立的共同有限近似中计算。
+令 $E_{B}=\tau(\varrho_{B}K^{\mathrm{un}}_{B})$，则有精确关系
+\begin{equation}\label{eq:thermal}
+ S_{\tau}(\varrho_{B})=E_{B}+\log|Z_{B}|,
+ \qquad [E]-[S_{\tau}(\varrho)]=-\Delta F .
+\end{equation}
+第一式由 $-\log\varrho_{B}=K^{\mathrm{un}}_{B}+\log|Z_{B}|$ 立即得到。
+第二式表示对整个恒等式线性地施行式 \eqref{eq:target} 的相对减除。
+两边对曲率接触项的处理须一致。
+将 $T_{B}$ 乘以正常数会在保持 $\varrho_{B}$ 不变的同时平移 $E_{B}$。这说明式 \eqref{eq:sew} 为什么需要原来的振幅。
+
+\subsection{扇区与迹的约定}
+
+\begin{lemma}\label{lem:block}
+设调节后的扩充切割上有两个态
+\begin{equation*}
+ \rho_{\mathrm{ext}}=\bigoplus_{\alpha}p_{\alpha}\rho_{\alpha}\otimes
+ \frac{\mathbf{1}_{d_{\alpha}}}{d_{\alpha}},
+ \qquad
+ \sigma_{\mathrm{ext}}=\bigoplus_{\alpha}q_{\alpha}\sigma_{\alpha}\otimes
+ \frac{\mathbf{1}_{d_{\alpha}}}{d_{\alpha}} .
+\end{equation*}
+两态的重数相同，块内密度的迹均为一，且 $\operatorname{supp}\rho_{\mathrm{ext}}\subseteq\operatorname{supp}\sigma_{\mathrm{ext}}$。则
+\begin{equation}\label{eq:block}
+ D(\rho_{\mathrm{ext}}\Vert\sigma_{\mathrm{ext}})
+ =\sum_{\alpha}p_{\alpha}\log\frac{p_{\alpha}}{q_{\alpha}}
+ +\sum_{\alpha}p_{\alpha}D(\rho_{\alpha}\Vert\sigma_{\alpha}).
+\end{equation}
+\end{lemma}
+\begin{proof}
+逐块取对数，得到 $\log p_{\alpha}$、$\log\rho_{\alpha}$ 和 $-\log d_{\alpha}$ 三项。两对数相减时末项抵消。
+其余两项取迹便得式 \eqref{eq:block}，其中略去 $p_{\alpha}=0$ 的块。
+熵增加的 $\sum_{\alpha}p_{\alpha}\log d_{\alpha}$ 恰好也出现在参考模哈密顿量的期望中。
+\end{proof}
+
+块内可以有任意的规范场与物质场关联。扇区概率的经典相对熵仍然存在。
+因此不能据此投影掉扇区。推广到连续标号还要控制共同调节下的极限。
+
+两种能量计算可以同时扣除一个固定的中心项 $\Xi$，以便记录切割权重放在何处。
+它可以依赖切割和调节器，但同一切割上比较的两个态使用同一算符。记
+\begin{equation}\label{eq:center}
+ \begin{aligned}
+ \bar{S}(p)&=S_{\tau}(p)-\langle\Xi\rangle_{p},&
+ \bar{E}_{B}&=E_{B}-\langle\Xi\rangle_{\varrho_{B}},\\
+ \bar{M}(R)&=\delta_{\gamma}\langle K_{\UV,R}-\Xi\rangle,&
+ \ell_{p}(t)&=\log\tau\bigl(p^{1+t}e^{t\Xi}\bigr).
+ \end{aligned}
+\end{equation}
+特别地，谱演算给出 $\ell_{p}(0)=0$ 与 $\ell_{p}'(0)=-\bar{S}(p)$。
+给定正且可逆的固定中心权重 $W$，作变换
+\begin{equation*}
+ \tau'(\cdot)=\tau(W\,\cdot),\qquad
+ p'=W^{-1}p,\qquad T'_{B}=W^{-1}T_{B},\qquad
+ \Xi'=\Xi+\log W
+\end{equation*}
+则 $\tau(T_{B})$、三个带横线的量以及所有 $\ell_{p}(t)$ 均保持不变。
+事实上两个生成元均增加 $\log W$，而迹矩中的三个因子 $W$、$W^{-1-t}$、$W^{t}$ 恰好相消。
+对引理~\ref{lem:block} 的扩充，若用普通扩充迹，就取 $\Xi_{\alpha}=\log d_{\alpha}$。
+等价地，在块代数上可取 $\Xi=0$，并相应变换角演化算符。物理上的扇区概率变化不能靠此约定吸收。
+
+\subsection{比较恒等式}
+
+在有限调节下构造
+\begin{equation}\label{eq:moment}
+ \begin{aligned}
+ b_{R}(t)&=\Secant\bigl(\ell_{\rho_{R}}(t)-\ell_{\sigma_{R}}(t)\bigr)
+              -[\ell_{\varrho}(t)],\\
+ k_{R}&=\Secant\bar{M}(R)-[\bar{E}] .
+ \end{aligned}
+\end{equation}
+算符 $\Secant$ 只作用于半径，随后才扣除圆球上的端点差。
+对数中采用调节后密度的正实数次幂，无须选择从整数次幂出发的解析延拓。
+
+\begin{theorem}[比较恒等式]\label{thm:identity}
+在上述迹与区域构造假设下，
+\begin{equation}\label{eq:identity}
+ \boxed{\quad \Delta F+\Secant D(R)=k_{R}+b_{R}'(0) .\quad}
+\end{equation}
+在有限截断时 $\Delta F$ 指调节后的对数比。若相对减除相容且线性，则同一等式对组合后的相对有限部分成立。
+\end{theorem}
+\begin{proof}
+为式 \eqref{eq:relative} 与 \eqref{eq:thermal} 中相应的量加上横线，中心项在各式内抵消，故两式仍成立。
+式 \eqref{eq:moment} 中 $b_{R}$ 在零点的导数是 $-\Secant\delta_{\gamma}\bar{S}(R)+[\bar{S}(\varrho)]$。
+加上 $k_{R}$ 就得到 $\Secant D(R)-[F]$。
+\end{proof}
+
+这里没有对单个发散项作极限推断。尤其不能由左边收敛就把右边的求导移入矩的极限。
+第~\ref{sec:energy} 至~\ref{sec:improvement} 节在局域条件下计算 $k_{R}$，第~\ref{sec:criterion} 节给出关于 $b_{R}$ 的充分条件。

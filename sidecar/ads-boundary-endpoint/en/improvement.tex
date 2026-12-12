@@ -1,0 +1,83 @@
+\section{An improvement with a dynamical boundary field}\label{sec:improvement}
+
+A direct Hamiltonian calculation tests the surface prescription without inferring an energy from a periodic variation.
+Take a real scalar $\phi$, $X=\phi^{2}$, and a boundary scalar $\chi$ with a local interaction $U$.
+Use signature $(-+++)$, a timelike outer surface $\mathcal{M}$, its outward unit normal $n$, and $K_{ab}=h_{a}{}^{\mu}h_{b}{}^{\nu}\nabla_{\mu}n_{\nu}$.
+With $\kappa$ a fixed curvature coupling, consider
+\begin{equation}\label{eq:action}
+ \begin{aligned}
+ I&=-\frac{1}{2}\int_{M}\sqrt{-g}\,
+      \bigl((\nabla\phi)^{2}+m_{0}^{2}X+\kappa\mathcal{R} X\bigr)
+    -\int_{\mathcal{M}}\sqrt{-h}\,(\kappa KX+\mathcal{L}_{b}),\\
+ \mathcal{L}_{b}&=\frac{1}{2}(D\chi)^{2}+U(\phi,\chi) .
+ \end{aligned}
+\end{equation}
+The $KX$ term completes the metric variation of the curvature coupling \cite{HN}.
+If the boundary value of $\phi$ is varied, its equation is $n\cdot\nabla\phi+2\kappa K\phi+U_{\phi}=0$.
+
+\begin{statement}\label{st:scalar}
+On a static background with zero shift and a smooth unit-surface-gravity horizon, the outer Hamiltonian of \eqref{eq:action} is the lapse integral of the full surface energy density.
+The remaining inner contribution to the angular generator is $2\pi\kappa\int_{\mathcal{H}}X\,\dif A$.
+\end{statement}
+\begin{derivation}
+The bulk Hilbert tensor and the surface response are
+\begin{equation}\label{eq:scalarstress}
+ \begin{aligned}
+ T_{\mu\nu}
+ &=\nabla_{\mu}\phi\,\nabla_{\nu}\phi
+ -\tfrac{1}{2}g_{\mu\nu}\bigl((\nabla\phi)^{2}+m_{0}^{2}X\bigr)\\
+ &\quad+\kappa\bigl(G_{\mu\nu}X+g_{\mu\nu}\mdwhtsquare X-\nabla_{\mu}\nabla_{\nu}X\bigr),\\
+ \tau_{ab}
+ &=\tau^{\mathrm{bdy}}_{ab}
+   +\kappa\bigl(X(K_{ab}-Kh_{ab})-h_{ab}\,n\cdot\nabla X\bigr),\\
+ \tau^{\mathrm{bdy}}_{ab}&=\partial_{a}\chi\,\partial_{b}\chi-h_{ab}\mathcal{L}_{b}.
+ \end{aligned}
+\end{equation}
+Here $G_{\mu\nu}$ is the Einstein tensor. To see the normal-derivative term in the surface response, use outward Gaussian distance $s$.
+The identity $\mathcal{R}=\mathcal{R}[h]-K^{2}-K_{ab}K^{ab}-2\partial_{s}K$ and one integration by parts combine the two curvature terms into
+\begin{equation*}
+ -\frac{\kappa}{2}\int\dif s\sqrt{-h}\,
+ \bigl(X(\mathcal{R}[h]+K^{2}-K_{ab}K^{ab})+2K\partial_{s}X\bigr).
+\end{equation*}
+Differentiate with respect to $\partial_{s}h_{ab}=2K_{ab}$ and multiply by $2/\sqrt{-h}$ to recover the surface term in \eqref{eq:scalarstress}.
+
+Write $\dif s^{2}_{M}=-N^{2}\dif t^{2}+\gamma_{ij}\dif y^{i}\dif y^{j}$, $u=N^{-1}\partial_{t}$, and now use $D$ for spatial differentiation on $\Sigma$.
+The Legendre transform of the bulk action has integrand
+$N\bigl(N^{-2}\dot{\phi}^{2}+(D\phi)^{2}+(m_{0}^{2}+\kappa\mathcal{R})X\bigr)/2$
+against $\dif V_{\Sigma}$.
+Using $\mathcal{R}_{tt}/N^{2}=D^{2}N/N$ and $\mdwhtsquare X+N^{-2}\nabla_{t}\nabla_{t}X=D^{2}X$ gives
+\begin{equation}\label{eq:super}
+ \begin{aligned}
+ H_{\mathrm{can,bulk}}-\int_{\Sigma}NT_{uu}\dif V_{\Sigma}
+ &=\kappa\int_{\Sigma}(ND^{2}X-XD^{2}N)\dif V_{\Sigma}\\
+ &=\kappa\int_{\partial\Sigma}(Nn\cdot DX-Xn\cdot DN)\dif A .
+ \end{aligned}
+\end{equation}
+At the outer section $C_{\mathrm{out}}$ the trace splits as $K=k+n\cdot DN/N$, where $k$ is the trace within the spatial slice.
+The boundary momentum is $\sqrt{\det\gamma_{C}}\,\dot{\chi}/N$ for the induced spatial metric $\gamma_{C}$.
+The boundary Hamiltonian from $\mathcal{L}_{b}$ has density
+$\dot{\chi}^{2}/(2N^{2})+|D_{C}\chi|^{2}/2+U=\tau^{\mathrm{bdy}}_{uu}$ against $N\dif A$.
+Adding the explicit $\kappa NKX$ contribution to \eqref{eq:super} cancels the terms containing $n\cdot DN$ and leaves
+\begin{equation}\label{eq:outer}
+ H_{\mathrm{out}}=\int_{C_{\mathrm{out}}}N
+       \bigl(\tau^{\mathrm{bdy}}_{uu}+\kappa(kX+n\cdot DX)\bigr)\dif A
+       =\int_{C_{\mathrm{out}}}N\tau_{uu}\dif A .
+\end{equation}
+The normal at the inner surface points into the excised tube, so $N\to0$ and $n\cdot DN\to-1$.
+For regular insertions, multiplying \eqref{eq:super} by $2\pi$ gives the asserted horizon term.
+The tube must be sewn back to a smooth origin. An independent Robin action there would change the cut.
+\end{derivation}
+
+If the boundary field itself has a coupling $\kappa_{b}\mathcal{R}[h]\chi^{2}/2$, apply \eqref{eq:super} within the boundary.
+It gives the circle charge $2\pi\kappa_{b}\int_{\mathcal{H}\cap\mathcal{M}}\chi^{2}\dif l$ in addition to the boundary Hilbert response.
+The circle test in Section~\ref{sec:energy} then applies if its stated density estimates hold.
+These action identities require a common renormalization of the composite insertions and of the Ward response at the quantum level. They require no autonomous boundary stress conservation.
+
+For a constant one-point function $v_{B}=\langle X\rangle_{B}$, the outer improvement term in $2\pi H_{\mathrm{out}}$ is $4\pi^{2}\kappa L^{2}v_{B}(C^{3}-C)$ by \eqref{eq:outer} with $k=2\coth x_{c}/L$.
+Its finite part vanishes. The horizon term has finite part $-4\pi^{2}\kappa L^{2}v_{B}$.
+As an algebraic check, compare two representations of the same effective mass $m_{\mathrm{eff}}^{2}=m_{0}^{2}-12\kappa/L^{2}$, keeping the exact AdS boundary prescription identical.
+Equation \eqref{eq:scalarstress} gives a change $\delta c_{B}=-3\delta\kappa\,v_{B}/L^{2}$, so
+\begin{equation}\label{eq:compensate}
+ -V_{4}\delta c_{B}-4\pi^{2}\delta\kappa L^{2}v_{B}=0 .
+\end{equation}
+This cancellation diagnoses a missing contact term. On each actual trajectory the improvement and curvature couplings remain fixed.

@@ -1,0 +1,121 @@
+% Shared XeLaTeX typography for the article and the accompanying note.
+\usepackage{iftex}
+\RequireXeTeX
+\usepackage[a4paper,textwidth=153mm,textheight=239mm,top=28mm,headheight=16pt,headsep=8mm,footskip=12mm,hcentering]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[ItalicFont=STIXTwoText-Italic.otf,BoldFont=STIXTwoText-Bold.otf,BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[Script=Default,BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,BoldItalicFont=FandolHei-Bold.otf]
+  \setCJKsansfont{FandolHei-Regular.otf}[Script=Default,BoldFont=FandolHei-Bold.otf]
+  \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming}
+  \linespread{1.22}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\abstractname}{摘要}
+\else
+  \linespread{1.085}
+\fi
+\usepackage{amsmath,amsthm}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{etoolbox,enumitem,booktabs,tabularx,needspace}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{142E42}
+\definecolor{sea}{HTML}{006663}
+\definecolor{quiet}{HTML}{40596A}
+\usepackage{titlesec,fancyhdr}
+\usepackage[unicode,colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,pdfdisplaydoctitle,bookmarksnumbered]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\PDFTitle},pdfsubject={\PDFSubject},pdfauthor={},pdfkeywords={},pdfcreator={XeLaTeX}}
+\ifChinese\hypersetup{pdflang=zh-CN}\else\hypersetup{pdflang=en}\fi
+
+\newif\ifNativeTheorem
+\ifdefined\PortableEdition\else
+  \IfFileExists{yurie-thm.sty}{\IfFileExists{zref-clever.sty}{\NativeTheoremtrue}{}}{}
+\fi
+\ifNativeTheorem
+  \usepackage{yurie-thm}
+\else
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{remark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+  \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
+\fi
+\ifChinese
+  \newcommand{\LocalizeName}[3]{\patchcmd{#1}{{#2}}{{#3}}{}{\PackageError{layout}{Heading translation failed for #2}{}}}
+  \LocalizeName{\definition}{Definition}{定义}
+  \LocalizeName{\theorem}{Theorem}{定理}
+  \LocalizeName{\lemma}{Lemma}{引理}
+  \LocalizeName{\statement}{Statement}{命题}
+  \LocalizeName{\remark}{Remark}{注}
+  \LocalizeName{\fact}{Fact}{事实}
+  \renewcommand{\proofname}{证明}
+  \renewenvironment{derivation}[1][推导]{\begin{proof}[#1]}{\end{proof}}
+\fi
+\titleformat{\section}{\Large\bfseries\color{ink}}{\color{sea}\thesection}{.65em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{.7em}{}
+\titleformat{\paragraph}[runin]{\bfseries\color{ink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.6ex plus .8ex minus .3ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{2.0ex plus .6ex minus .2ex}{.7ex}
+\titlespacing*{\paragraph}{0pt}{1.1ex}{.6em}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{2.8pt plus .7pt minus .3pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\jot}{4pt}
+\AtBeginDocument{
+  \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+  \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+  \setlength{\abovedisplayshortskip}{3pt plus 1pt}
+  \setlength{\belowdisplayshortskip}{5pt plus 2pt}
+}
+\raggedbottom
+\allowdisplaybreaks[2]
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=9000
+\numberwithin{equation}{section}
+\setlist{topsep=3pt,itemsep=2pt,parsep=1pt,leftmargin=*}
+\setlist[enumerate,1]{label=\textnormal{(\roman*)}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{.32pt}
+\fancyhead[L]{\small\color{quiet}\RunningTitle}
+\fancyhead[R]{\small\color{sea}\thepage}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
+\newcommand{\ArticleTitle}[1]{%
+  \thispagestyle{first}%
+  \begingroup\centering
+  {\color{ink}\bfseries\fontsize{21}{26}\selectfont #1\par}
+  \endgroup\vspace{.8em}%
+}
+\newenvironment{summary}{\par\noindent\begingroup\small\textbf{\color{sea}\abstractname}\quad\ignorespaces}{\par\endgroup\vspace{.5em}}
+\ifNote
+  \pagestyle{empty}
+  \setlength{\parindent}{0pt}
+  \titleformat{\section}{\large\bfseries\color{sea}}{}{0pt}{}
+  \titlespacing*{\section}{0pt}{1.4ex}{.35ex}
+  \newcommand{\NoteTitle}[1]{\noindent{\sffamily\bfseries\color{sea}\NoteName\par}\vspace{.38em}{\bfseries\color{ink}\fontsize{19}{23}\selectfont #1\par}\vspace{.6em}{\color{sea}\hrule}\vspace{.65em}}
+\fi
+\newcommand{\UV}{\mathrm{UV}}
+\newcommand{\IR}{\mathrm{IR}}
+\newcommand{\AdS}{\mathrm{AdS}}
+\newcommand{\dif}{\mathop{}\!\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\FP}{\operatorname{FP}}
+\newcommand{\Ren}{\operatorname{Ren}}
+\newcommand{\Secant}{\mathcal{D}}
+\newcommand{\Average}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\ang}{\mathrm{ang}}
+\newcommand{\reg}{\mathrm{reg}}
+\newcommand{\Arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern.04em #1}}

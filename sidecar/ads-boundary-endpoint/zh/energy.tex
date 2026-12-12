@@ -1,0 +1,128 @@
+\section{从零锥到圆球}\label{sec:energy}
+
+局域计算须在固定式 \eqref{eq:center} 的中心项约定后，明确两个生成元的表示。
+在内部，假设零锥上紫外生成元的体项为几何应力荷，球内角演化的体项由通常的角向时距函数给出。
+视界和外表面的贡献也须具体指定。这里需要的是含接触项的调节后演化生成元的表示 \cite[第 3.3 节及附录 B]{Chen}。
+仅知道它与内部可观测量的对易子，仍无法确定其中心项和表面项。
+
+\subsection{径向应力}
+
+取洛伦兹庞加莱坐标
+\begin{equation*}
+ \dif s^{2}=\frac{L^{2}}{z^{2}}\bigl(\dif z^{2}-\dif t^{2}+\dif\symbf{x}^{2}\bigr),
+ \quad \symbf{x}\in\RR^{2},\qquad
+ r^{2}=z^{2}+|\symbf{x}|^{2},\qquad t=r-R .
+\end{equation*}
+边界庞加莱对称性及体内守恒律给出
+\begin{equation}\label{eq:stress}
+ \langle T^{z}{}_{z}\rangle=f(z),\qquad
+ \langle T^{a}{}_{b}\rangle=h(z)\delta^{a}_{b},\qquad
+ f'-\frac{3}{z}(f-h)=0 .
+\end{equation}
+这是因为径向散度为 $\partial_{z}f-4f/z+(f+3h)/z$。
+这里的应力是流态对紫外模生成元中应力插入的期望值。
+要求两端极限等于同一体理论相应端点的不变应力 $\langle T^{\mu}{}_{\nu}\rangle_{B}=c_{B}\delta^{\mu}_{\nu}$。不假设无迹性。
+
+在 $v=z/r$ 及方位角 $\varphi$ 固定时，令 $k$ 为零切向量 $\partial_{t}+\partial_{r}$。
+圆盘的 Killing 矢量、零超曲面的面积元及应力缩并在锥上分别为
+\begin{equation*}
+ \xi=\frac{2\pi}{R}r(R-r)k,\qquad
+ \dif\Sigma^{\mu}=k^{\mu}\frac{L^{2}}{z^{2}}r^{2}\dif v\,\dif\varphi\,\dif r,\qquad
+ T_{kk}=\frac{L^{2}z}{3r^{2}}f'(z).
+\end{equation*}
+末项省略了期望值括号。常数紫外参考应力与零向量缩并后为零。
+固定 $r$ 时用 $\dif v=\dif z/r$，再在 $z\le r\le R$ 上对 $R-r$ 积分，便在 $z\ge\delta$ 时得到
+\begin{equation}\label{eq:bulk}
+ H_{\delta}(R)=\frac{V_{4}}{2R}\int_{\delta}^{R}
+             \frac{f'(z)}{z}(R-z)^{2}\dif z .
+\end{equation}
+
+\begin{lemma}\label{lem:bulk}
+若 $f$ 在 $(0,\infty)$ 上局部绝对连续，且有有限端点极限 $c_{\UV}$ 和 $c_{\IR}$，则
+\begin{equation}\label{eq:fixed}
+ \Average H_{\delta}(R)=-\frac{V_{4}}{R}\int_{\delta}^{R}
+                         \bigl(f(z)-f(\delta)\bigr)\dif z .
+\end{equation}
+先令 $\delta\downarrow0$，再令 $R\to\infty$，$\Average H_{\delta}$ 和 $\Secant H_{\delta}$ 均趋于 $-V_{4}[c]$。移除 $\delta$ 后，二者的紫外极限均为零。
+\end{lemma}
+\begin{proof}
+固定 $\delta$ 时，式 \eqref{eq:bulk} 的积分上端不产生边界项。
+尺度算符把 $(R-z)^{2}/R$ 变为 $-2z(1-z/R)$，故结果是
+\begin{equation*}
+ -V_{4}\int_{\delta}^{R}(1-z/R)f'(z)\dif z
+ =V_{4}(1-\delta/R)f(\delta)-\frac{V_{4}}{R}\int_{\delta}^{R}f(z)\dif z .
+\end{equation*}
+由此得到式 \eqref{eq:fixed}。在正半径的任一紧区间上，截断极限一致收敛到式 \eqref{eq:average}。
+对每个 $Z<R$，用 $c_{\IR}$ 代替 $f$ 的平均值时，误差至多为
+\begin{equation*}
+ \frac{1}{R}\int_{0}^{Z}|f(z)-c_{\IR}|\dif z
+ +\sup_{z\ge Z}|f(z)-c_{\IR}| .
+\end{equation*}
+先令 $R$、再令 $Z$ 趋于无穷。当 $R$ 很小时，用 $|f-c_{\UV}|$ 在 $(0,R)$ 上的上确界估计。
+式 \eqref{eq:secant} 给出关于 $\Secant$ 的结论。
+\end{proof}
+
+例如，在零点附近有 $z^{\alpha}$ 项且 $0<\alpha\le 1$ 时，原始积分发散。
+引理仍然适用，甚至允许红外端以 $1/\log z$ 的速度趋于常数。
+这一步不给式 \eqref{eq:flow} 的维数另加上界，也不推出未经减除的相对熵有限。
+
+\subsection{圆球角能量}
+
+令 $w=2e^{-x}$，将球面度量写成
+\begin{equation*}
+ \dif\Omega_{3}^{2}=\dif\theta^{2}+\sin^{2}\theta\,\dif\tau^{2}
+                         +\cos^{2}\theta\,\dif\varphi^{2},
+ \qquad 0\le\theta\le\frac{\pi}{2},\qquad \tau,\varphi\ \bmod 2\pi .
+\end{equation*}
+此处 $\tau$ 是角坐标。时距函数（lapse）为 $N=L\sinh x\sin\theta$。
+等角切片上的三维体积元为 $L^{3}\sinh^{2}x\cos\theta\,\dif x\,\dif\theta\,\dif\varphi$。
+令 $x_{c}=\log(2/\epsilon)$、$C=\cosh x_{c}=\epsilon^{-1}+\epsilon/4$，则
+\begin{equation}\label{eq:volume}
+ \begin{aligned}
+ 2\pi\int_{\Sigma_{\epsilon}}N\dif V_{\Sigma}
+   &=2\pi^{2}L^{4}\int_{0}^{x_{c}}\sinh^{3}x\dif x
+     =2\pi^{2}L^{4}\left(\frac{C^{3}}{3}-C+\frac{2}{3}\right),\\
+ |\mathcal{H}_{\epsilon}|&=2\pi L^{2}\int_{0}^{x_{c}}\sinh x\dif x
+     =2\pi L^{2}(C-1).
+ \end{aligned}
+\end{equation}
+分岔面 $\mathcal{H}$ 位于 $\theta=0$。
+$C$ 的奇次幂不含常数项，体积与面积的有限部分分别为 $V_{4}$ 和 $-2\pi L^{2}$。
+不变混合应力给出的洛伦兹能量密度是 $-c_{B}$，故此剖面在圆球上的体项差为 $-V_{4}[c]$，与引理~\ref{lem:bulk} 相合。
+实际截断可能改变剖面，第~\ref{sec:wall} 节将单独处理调节后的应力。
+
+\subsection{视界项的抽取}
+
+在圆盘分岔面 $r=R$ 上，对方位角积分后的面积元是 $2\pi L^{2}R\,\dif z/z^{2}$。
+考虑局域视界密度，设其流态减紫外态的期望值可写成有限和 $\sum_{n=0}^{m} a_{n}(z)(z/R)^{2n}$。
+这些幂次来自径向张量与曲面法平面的缩并。例如，标量荷只含 $n=0$ 项。
+这里对局域项作了展开假设，并要求角向与零锥处方采用相同的荷密度。任意熵泛函未必有这种表示。
+
+\begin{lemma}\label{lem:horizon}
+设 $a_{n}$ 连续且在两端均有有限极限，$a_{0}(0)=0$、$a_{0}(\infty)=[q]$，并且当 $n\ge1$ 时 $a_{n}(0)=a_{n}(\infty)=0$。
+对下式用 $\Average$ 或 $\Secant$ 抽取端点值，
+\begin{equation*}
+ Q_{\delta}(R)=2\pi L^{2}\sum_{n=0}^{m}J_{n,\delta}(R),
+ \qquad J_{n,\delta}(R)=R^{1-2n}\int_{\delta}^{R}z^{2n-2}a_{n}(z)\dif z ,
+\end{equation*}
+按规定的极限次序，所得红外值为 $-2\pi L^{2}[q]$。这恰是不变密度 $q_{B}$ 对应的角向有限部分之差。
+\end{lemma}
+\begin{proof}
+直接求导有 $\Average J_{n,\delta}=2nJ_{n,\delta}-a_{n}(R)$。
+当 $n=0$ 时积分下端完全消去。当 $n\ge1$ 时 $J_{n,\delta}$ 的截断极限为
+\begin{equation*}
+ \int_{0}^{1}v^{2n-2}a_{n}(Rv)\dif v
+ \ \longrightarrow\ \frac{a_{n}(\infty)}{2n-1}=0
+ \qquad (R\to\infty).
+\end{equation*}
+有界性保证控制收敛。对任一正半径紧区间，投影后的表达式在移除 $\delta$ 时一致收敛。
+再用式 \eqref{eq:secant} 处理 $\Secant$，用式 \eqref{eq:volume} 计算角向面积即可。
+\end{proof}
+
+视界的边缘有两点需要另行说明。
+第一，取 $u=\cosh x$，若调节后圆球相对密度超出 $[q]$ 的部分为 $g(u/C)+r_{\epsilon}(u)$，其中 $g$ 连续、$g(0)=0$ 且 $\int_{1}^{C}|r_{\epsilon}|\dif u=o(1)$，则圆球结果不变。
+这是因为额外的积分为 $C\int_{0}^{1}g(v)\dif v+o(1)$，其有限部分为零。
+第二，支撑在视界圆周上的项须另作积分。圆球上，密度 $d_{0}+o(\epsilon)$ 乘以 $2\pi L\sinh x_{c}$ 后没有有限部分。
+零锥上，与 $R$ 无关的有界密度乘以 $2\pi L\sqrt{R^{2}-\delta^{2}}/\delta$，在固定半径时给出周长项加 $O(\delta/R)$。
+更一般地，采用区域与补集对称的局域处方时，纯态的补集对称性排除了圆周有向外曲率的一次项 \cite{CHMY}。
+若仍有未抵消的圆周常数或非局域项，就须在式 \eqref{eq:identity} 中保留。

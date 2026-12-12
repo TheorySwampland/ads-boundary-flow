@@ -1,0 +1,105 @@
+\section{端点不等式的充分条件}\label{sec:criterion}
+
+现在只需比较一个斜率。用密度矩阵的正实数次幂就可以进行检验，无须对非局域熵作径向求导。
+先给出不依赖于具体场论的判据。
+
+\subsection{一阶矩附近的单侧检验}
+
+用 $\mathscr{L}$ 表示减除后的有序极限。先移除 $a$，再在半径固定时移除径向截断，最后令 $R$ 趋于无穷。
+球与零锥上的两种径向操作彼此独立，不设 $\delta=R\epsilon$ 一类的关系。
+$\mathscr{L}$ 加下划线或上划线分别表示按此顺序逐次取下极限或上极限。
+下文对不等式取极限时，操作对象是减除后的余量。一般而言，不能对两个发散级数之间的不等式直接抽取有限系数。
+
+采用式 \eqref{eq:moment} 在调节下的 $b_{R}$ 和 $k_{R}$，将必要的减除计入其中。
+矩的减除项须在 $t=0$ 处为零，由同一区域处方固定，并在求导时恰好给出约定的熵减除。
+要求所得余量满足式 \eqref{eq:identity}，至多相差在规定次序下趋于零的量。
+不得独立选择有限线性项来调节 $b_{R}'(0)$。这些相容性要求超出了光滑球面的重整化。
+
+\begin{lemma}\label{lem:test}
+设调节后的函数 $b_{R}$ 在 $[0,t_{0}]$ 上二阶连续可微，$b_{R}(0)=0$，且 $s=\mathscr{L} b_{R}'(0)$ 存在。
+对 $0<t\le t_{0}$，记
+\begin{equation}\label{eq:curvature}
+ U_{R}(t)=\frac{1}{t}\int_{0}^{t}(t-u)\max\{b_{R}''(u),0\}\dif u .
+\end{equation}
+只要右端有定义，就有 $s\ge\underline{\mathscr{L}}\,(b_{R}(t)/t)-\overline{\mathscr{L}}\,U_{R}(t)$。
+特别地，若沿某一序列 $t_{j}\downarrow0$ 有
+\begin{equation}\label{eq:test}
+ \liminf_{j\to\infty}\underline{\mathscr{L}}\,\frac{b_{R}(t_{j})}{t_{j}}\ge0,
+ \qquad
+ \lim_{j\to\infty}\overline{\mathscr{L}}\,U_{R}(t_{j})=0 ,
+\end{equation}
+则 $s\ge0$。若 $-b_{R}$ 也满足同一检验，则 $s=0$。
+\end{lemma}
+\begin{proof}
+由带积分余项的泰勒公式，
+\begin{equation*}
+ b_{R}'(0)=\frac{b_{R}(t)}{t}-\frac{1}{t}\int_{0}^{t}(t-u)b_{R}''(u)\dif u
+ \ \ge\ \frac{b_{R}(t)}{t}-U_{R}(t).
+\end{equation*}
+先在固定 $t$ 时按序取极限界，再用式 \eqref{eq:test} 的序列。对相反数应用同一论证便得 $s$ 的上界。
+\end{proof}
+
+若有一致上界 $b_{R}''\le M$ 且 $M\ge0$，则 $U_{R}(t)\le Mt/2$。
+原始对数矩在有限调节下直接求导给出
+\begin{equation}\label{eq:variance}
+ \ell_{p}''(t)=\operatorname{Var}_{p_{t}}(\log p+\Xi),\qquad
+ p_{t}=\frac{p^{1+t}e^{t\Xi}}{\tau(p^{1+t}e^{t\Xi})}.
+\end{equation}
+这是因为 $\Xi$ 与 $p$ 对易，二阶对数导数等于二阶矩减去一阶矩的平方。
+所需估计针对这些方差按正负号组合并计入约定局域项后的差值。分别控制每个广延方差可能强得多。
+
+\subsection{比较定理}
+
+\begin{theorem}[条件端点不等式]\label{thm:endpoint}
+取第~\ref{sec:endpoint} 节的数据和实有限部分。
+对式 \eqref{eq:relative} 的区域比较使用式 \eqref{eq:input}，且 $\mathscr{L}\Secant D=\cQ$。另作以下假设。
+\begin{enumerate}
+ \item 存在共同的区域构造和式 \eqref{eq:sew} 的正算符角向缝合，并满足第~\ref{sec:criterion} 节的相容减除要求。只按式 \eqref{eq:center} 转移固定的中心切割权重。
+ \item 固定这一约定后，开角区间的生成元与紫外零锥生成元具有第~\ref{sec:energy}、\ref{sec:wall} 节的应力、视界及表面表示，无额外贡献。引理~\ref{lem:bulk} 的端点应力极限及第~\ref{sec:energy} 节的局域密度与圆周条件均成立。对移动截断面，采用位移恒等式 \eqref{wall:displacement} 及估计 \eqref{wall:moment}、\eqref{wall:layer}、\eqref{wall:limit}。若截断只是对不变端点剖面的积分域作限制，也可在外表面相对有限部分为零时，直接使用式 \eqref{eq:volume} 与纯零锥积分 \eqref{eq:bulk}。
+ \item 调节后的对数矩在零附近二阶连续可微，且其差满足式 \eqref{eq:test}。
+\end{enumerate}
+则
+\begin{equation}\label{eq:result}
+ \boxed{\ \Delta F\ge-\cQ\ge0\ } .
+\end{equation}
+若正负两个方向均通过检验，则 $\Delta F=-\cQ$。
+\end{theorem}
+\begin{proof}
+由引理~\ref{lem:bulk} 和两项表面计算，计入外表面响应后，零锥和圆球的体贡献均为 $-V_{4}[c]$。
+具体而言，式 \eqref{wall:displacement} 与 \eqref{wall:moment} 消去法向力项的有限部分，式 \eqref{wall:layer} 消去剖面积分的误差常数。
+由引理~\ref{lem:horizon}，两种视界极限均为 $-2\pi L^{2}[q]$，也没有剩余圆周项。
+因此 $\mathscr{L} k_{R}=0$。固定的中心权重在调节下已经抵消。
+由式 \eqref{eq:identity}，极限 $\mathscr{L} b_{R}'(0)=\Delta F+\cQ$ 存在。
+引理~\ref{lem:test} 保证此数非负，双侧检验成立时则为零。式 \eqref{eq:result} 中的第二个不等式是输入。
+\end{proof}
+
+若能量计算给出 $\mathscr{L} k_{R}=k_{*}$，则在式 \eqref{eq:test} 下，同一证明给出 $\Delta F\ge-\cQ+k_{*}$。
+特别地，可以直接使用式 \eqref{wall:error}，无须将其中各项分别设为零。负的修正量不能径直舍去。
+
+\subsection{矩条件的作用}
+
+取一个对角密度矩阵，其本征值为 $1-p_{N}$ 和重复 $N$ 次的 $p_{N}/N$，其中 $p_{N}=1/\log N$、$N\ge3$。
+它到纯态的迹距离趋于零，且对每个固定 $t>0$，矩 $(1-p_{N})^{1+t}+p_{N}^{1+t}N^{-t}$ 趋于一。
+然而熵是 $p_{N}$ 的二元熵加 $p_{N}\log N$，故趋于一。
+此对数矩在零处的斜率趋于 $-1$，相应方差按 $\log N$ 增长。
+式 \eqref{eq:test} 的第二个界正是为了防止丢失这类贡献。这里仅举一列态的例子，不主张它有场论实现。
+
+另一项检验来自继承的拓扑因子。对连通闭三维流形上的无扭有限群规范理论，按自同构权重计数平坦丛，得到
+\begin{equation}\label{eq:finitegroup}
+ Z_{G}(M)=\frac{|\operatorname{Hom}(\pi_{1}M,G)|}{|G|},
+ \qquad Z_{G}(S^{3})=|G|^{-1},\qquad Z_{G}(S^{2}\times S^{1})=1 .
+\end{equation}
+事实上，每个共轭轨道的贡献等于稳定子阶数的倒数 \cite{DW}。
+球面真空唯一，而 $|G|>1$ 时自由能 $\log|G|$ 非零。
+采用透明缝合时，以平凡结为分支集的 $S^{3}$ 的循环分支覆盖仍是 $S^{3}$。
+对四维球内的标准圆盘，一个覆盖模型是在 $|w|^{2n}+|z|^{2}\le1$ 上取 $(w,z)\mapsto(w^{n},z)$。
+原像空间是光滑星形球，限制到边界便得到所需覆盖。
+因此若有可分离的拓扑因子，球面振幅为 $q$，则其对归一化复制因子模长的贡献为 $|q|^{1-n}$ \cite{Dong}。
+当 $|q|<1$ 且整数 $n>1$ 时此数大于一，不能单独充当普通迹为一的密度矩阵的矩。
+
+以平坦 $\mathbb{Z}_{N}$ 规范真空的电通量切割为例，$m$ 个边缘通量满足一个总和约束。
+其 $N^{m-1}$ 个解有相同的施密特权重。对零附近的实数 $t$，完整对数矩为 $-t(m-1)\log N$。
+若半径加倍使 $m$ 加倍，则周长项消去，留下的对数矩为 $t\log N$。
+熵常数为 $-\log N$，与式 \eqref{eq:finitegroup} 相合。
+若换成删去通量扇区的严格局域代数，该常数就可能丢失 \cite[第 5.2 节]{CHR}。
+这一核对用到了完整态的实数阶矩。仅凭整数阶复制数据或球面真空唯一性，都不能为相互作用流确立式 \eqref{eq:test}。

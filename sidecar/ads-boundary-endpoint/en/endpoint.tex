@@ -1,0 +1,146 @@
+\begin{summary}
+Consider a boundary renormalization group flow in $\AdS_{4}$ with the bulk theory and the radius fixed.
+We take the universal endpoint difference $\cQ\le0$ of null relative entropy as input and compare it with a real finite part of the logarithm of the sphere partition-function ratio.
+We compute the bulk modular energy by a radial average, including profiles for which the unsubtracted null integral diverges.
+Its endpoint coefficient is the negative of the renormalized hyperbolic volume.
+We give corresponding tests for the horizon charge, the outer surface and the sewing of sectors.
+An identity reduces the remaining comparison to the slope of a difference of log moments of cut states.
+Under the stated response and sewing hypotheses, a one-sided estimate near moment order one gives $\Delta F=F_{\UV}-F_{\IR}\ge-\cQ\ge0$. Two-sided control gives equality of the two drops.
+These are additional conditions on the regional construction. They are not known to follow for every flow from the smooth sphere data.
+A scalar calculation isolates the effect of a curvature improvement on this comparison.
+\end{summary}
+
+\section{Two endpoint observables}\label{sec:endpoint}
+
+A boundary condition can change the vacuum stress throughout anti-de Sitter space even when the bulk Lagrangian is fixed.
+This is why a thermodynamic comparison is useful.
+If an unnormalized angular evolution sews to a sphere amplitude, its entropy contains both the logarithm of the amplitude and the expectation of the angular generator.
+In the relative entropy along the flow the generator in both expectation values is that of the ultraviolet vacuum.
+The two energy differences have to be compared before an entropic ordering can give a partition-function inequality.
+
+Bason, Copetti, Di Pietro, Ji and Komatsu proposed an AdS free energy for nonconformal bulk theories and proved the boundary-flow result in $\AdS_{2}$ \cite{Bason}.
+We consider the relative four-dimensional question specified in \cite{Atlas}.
+The coefficient that relates the two comparisons can already be read from the following formula.
+For a disk of radius $R$ let $f(z)$ be the radial mixed component of the bulk stress along the flow in Poincaré coordinates, with endpoint values $c_{\UV}$ and $c_{\IR}$.
+After removing the perimeter term in the bulk null charge $H$, we obtain
+\begin{equation}\label{eq:average}
+ \Average H(R)=-\frac{V_{4}}{R}\int_{0}^{R}\bigl(f(z)-c_{\UV}\bigr)\dif z,
+ \qquad \Average=1-R\partial_{R},\qquad V_{4}=\frac{4\pi^{2}L^{4}}{3}.
+\end{equation}
+Here $\Average H$ is defined by applying $\Average$ at fixed radial cutoff before taking its limit.
+The infrared value is $-V_{4}(c_{\IR}-c_{\UV})$.
+The very same factor $V_{4}$ occurs in the round angular charge.
+Theorem~\ref{thm:endpoint} gives a criterion for the full comparison.
+One useful special case is the following. Remove the perimeter at two radii from the change in the log trace moment of order $1+t$, and subtract the corresponding angular endpoint change.
+If this remainder tends to zero for a sequence $t\downarrow0$ taken after the radial and infrared limits, a uniform upper bound on its second derivative near zero suffices for the sign, subject to the energy and sewing conditions below.
+Thus the criterion separates a local stress calculation from a question about the spectrum of regional states.
+
+\subsection{The fixed theory and its boundary flow}
+
+Let $L>0$. Fix a UV-complete unitary local theory on the universal cover of Lorentzian $\AdS_{4}$, stable there, with a reflection-positive continuation to $H^{4}_{L}$.
+Keep $L$, every bulk mass and coupling, curvature coupling and improvement, background contact term, global sector and spin datum fixed.
+There is no bulk deformation or dynamical gravity. No flat-space vacuum is required.
+Start at a boundary fixed point with a finite sum of Hermitian scalar perturbations
+\begin{equation}\label{eq:flow}
+ \delta I=\sum_{j}\lambda_{j}\int \dif^{3}y\,\widehat{\mathcal{O}}_{j}(y),
+ \qquad \Delta_{j}<3 .
+\end{equation}
+Include all induced boundary couplings. Additional local three-dimensional fields must belong to the initial joint system.
+Its boundary description need not have a separately conserved stress tensor.
+Marginally relevant starting perturbations are excluded.
+
+The endpoints $B_{\UV},B_{\IR}$ preserve the connected AdS isometry group.
+Each has a unique invariant vacuum, a discrete boundary radial spectrum of finite multiplicities and a finite nonzero renormalized sphere amplitude.
+There is no unfixed vacuum mixture, continuous vacuum degeneracy or spontaneous breaking of conformal symmetry.
+Exactly marginal parameters are part of the endpoint data.
+The endpoints are identified by the full renormalized vacuum and source functionals on the round $S^{3}$ and its smooth conformal representatives, with the hyperbolic bulk included.
+Identity, measure, empty bordism and sewing conventions, together with all defined global data, descend from the same UV trajectory.
+This retains emergent topological factors and forbids rescaling one endpoint or attaching or removing a sector by hand.
+Local vacuum and curvature subtractions along the nonconformal trajectory are allowed.
+
+\subsection{A real relative finite part}
+
+Use a local covariant proper-length regulator $a$ and the round geodesic defining function $w$,
+\begin{equation}\label{eq:round}
+ \dif s^{2}=\frac{L^{2}}{w^{2}}
+ \left[\dif w^{2}+\left(1-\frac{w^{2}}{4}\right)^{2}\dif\Omega_{3}^{2}\right],
+ \qquad \epsilon\le w\le 2.
+\end{equation}
+Write $[X]=X_{\IR}-X_{\UV}$ throughout. The free energy drop uses the opposite order,
+\begin{equation}\label{eq:target}
+ \Delta F=-[F]=
+ \FP_{\epsilon\downarrow0}\Ren_{a\downarrow0}
+ \left(-\log\left|\frac{Z_{B_{\UV}}(a,\epsilon)}{Z_{B_{\IR}}(a,\epsilon)}\right|\right).
+\end{equation}
+The proper-length regulator is removed at fixed $\epsilon$.
+Only the relative finite part is assumed to exist. The notation never requires an absolute bulk free energy.
+In the convention of \cite[eqs.~(1)--(3)]{Bason}, the common sphere subtraction cancels and the sign for boundary dimension three is positive.
+The modulus takes the real part of a logarithm after summing sectors. Taking the modulus of each sector first would generally give a different number.
+
+Both subtractions in \eqref{eq:target} are local and covariant.
+Allowed changes at an endpoint are polynomial in background sources, curvature, regulator extrinsic curvature and finitely many covariant derivatives, with coefficients smooth in fixed dimensionless parameters.
+They preserve the Ward identities and unitary Euclidean reality.
+At zero operator and background gauge sources, the real relative functional is invariant under every smooth change $\widehat{h}\mapsto e^{2\sigma}\widehat{h}$, with $L$ and the bulk parameters Weyl inert.
+Only this conformal class and its fixed hyperbolic filling are required.
+
+\begin{lemma}\label{lem:scheme}
+In this prescription the admissible geometric counterterms cannot shift $\Delta F$ by a finite real constant.
+\end{lemma}
+\begin{proof}
+Fixed bulk terms, including an Euler term with its assigned completion, cancel.
+For the induced round metric the volume factor is $L^{3}\epsilon^{-3}(1-\epsilon^{2}/4)^{3}$.
+The mixed extrinsic curvature is $L^{-1}(1+\epsilon^{2}/4)/(1-\epsilon^{2}/4)$ times the identity.
+Intrinsic curvature, its contractions and normal derivatives of these mixed tensors have even expansions, since a normal derivative on a scalar is $-L^{-1}\epsilon\partial_{\epsilon}$.
+Tangential derivatives of invariant tensors vanish.
+The integrated powers are $\epsilon^{-3+2j}$, never $\epsilon^{0}$.
+
+On the limiting sphere there is no independent extrinsic-curvature source.
+An intrinsic metric polynomial nonzero on the round sphere reduces there to curvature powers.
+Their integrals scale with the radius to the power $3-2j$, so no combination can supply a nonzero invariant constant.
+In particular $L^{-3}\int\sqrt{\widehat{h}}$ and $L^{-1}\int\sqrt{\widehat{h}}\,\widehat{\mathcal{R}}$ fail the Weyl identity.
+The parity-odd gravitational Chern--Simons contact ambiguity is imaginary \cite[Sec.~1]{GGK}. It disappears in \eqref{eq:target}.
+\end{proof}
+
+Nonlocal functionals, $\widehat{\mathcal{R}}^{3/2}$ and explicit powers of a defining function without a covariant source interpretation lie outside this class.
+Changing a dynamical boundary interaction changes the theory.
+The lemma concerns geometric scheme freedom. It gives no expansion for the expectation of a dynamical operator at a moving cutoff.
+
+\subsection{The entropic input}
+
+Compare the flowing vacuum $\rho_{R}$ and UV vacuum $\sigma_{R}$ on the same null cone of a boundary disk.
+Use $\delta_{\gamma}$ for flowing state minus UV state at fixed $R$.
+At a common regulator with $\operatorname{supp}\rho_{R}\subseteq\operatorname{supp}\sigma_{R}$,
+\begin{equation}\label{eq:relative}
+ \begin{aligned}
+ D(R)&=D(\rho_{R}\Vert\sigma_{R})=M(R)-\delta_{\gamma}S(R),\\
+ M(R)&=\delta_{\gamma}\langle K_{\UV,R}\rangle,\qquad K_{\UV,R}=-\log\sigma_{R}.
+ \end{aligned}
+\end{equation}
+We use the entropic endpoint ordering of \cite[Secs.~5.3 and 7]{CST} in the sense of \cite{Atlas}.
+In boundary dimension three the universal difference, normalized to zero in the UV, has sign
+\begin{equation}\label{eq:input}
+ \cQ=\mathcal{F}_{\mathrm{ent},\IR}-\mathcal{F}_{\mathrm{ent},\UV}\le 0 .
+\end{equation}
+We take this sign as input.
+Equations (5.16) and (5.19)--(5.21) of the PDF of \cite{CST} fix the convention $\Average D=D-RD'$.\footnote{The endpoint labels on the far right of (4.25) there are in the reverse order from the one obtained by inserting the flow-minus-UV differences of (4.4) and (4.24) into (4.26). We keep the order fixed by the definition in (5.19) and the sign in (5.21).}
+The last paragraph of its Sec.~7 extends irreversibility of universal relative-entropy terms to generic AdS theories with boundary flow.
+It supplies neither the value of the massive bulk correction nor an identification with \eqref{eq:target}.
+Our use of \eqref{eq:input} requires its regional construction to be the one under comparison.
+We neither derive irreversibility nor infer convexity of a finite part by subtracting two infinite relative entropies.
+
+For extraction we use a difference at two radii. The notation $\Secant X(R)$ always means applying this difference at the same regulator.
+\begin{lemma}\label{lem:secant}
+For locally absolutely continuous $X$ one has
+\begin{equation}\label{eq:secant}
+ \Secant X(R):=2X(R)-X(2R)=2R\int_{R}^{2R}\frac{\Average X(r)}{r^{2}}\dif r .
+\end{equation}
+If $\Average X$ tends to $q$, then $\Secant X$ also tends to $q$. The latter conclusion also follows from $X(R)=bR+q+o(1)$ without differentiating the remainder.
+\end{lemma}
+\begin{proof}
+Integrate $(X(r)/r)'=-\Average X(r)/r^{2}$. The resulting weights are positive and have integral one. The assertion for an affine asymptotic follows by subtraction.
+\end{proof}
+
+Thus the representation of the input used below is $\lim_{R\to\infty}\Secant D(R)=\cQ$ after the common local subtractions.
+A perimeter divergence $b(a,\delta)R$ cancels exactly, even if $D$ itself has no unsubtracted limit. Here $\delta$ denotes a Poincaré radial cutoff, distinct from $\epsilon$ in \eqref{eq:round}.
+All null expressions first remove $a$ at fixed $\delta$, then remove $\delta$ at fixed radii, and only then send $R$ to infinity.
+A realization of the entropic input in which this subtraction fails would need a separate argument.

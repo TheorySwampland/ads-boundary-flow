@@ -1,0 +1,111 @@
+\section{A sufficient condition for the endpoint inequality}\label{sec:criterion}
+
+The comparison now concerns one slope. It can be tested with positive powers of the density matrices, avoiding a radial derivative of the nonlocal entropy.
+We first formulate the test independently of a choice of field theory.
+
+\subsection{A one-sided test at order one}
+
+Write $\mathscr{L}$ for the ordered limit of subtracted expressions, first in $a$, then in the radial cutoffs at fixed radii, finally in $R$ at infinity.
+The two radial operations on the ball and the cone are independent. We use no relation such as $\delta=R\epsilon$.
+An underline or overline on $\mathscr{L}$ denotes the corresponding successive lower or upper limits.
+When applying inequalities to this notation we take ordinary limits of the remainders after subtraction. Taking the finite coefficient of an inequality between divergent series would in general be invalid.
+
+Use $b_{R}$ and $k_{R}$ of \eqref{eq:moment} at the regulator, with any required subtractions already incorporated.
+Subtractions of the moments must vanish at $t=0$, be fixed by the same regional prescription and give exactly the assigned entropy subtraction on differentiation.
+We require \eqref{eq:identity} for the resulting remainders, up to a term tending to zero in the prescribed order.
+No finite linear term can be chosen independently to adjust $b_{R}'(0)$.
+These compatibility requirements are additional to the renormalization of the smooth sphere.
+
+\begin{lemma}\label{lem:test}
+Let the regulated functions $b_{R}$ be twice continuously differentiable on $[0,t_{0}]$, with $b_{R}(0)=0$. Suppose $s=\mathscr{L} b_{R}'(0)$ exists.
+For $0<t\le t_{0}$ put
+\begin{equation}\label{eq:curvature}
+ U_{R}(t)=\frac{1}{t}\int_{0}^{t}(t-u)\max\{b_{R}''(u),0\}\dif u .
+\end{equation}
+Then $s\ge\underline{\mathscr{L}}\,(b_{R}(t)/t)-\overline{\mathscr{L}}\,U_{R}(t)$ whenever the right side is defined.
+In particular $s\ge0$ if along a sequence $t_{j}\downarrow0$
+\begin{equation}\label{eq:test}
+ \liminf_{j\to\infty}\underline{\mathscr{L}}\,\frac{b_{R}(t_{j})}{t_{j}}\ge0,
+ \qquad
+ \lim_{j\to\infty}\overline{\mathscr{L}}\,U_{R}(t_{j})=0 ,
+\end{equation}
+and $s=0$ if the test holds also for $-b_{R}$.
+\end{lemma}
+\begin{proof}
+Taylor's formula with integral remainder gives
+\begin{equation*}
+ b_{R}'(0)=\frac{b_{R}(t)}{t}-\frac{1}{t}\int_{0}^{t}(t-u)b_{R}''(u)\dif u
+ \ \ge\ \frac{b_{R}(t)}{t}-U_{R}(t).
+\end{equation*}
+Apply the ordered bounds at fixed $t$, then use the sequence in \eqref{eq:test}. The upper bound on $s$ follows by changing sign.
+\end{proof}
+
+A uniform upper bound $b_{R}''\le M$ with $M\ge0$ gives $U_{R}(t)\le Mt/2$.
+For the original logarithmic moment, differentiation at finite regulator gives the concrete second derivative
+\begin{equation}\label{eq:variance}
+ \ell_{p}''(t)=\operatorname{Var}_{p_{t}}(\log p+\Xi),\qquad
+ p_{t}=\frac{p^{1+t}e^{t\Xi}}{\tau(p^{1+t}e^{t\Xi})}.
+\end{equation}
+Indeed $\Xi$ commutes with $p$, and the second log derivative is the second moment minus the square of the first.
+The bound concerns a signed difference of these variances with the assigned local terms. Bounding each extensive variance separately can be much stronger.
+
+\subsection{The comparison theorem}
+
+\begin{theorem}[Conditional endpoint inequality]\label{thm:endpoint}
+Consider the data and the real finite part of Section~\ref{sec:endpoint}.
+Use \eqref{eq:input} for the regional comparison \eqref{eq:relative}, with $\mathscr{L}\Secant D=\cQ$.
+Assume the following.
+\begin{enumerate}
+ \item The common regional construction and the positive angular sewing \eqref{eq:sew} hold, with the compatible subtractions of Section~\ref{sec:criterion}. Only fixed central cut weights are moved as in \eqref{eq:center}.
+ \item After this convention is fixed, the open angular generator and the UV null generator have the stress, horizon and surface representations of Sections~\ref{sec:energy} and~\ref{sec:wall}, with no additional contributions. The endpoint stress limits of Lemma~\ref{lem:bulk} and the local density and circle conditions of Section~\ref{sec:energy} hold. For a moving wall use the displacement identity \eqref{wall:displacement} and estimates \eqref{wall:moment}, \eqref{wall:layer} and \eqref{wall:limit}. If the cutoff simply truncates invariant endpoint profiles, one may instead use \eqref{eq:volume} with zero relative outer finite part and the pure null integral \eqref{eq:bulk}.
+ \item The regulated log moments are twice continuously differentiable near zero and their difference satisfies \eqref{eq:test}.
+\end{enumerate}
+Then
+\begin{equation}\label{eq:result}
+ \boxed{\ \Delta F\ge-\cQ\ge0\ } .
+\end{equation}
+If the test holds for both signs, then $\Delta F=-\cQ$.
+\end{theorem}
+\begin{proof}
+The null and round bulk contributions including the outer response both give $-V_{4}[c]$ by Lemma~\ref{lem:bulk} and the two surface calculations.
+In particular \eqref{wall:displacement} and \eqref{wall:moment} remove the traction contribution, while \eqref{wall:layer} removes the integrated profile error.
+The two horizon limits both give $-2\pi L^{2}[q]$ by Lemma~\ref{lem:horizon}, with zero residual circle term.
+Thus $\mathscr{L} k_{R}=0$. Fixed central weights have already cancelled at the regulator.
+Equation \eqref{eq:identity} now gives existence of $\mathscr{L} b_{R}'(0)=\Delta F+\cQ$.
+Lemma~\ref{lem:test} makes this number nonnegative, or zero under the two-sided test.
+The second inequality in \eqref{eq:result} is the input.
+\end{proof}
+
+If the energy calculation instead yields $\mathscr{L} k_{R}=k_{*}$, the same proof gives $\Delta F\ge-\cQ+k_{*}$ under \eqref{eq:test}.
+In particular \eqref{wall:error} can be used without setting its terms separately to zero.
+A negative correction cannot simply be discarded.
+
+\subsection{Why the moment condition matters}
+
+Take a diagonal density with eigenvalues $1-p_{N}$ and $p_{N}/N$ repeated $N$ times, $p_{N}=1/\log N$, $N\ge3$.
+Its trace distance from a pure state tends to zero, and for each fixed $t>0$ the moment $(1-p_{N})^{1+t}+p_{N}^{1+t}N^{-t}$ tends to one.
+Yet its entropy tends to one, since it is the binary entropy of $p_{N}$ plus $p_{N}\log N$.
+For this log moment the slope at zero tends to $-1$ and the variance there grows as $\log N$.
+This illustrates the loss that the second bound in \eqref{eq:test} prevents. It is a sequence of states, with no claim of a field-theory realization.
+
+An inherited topological factor gives a different test.
+For an untwisted finite gauge theory on a connected closed three-manifold, counting flat bundles with their automorphism weights gives
+\begin{equation}\label{eq:finitegroup}
+ Z_{G}(M)=\frac{|\operatorname{Hom}(\pi_{1}M,G)|}{|G|},
+ \qquad Z_{G}(S^{3})=|G|^{-1},\qquad Z_{G}(S^{2}\times S^{1})=1 .
+\end{equation}
+Indeed each conjugation orbit contributes the reciprocal of its stabilizer order \cite{DW}.
+There is one sphere vacuum and a nonzero free energy $\log|G|$ for $|G|>1$.
+With transparent sewing, the cyclic cover of $S^{3}$ branched over the unknot is again $S^{3}$.
+For the standard disk in a four-ball a model of the covering map is $(w,z)\mapsto(w^{n},z)$ on $|w|^{2n}+|z|^{2}\le1$.
+Its source is a smooth star-shaped ball, and restriction to the boundary gives the asserted cover.
+Hence a separating topological factor with sphere amplitude $q$ contributes $|q|^{1-n}$ to the modulus of the normalized replica factor \cite{Dong}.
+For $|q|<1$ and integer $n>1$ this exceeds one. It cannot alone be the moment of an ordinary trace-one density.
+
+For an electric cut of a flat $\mathbb{Z}_{N}$ gauge vacuum, $m$ edge fluxes satisfy one sum constraint.
+The $N^{m-1}$ solutions have equal Schmidt weights.
+For real $t$ near zero the full log moment is $-t(m-1)\log N$.
+When doubling the radius doubles $m$, the perimeter cancels and the surviving log moment is $t\log N$.
+Its entropy constant is $-\log N$ in agreement with \eqref{eq:finitegroup}.
+A strict algebra with the flux sectors removed can lose the constant \cite[Sec.~5.2]{CHR}.
+This check uses the real moments of the full state. Neither integer replica data nor a unique sphere vacuum establishes \eqref{eq:test} for an interacting flow.

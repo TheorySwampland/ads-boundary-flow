@@ -1,0 +1,142 @@
+\section{The outer surface at finite cutoff}\label{sec:wall}
+
+All responses below are real and include the local subtractions made when removing the proper-length regulator at fixed radial cutoff. We separate the horizon charge throughout.
+
+\subsection{Round cutoff}
+
+Write $\dif s^{2}=L^{2}(\dif x^{2}+\sinh^{2}x\dif \Omega_{3}^{2})$, $x_{c}=\log(2/\epsilon)$, $C=\cosh x_{c}$, $t_{c}=\tanh x_{c}$, $A=2\pi^{2}L^{3}\sinh^{3}x_{c}$, $k_{0}=1/(Lt_{c})$.
+At one endpoint let $P_{\epsilon}(x)=\langle T^{x}{}_{x}\rangle$, $\langle T^{a}{}_{b}\rangle=H_{\epsilon}(x)\delta^{a}_{b}$, and denote the full isotropic surface response by $\tau^{a}{}_{b}$. The cutoff preserves rotations, so the radial profile need not be constant.
+
+\begin{statement}\label{wall:round}
+Suppose the angular energy is given by the bulk stress and the surface lapse response, with the angular period included. For a regular conserved bulk stress their sum is
+\begin{equation*}
+\begin{aligned}
+ E_{\epsilon}^{\mathrm{bulk}+\partial}
+ &=-\frac{ALt_{c}}{3}
+ \bigl(P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau\bigr)\\
+ &\quad+\frac{2\pi^{2}L^{4}}{3}
+ \int_{1}^{C}(1-u^{-2})P_{\epsilon}(\operatorname{arcosh}u)\dif u .
+\end{aligned}
+\end{equation*}
+\end{statement}
+
+\begin{derivation}
+The Lorentzian energy density is minus the mixed time component. Integrating the lapse over the angular period gives the volume measure. Isotropy therefore gives
+\begin{equation*}
+ E_{\epsilon}^{\mathrm{bulk}+\partial}
+ =-2\pi^{2}L^{4}\int_{0}^{x_{c}}\sinh^{3}x\,H_{\epsilon}(x)\dif x
+ -\frac{A}{3}\operatorname{tr}\tau .
+\end{equation*}
+Conservation gives $H_{\epsilon}=P_{\epsilon}+\tfrac{1}{3}\tanh x\,P_{\epsilon}'$.
+Integrate by parts using $(\sinh^{3}x\,\tanh x)'=\sinh^{3}x(3+\cosh^{-2}x)$, then set $u=\cosh x$.
+\end{derivation}
+
+\paragraph{Displacement and mixed normal derivatives.}
+Take the surface variation of the Euclidean functional $W=-\log|Z|$ to be
+\begin{equation*}
+ \int\sqrt{h}\left(-\tfrac{1}{2}\tau^{ab}\delta h_{ab}
+ +\sum_{j}\mathcal{Y}_{j}:\delta J_{j}\right),
+ \qquad J_{j}=(\nabla_{n})^{j}K^{a}{}_{b},
+\end{equation*}
+with finitely many derivatives and outward unit normal $n$.
+For a constant displacement, assume the same source Ward identity includes the bulk normal traction and all moving sources. With no further explicit source variation it reads
+\begin{equation}\label{wall:displacement}
+ \partial_{x_{c}}W=-LA\left(
+ P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau
+ -\sum_{j}\mathcal{Y}_{j}:\nabla_{n}J_{j}\right).
+\end{equation}
+Indeed $\partial_{x_{c}}h_{ab}=2Lk_{0}h_{ab}$ and $\partial_{x_{c}}J_{j}=L\nabla_{n}J_{j}$.
+Any explicit running of a cutoff source requires its own term in this identity.
+
+Sufficient asymptotics for the first term of Statement~\ref{wall:round} to have zero relative finite part are
+\begin{equation}\label{wall:moment}
+ [\partial_{x_{c}}W]=b_{3}\epsilon^{-3}+b_{1}\epsilon^{-1}+o(1),
+ \qquad [\mathcal{Y}_{j}]=d_{j}+o(\epsilon).
+\end{equation}
+Here $t_{c}$ is even in $\epsilon$, and $\nabla_{n}J_{j}$ has an even expansion starting at $O(\epsilon^{2})$, since $\nabla_{n}k_{0}=-1/(L^{2}\sinh^{2}x_{c})$.
+The first condition follows from a differentiable expansion in the geometric divergent powers and the smooth Weyl identity if displacement implements the Weyl change. For the second, a term of order $\epsilon$ would survive multiplication by $A\nabla_{n}J_{j}$. A boundary expansion assigning this coefficient solely to dimension-one scalar primaries removes it by their vanishing sphere one-point functions. The smooth Weyl identity alone supplies no such expansion.
+
+\paragraph{Boundary layer.}
+A sufficient profile estimate is
+\begin{equation}\label{wall:layer}
+ [P_{\epsilon}(\operatorname{arcosh}u)]-[c]
+ =g(u/C)+r_{\epsilon}(u),\qquad
+ g\in C([0,1]),\quad g(0)=0,\quad
+ \int_{1}^{C}|r_{\epsilon}(u)|\dif u=o(1).
+\end{equation}
+The integral of $g(u/C)$ is $C\int_{0}^{1}g(v)\dif v+o(1)$. Its $u^{-2}$-weighted integral tends to zero by dominated convergence. The constant profile integrates to $[c](C+C^{-1}-2)$. Together these conditions give
+\begin{equation*}
+ \FP_{\epsilon\downarrow0}[E_{\epsilon}^{\mathrm{bulk}+\partial}]
+ =-V_{4}[c].
+\end{equation*}
+Pointwise convergence would miss a term $C^{-1}\psi(u/C)$ with $\psi\in C_{c}^{\infty}((1/2,1))$. Its weighted integral tends to $\int_{0}^{1}\psi(v)\dif v$. This tests the estimate without asserting a physical realization.
+
+\subsection{Tangential flux on the null cone}
+
+\begin{statement}\label{wall:null}
+At the Poincaré cutoff $z=\delta$, let $G_{\delta}(z)$ and $p_{\delta}\delta^{a}_{b}$ be the flowing state minus vacuum expectations of the UV radial stress and UV surface response. Suppose the bulk profile is locally absolutely continuous up to the cutoff, obeys \eqref{eq:stress} and is independent of $R$. If the surface contribution is the tangential flux with $p_{\delta}$ independent of $R$, then
+\begin{equation*}
+\begin{aligned}
+ H^{G}_{\delta}(R)&=\frac{V_{4}}{2R}\int_{\delta}^{R}
+ \frac{G_{\delta}'(z)}{z}(R-z)^{2}\dif z,\\
+ \Average(H^{G}_{\delta}+K_{\delta}^{\parallel})
+ &=-\frac{V_{4}}{R}\int_{\delta}^{R}G_{\delta}(z)\dif z
+ +V_{4}\left(1-\frac{\delta}{R}\right)
+ \left(G_{\delta}(\delta)+\frac{3p_{\delta}}{L}\right).
+\end{aligned}
+\end{equation*}
+\end{statement}
+
+\begin{derivation}
+Put $\rho=|\symbf{x}|$. On the intersection $t=r-R$, $r=\sqrt{\rho^{2}+\delta^{2}}$, the induced area and contraction of the future unit normal with the projected modular vector are
+\begin{equation*}
+ \dif A=\frac{L^{2}\rho}{\delta r}\dif \rho\dif \varphi,\qquad
+ u\cdot\xi_{\parallel}=-\frac{2\pi L}{R}(R-r).
+\end{equation*}
+Using $\rho\dif \rho=r\dif r$, we obtain
+\begin{equation*}
+ K_{\delta}^{\parallel}
+ =\int p_{\delta}(u\cdot\xi_{\parallel})\dif A
+ =-\frac{2\pi^{2}L^{3}p_{\delta}}{\delta R}(R-\delta)^{2}.
+\end{equation*}
+Hold $\delta$ fixed, apply $\Average=1-R\partial_{R}$ and integrate the bulk term by parts.
+\end{derivation}
+
+Extend $G_{\delta}$ by zero below $\delta$. The conditions
+\begin{equation}\label{wall:limit}
+ G_{\delta}\longrightarrow f-c_{\UV}\quad(L^{1}(0,R)),
+ \qquad G_{\delta}(\delta)+3p_{\delta}/L\longrightarrow0
+\end{equation}
+for each fixed $R>0$ give the iterated limit $\delta\downarrow0$, then $R\to\infty$, equal to $-V_{4}[c]$ by Cesàro convergence. The convergence at fixed radii is uniform on positive compact intervals by \eqref{wall:limit}, so \eqref{eq:secant} gives the same limit for $\Secant$. A normal displacement term would require a separate calculation because $\xi^{z}$ need not vanish at the cutoff.
+
+\begin{remark}
+The charge insertion must include the end faces and sewing factors on an open angular interval.
+For example, suppose that on the regulated cut $T(\theta)=\exp(-\theta H)$, $T(2\pi)=T_{B}$, and one can differentiate the trace of the product below.
+For $0<\theta<2\pi$ the semigroup law gives
+\begin{equation*}
+ -2\pi\,\left.\partial_{s}\log\tau\bigl(T(2\pi-\theta)T(\theta+s)\bigr)\right|_{s=0}
+   =2\pi\langle H\rangle_{\varrho_{B}}=E_{B}.
+\end{equation*}
+An angular source variation must realize this length derivative, including any contact terms. For a periodic reparametrization $\eta$, the stationary response to $\dot{\eta}$ integrates to zero since $\int_{0}^{2\pi}\dot{\eta}\dif \tau=0$. Such a test cannot determine an additive constant or a stationary central term in the angular generator.
+\end{remark}
+
+
+\subsection{The contribution if a surface term remains}
+
+The formulas also give an explicit error when the sufficient asymptotics fail.
+Keep the $L^{1}$ convergence in \eqref{wall:limit}, but allow the second limit there to be $\eta_{0}$.
+Set
+\begin{equation*}
+ \begin{aligned}
+ B_{\epsilon}&=P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau ,\\
+ I_{\epsilon}&=\int_{1}^{C}(1-u^{-2})
+        \bigl([P_{\epsilon}(\operatorname{arcosh}u)]-[c]\bigr)\dif u .
+ \end{aligned}
+\end{equation*}
+Subtracting the round expression from the null result cancels the two $-V_{4}[c]$ terms and leaves the following part of $\lim k_{R}$, whenever the indicated finite part exists,
+\begin{equation}\label{wall:error}
+ k_{\partial}=V_{4}\eta_{0}
+   +\FP_{\epsilon\downarrow0}
+    \left\{\frac{ALt_{c}}{3}[B_{\epsilon}]-\frac{V_{4}}{2}I_{\epsilon}\right\}.
+\end{equation}
+This formula only includes the responses in Statements~\ref{wall:round} and~\ref{wall:null}. An extra displacement, corner or horizon term enters with its own null-minus-angular sign.

@@ -1,0 +1,142 @@
+\section{有限截断处的外表面}\label{sec:wall}
+
+以下响应均取实部，且已在固定径向截断下移除固有长度调节器并计入局域减除。视界荷始终另计。
+
+\subsection{圆球截断}
+
+记 $\dif s^{2}=L^{2}(\dif x^{2}+\sinh^{2}x\dif \Omega_{3}^{2})$，$x_{c}=\log(2/\epsilon)$，$C=\cosh x_{c}$，$t_{c}=\tanh x_{c}$，$A=2\pi^{2}L^{3}\sinh^{3}x_{c}$，$k_{0}=1/(Lt_{c})$。
+在任一端点，记 $P_{\epsilon}(x)=\langle T^{x}{}_{x}\rangle$，$\langle T^{a}{}_{b}\rangle=H_{\epsilon}(x)\delta^{a}_{b}$，以 $\tau^{a}{}_{b}$ 表示完整的各向同性表面响应。截断保留旋转对称性，径向剖面仍可变化。
+
+\begin{statement}\label{wall:round}
+设角向能量由体应力及表面对时距函数的响应给出，已计入角周期。若体应力正则且守恒，两项之和为
+\begin{equation*}
+\begin{aligned}
+ E_{\epsilon}^{\mathrm{bulk}+\partial}
+ &=-\frac{ALt_{c}}{3}
+ \bigl(P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau\bigr)\\
+ &\quad+\frac{2\pi^{2}L^{4}}{3}
+ \int_{1}^{C}(1-u^{-2})P_{\epsilon}(\operatorname{arcosh}u)\dif u .
+\end{aligned}
+\end{equation*}
+\end{statement}
+
+\begin{derivation}
+洛伦兹能量密度是时间混合分量的负值。时距函数沿角周期积分后给出体积测度。由各向同性，
+\begin{equation*}
+ E_{\epsilon}^{\mathrm{bulk}+\partial}
+ =-2\pi^{2}L^{4}\int_{0}^{x_{c}}\sinh^{3}x\,H_{\epsilon}(x)\dif x
+ -\frac{A}{3}\operatorname{tr}\tau .
+\end{equation*}
+守恒方程给出 $H_{\epsilon}=P_{\epsilon}+\tfrac{1}{3}\tanh x\,P_{\epsilon}'$。
+分部积分时用到 $(\sinh^{3}x\,\tanh x)'=\sinh^{3}x(3+\cosh^{-2}x)$，再令 $u=\cosh x$。
+\end{derivation}
+
+\paragraph{位移与混合指标的法向导数。}
+设欧氏泛函 $W=-\log|Z|$ 的表面变分为
+\begin{equation*}
+ \int\sqrt{h}\left(-\tfrac{1}{2}\tau^{ab}\delta h_{ab}
+ +\sum_{j}\mathcal{Y}_{j}:\delta J_{j}\right),
+ \qquad J_{j}=(\nabla_{n})^{j}K^{a}{}_{b},
+\end{equation*}
+其中导数阶数有限，外法向单位向量为 $n$。
+对常位移，假设同一源的 Ward 恒等式计入体法向应力及所有随动源。若无额外的显式源变分，则
+\begin{equation}\label{wall:displacement}
+ \partial_{x_{c}}W=-LA\left(
+ P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau
+ -\sum_{j}\mathcal{Y}_{j}:\nabla_{n}J_{j}\right).
+\end{equation}
+这是因为 $\partial_{x_{c}}h_{ab}=2Lk_{0}h_{ab}$ 且 $\partial_{x_{c}}J_{j}=L\nabla_{n}J_{j}$。
+若截断源随截断显式变化，须在此式中另计其变分。
+
+下列渐近式足以使命题~\ref{wall:round} 的首项没有相对有限部分
+\begin{equation}\label{wall:moment}
+ [\partial_{x_{c}}W]=b_{3}\epsilon^{-3}+b_{1}\epsilon^{-1}+o(1),
+ \qquad [\mathcal{Y}_{j}]=d_{j}+o(\epsilon).
+\end{equation}
+这里 $t_{c}$ 是 $\epsilon$ 的偶函数，$\nabla_{n}J_{j}$ 的偶次展开从 $O(\epsilon^{2})$ 开始，因为 $\nabla_{n}k_{0}=-1/(L^{2}\sinh^{2}x_{c})$。
+若位移实现 Weyl 变换，且几何发散幂的展开可逐项求导，则光滑 Weyl 恒等式给出第一项条件。第二项条件中，$\epsilon$ 阶的响应乘以 $A\nabla_{n}J_{j}$ 后可留下常数。若边界展开把此系数完全归于维数为一的标量初级算符，其球面单点函数为零，便可排除这一项。仅凭光滑 Weyl 恒等式得不到这种展开。
+
+\paragraph{边界层。}
+一个充分的剖面估计是
+\begin{equation}\label{wall:layer}
+ [P_{\epsilon}(\operatorname{arcosh}u)]-[c]
+ =g(u/C)+r_{\epsilon}(u),\qquad
+ g\in C([0,1]),\quad g(0)=0,\quad
+ \int_{1}^{C}|r_{\epsilon}(u)|\dif u=o(1).
+\end{equation}
+其中 $g(u/C)$ 的积分为 $C\int_{0}^{1}g(v)\dif v+o(1)$。其 $u^{-2}$ 加权积分由控制收敛定理趋于零。常数剖面的积分为 $[c](C+C^{-1}-2)$。合并以上条件即得
+\begin{equation*}
+ \FP_{\epsilon\downarrow0}[E_{\epsilon}^{\mathrm{bulk}+\partial}]
+ =-V_{4}[c].
+\end{equation*}
+仅有逐点收敛会漏掉 $C^{-1}\psi(u/C)$ 这样的项，其中 $\psi\in C_{c}^{\infty}((1/2,1))$。它的加权积分趋于 $\int_{0}^{1}\psi(v)\dif v$。这个例子仅检验估计的强弱，未假定存在对应的物理模型。
+
+\subsection{零锥上的切向通量}
+
+\begin{statement}\label{wall:null}
+在庞加莱截断 $z=\delta$ 处，以 $G_{\delta}(z)$ 和 $p_{\delta}\delta^{a}_{b}$ 分别表示流态与紫外真空对同一紫外径向应力及表面响应的期望差。假设体剖面局部绝对连续直至截断面，满足式 \eqref{eq:stress}，不显含 $R$。若表面贡献为切向通量，且 $p_{\delta}$ 与 $R$ 无关，则
+\begin{equation*}
+\begin{aligned}
+ H^{G}_{\delta}(R)&=\frac{V_{4}}{2R}\int_{\delta}^{R}
+ \frac{G_{\delta}'(z)}{z}(R-z)^{2}\dif z,\\
+ \Average(H^{G}_{\delta}+K_{\delta}^{\parallel})
+ &=-\frac{V_{4}}{R}\int_{\delta}^{R}G_{\delta}(z)\dif z
+ +V_{4}\left(1-\frac{\delta}{R}\right)
+ \left(G_{\delta}(\delta)+\frac{3p_{\delta}}{L}\right).
+\end{aligned}
+\end{equation*}
+\end{statement}
+
+\begin{derivation}
+记 $\rho=|\symbf{x}|$。在交面 $t=r-R$，$r=\sqrt{\rho^{2}+\delta^{2}}$ 上，诱导面积及未来指向的单位法向量与模矢量切向投影的内积为
+\begin{equation*}
+ \dif A=\frac{L^{2}\rho}{\delta r}\dif \rho\dif \varphi,\qquad
+ u\cdot\xi_{\parallel}=-\frac{2\pi L}{R}(R-r).
+\end{equation*}
+由 $\rho\dif \rho=r\dif r$ 得到
+\begin{equation*}
+ K_{\delta}^{\parallel}
+ =\int p_{\delta}(u\cdot\xi_{\parallel})\dif A
+ =-\frac{2\pi^{2}L^{3}p_{\delta}}{\delta R}(R-\delta)^{2}.
+\end{equation*}
+固定 $\delta$，施加 $\Average=1-R\partial_{R}$ 并对体项分部积分。
+\end{derivation}
+
+将 $G_{\delta}$ 在 $\delta$ 以下延拓为零。若对每个固定的 $R>0$ 有
+\begin{equation}\label{wall:limit}
+ G_{\delta}\longrightarrow f-c_{\UV}\quad(L^{1}(0,R)),
+ \qquad G_{\delta}(\delta)+3p_{\delta}/L\longrightarrow0
+\end{equation}
+则先取 $\delta\downarrow0$，再取 $R\to\infty$，所得极限为 $-V_{4}[c]$，这由 Cesàro 收敛给出。式 \eqref{wall:limit} 还保证截断极限在正半径紧区间上一致，故由式 \eqref{eq:secant}，$\Secant$ 给出同一极限。法向位移项须另算，因为 $\xi^{z}$ 在截断处未必为零。
+
+\begin{remark}
+荷的插入须在开角区间上连同端面与缝合因子确定。
+例如，设调节后的切割上有 $T(\theta)=\exp(-\theta H)$、$T(2\pi)=T_{B}$，且下式的乘积之迹可以求导。
+当 $0<\theta<2\pi$ 时，由半群性质得
+\begin{equation*}
+ -2\pi\,\left.\partial_{s}\log\tau\bigl(T(2\pi-\theta)T(\theta+s)\bigr)\right|_{s=0}
+   =2\pi\langle H\rangle_{\varrho_{B}}=E_{B}.
+\end{equation*}
+角向源变分须实现这个区间长度导数，并计入所有接触项。对周期重参数化 $\eta$，静态响应中乘以 $\dot{\eta}$ 的项积分为零，因为 $\int_{0}^{2\pi}\dot{\eta}\dif \tau=0$。这种检验无法确定角生成元的加性常数或静态中心项。
+\end{remark}
+
+
+\subsection{保留表面余项时的贡献}
+
+即便上述充分渐近条件失效，仍可由公式读出误差。
+保留式 \eqref{wall:limit} 的 $L^{1}$ 收敛，允许其中的第二个极限为 $\eta_{0}$。
+令
+\begin{equation*}
+ \begin{aligned}
+ B_{\epsilon}&=P_{\epsilon}(x_{c})+k_{0}\operatorname{tr}\tau ,\\
+ I_{\epsilon}&=\int_{1}^{C}(1-u^{-2})
+        \bigl([P_{\epsilon}(\operatorname{arcosh}u)]-[c]\bigr)\dif u .
+ \end{aligned}
+\end{equation*}
+从零锥结果中扣除圆球表达式，两个 $-V_{4}[c]$ 项相消。若下式的有限部分存在，$\lim k_{R}$ 中来自体和外表面的部分便是
+\begin{equation}\label{wall:error}
+ k_{\partial}=V_{4}\eta_{0}
+   +\FP_{\epsilon\downarrow0}
+    \left\{\frac{ALt_{c}}{3}[B_{\epsilon}]-\frac{V_{4}}{2}I_{\epsilon}\right\}.
+\end{equation}
+这一公式仅包含命题~\ref{wall:round} 与~\ref{wall:null} 中的响应。额外的位移、角点或视界项仍须按零锥减角向的次序计入。

@@ -1,0 +1,119 @@
+\section{A scalar test of the energy correction}\label{sec:scalar}
+
+For one free real scalar write
+\begin{equation*}
+ \nu=\sqrt{9/4+m_{\mathrm{eff}}^{2}L^{2}},\qquad
+ 0<\nu<1,\qquad \Delta_{\pm}=3/2\pm\nu .
+\end{equation*}
+The positive deformation by $\widehat{\mathcal{O}}_{-}^{2}$, of dimension $3-2\nu$, runs from alternate to standard quantization.
+In this section a subscript $-+$ means alternate minus standard, in the same order as $\Delta F$.
+The determinant is known \cite[Sec.~3]{GK}, \cite[Table~I]{Bason}.
+The derivative on the positive branch is $-\pi\nu(1-4\nu^{2})\tan(\pi\nu)/48$.
+The alternate branch takes the same function of the signed spectral parameter at $-\nu$.
+Subtracting and using coincidence of the branches at zero gives
+\begin{equation}\label{eq:det}
+ A(\nu)=F_{-}-F_{+}
+     =\frac{\pi}{24}\int_{0}^{\nu}u(1-4u^{2})\tan(\pi u)\dif u>0 .
+\end{equation}
+The two sign changes at $u=1/2$ cancel, and $A'(1/2)=1/12$ by the removable limit.
+This establishes the sign for this family independently of Theorem~\ref{thm:endpoint}.
+The useful test here is the size of the difference between the entropy constant and $-A$.
+
+\subsection{A local calculation}
+
+At coincident points the relative propagator is finite.
+At Euclidean boundary momentum $p$, the two Green kernels in the Poincaré patch are
+\begin{equation*}
+ \mathcal{G}_{\pm}(p;z,z')=\frac{(zz')^{3/2}}{L^{2}}
+ I_{\pm\nu}(p z_{<})K_{\nu}(p z_{>}) .
+\end{equation*}
+Here $z_{<}$ and $z_{>}$ are the lesser and greater arguments. Boundary falloff and regularity fix the two solutions, and the Bessel Wronskian fixes the unit source.
+Use $I_{-\nu}-I_{\nu}=2\sin(\pi\nu)K_{\nu}/\pi$ and integrate the difference against $\dif^{3}p/(2\pi)^{3}$ at $z=z'$ to obtain
+\begin{equation}\label{eq:coincident}
+ \begin{aligned}
+ v_{-+}&=\langle\phi^{2}\rangle_{-}-\langle\phi^{2}\rangle_{+}
+ =\frac{\sin(\pi\nu)}{\pi^{3}L^{2}}\int_{0}^{\infty}y^{2}K_{\nu}(y)^{2}\dif y\\
+ &=\frac{(1-4\nu^{2})\tan(\pi\nu)}{32\pi L^{2}}
+ =\frac{L^{2}}{\nu V_{4}}A'(\nu).
+ \end{aligned}
+\end{equation}
+For the integral, insert twice the representation
+$K_{\nu}(y)=\tfrac{1}{2}(y/2)^{\nu}\int_{0}^{\infty}s^{-\nu-1}e^{-s-y^{2}/(4s)}\dif s$.
+The Gaussian moment gives $\Gamma(3/2+\nu)$.
+Changing the remaining two variables to their sum and the fraction carried by the first gives $\Gamma(3/2-\nu)B(3/2,3/2)$.
+Since $B(3/2,3/2)=\pi/8$, gamma reflection gives the displayed result.
+
+The bulk contact terms are common. The wave equation and constancy of $v_{-+}$ give $\langle(\nabla\phi)^{2}\rangle_{-+}=-m_{\mathrm{eff}}^{2}v_{-+}$ by applying $\mdwhtsquare$ to $\phi^{2}$.
+Invariance fixes the derivative tensor to one quarter of its trace times the metric.
+Using \eqref{eq:scalarstress} and the horizon charge of Statement~\ref{st:scalar} yields
+\begin{equation}\label{eq:energytest}
+ \begin{aligned}
+ c_{-+}&=-\frac{m_{0}^{2}}{4}v_{-+},\qquad
+ Q_{\mathcal{H},-+}=-4\pi^{2}\kappa L^{2}v_{-+},\\
+ -V_{4}c_{-+}+Q_{\mathcal{H},-+}
+ &=\frac{V_{4}m_{\mathrm{eff}}^{2}}{4}v_{-+}
+   =\frac{\nu^{2}-9/4}{4\nu}A'(\nu).
+ \end{aligned}
+\end{equation}
+
+\subsection{An independent thermal calculation}
+
+We specify the entropy prescription so that this test can be made without differentiating a replica partition function.
+Use the spatial diagonal of the difference of the two Bose entropy kernels on the complete AdS Rindler wedge, evaluated at inverse angular temperature $2\pi$.
+For the difference take the common heat-kernel representation in Appendix~\ref{sec:spectrum}, then restrict the trace to the geodesic ball and take its finite part.
+This localizes the trace of the fixed operators. A boundary wall that changes their domains is a separate regulator.
+
+\begin{theorem}[Scalar spectral identity]\label{thm:scalar}
+In this prescription the difference $S^{\mathrm{sp}}_{-+}$ of the two thermal entropy constants is
+\begin{equation}\label{eq:spectrum}
+ \boxed{\quad S^{\mathrm{sp}}_{-+}
+ =-A(\nu)+\frac{\nu^{2}-9/4}{4\nu}A'(\nu) .\quad}
+\end{equation}
+Here $S^{\mathrm{sp}}_{-+}$ is a difference of entropies, distinct from the relative entropy $D$.
+\end{theorem}
+\begin{proof}
+Lemma~\ref{lem:resolvent} gives the radial density of states. Lemma~\ref{lem:trace} integrates the transverse spectrum and identifies the finite part of the localized thermal trace.
+The evaluation in Lemma~\ref{lem:evaluation} gives \eqref{eq:spectrum} using only the integral in \eqref{eq:det}.
+\end{proof}
+
+The second term in \eqref{eq:spectrum} therefore agrees with \eqref{eq:energytest}, including the improvement.
+At $\nu=1/2$, $\kappa=1/6$ and $m_{0}=0$, all of it comes from the horizon, and
+\begin{equation*}
+ S^{\mathrm{sp}}_{-+}(1/2)=-\frac{1}{12}-\frac{\zeta(3)}{8\pi^{2}} .
+\end{equation*}
+For the value of $A(1/2)$ integrate \eqref{eq:det} by parts against $\log\cos(\pi u)$.
+Expand $\log(2\cos(\pi u))$ in its Abel-summed cosine series.
+The constant integrates to zero against $1-12u^{2}$, and
+$\int_{0}^{1/2}u^{2}\cos(2\pi n u)\dif u=(-1)^{n}/(4\pi^{2}n^{2})$, giving $\zeta(3)/(8\pi^{2})$.
+At the nonconformal example $\nu=3/4$ one finds $A\simeq0.04233682$ and $S^{\mathrm{sp}}_{-+}\simeq-0.11136595$.
+The different magnitudes are a direct warning against dropping the energy.
+
+The planar replica expression in \cite[eq.~(49), Sec.~3.2 and footnote~2]{MST} involves an integral of $u\tan(\pi u)$ with a pole at $1/2$.
+Its low-dimensional qualification is material. The regular result above pertains to the specified thermal trace and makes no assertion about an interchange of limits in that replica prescription.
+
+\begin{fact}
+Take $n$ independent identical scalars, initially all in alternate quantization, with the same fixed improvement and no other interaction.
+For a derivative-free boundary coupling $\tfrac{1}{2}\widehat{\mathcal{O}}^{T}B\widehat{\mathcal{O}}$, where $B=B^{T}\succeq0$ has rank $r$, the same calculation gives
+\begin{equation}\label{eq:rank}
+ \Delta F=rA(\nu),\qquad
+ S^{\mathrm{sp}}_{\UV}-S^{\mathrm{sp}}_{\IR}=rS^{\mathrm{sp}}_{-+}.
+\end{equation}
+Indeed an orthogonal rotation diagonalizes $B$ while preserving the Gaussian bulk measure and the two-point kernel.
+Each of the $r$ positive eigenvalues switches one channel to standard quantization. Each zero eigenvalue leaves the channel unchanged.
+The products of determinants and the sums of oscillator entropies give \eqref{eq:rank}. The drop is strictly positive for $r>0$.
+This reduction uses equality of the masses. Diagonalizing $B$ need not preserve a mass matrix with distinct eigenvalues.
+\end{fact}
+
+\subsection{Scope}
+
+The entropic input is used only for its endpoint ordering.
+Theorem~\ref{thm:endpoint} explains how a local energy calculation and control of regional moments suffice to turn it into the real inequality \eqref{eq:result}.
+Smooth sphere convergence does not provide a bound on the variance difference \eqref{eq:variance}.
+Nor does it fix the full open angular insertion or exclude the boundary layer in Section~\ref{sec:wall}.
+The scalar identity tests the energy coefficient at the endpoints. It does not prove these hypotheses for arbitrary interacting trajectories.
+
+The distinction from a running sphere function is physical.
+In the scalar example the whole interval $0<\nu<1$ obeys \eqref{eq:det}, whereas a monotone polynomial subtraction in the specific prescription of \cite[Sec.~VI.1]{Scardino} exists only for $\nu\le\sqrt{37/13}/2$.
+A separate three-sphere interpolant can turn upward before the IR endpoint \cite{Santoni}.
+The bulk deformations and interior spheres of \cite[Sec.~4.3]{Abate} address a different variation of the theory.
+We claim neither a monotone running sphere function nor strictness or a classification of equality in the conditional inequality.

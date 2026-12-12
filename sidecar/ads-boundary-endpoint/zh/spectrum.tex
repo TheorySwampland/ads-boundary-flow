@@ -1,0 +1,215 @@
+\section{标量热迹的求值}\label{sec:spectrum}
+
+本附录从谱出发证明式 \eqref{eq:spectrum}。特别要核实的是，截断同时限制径向坐标时，把横向密度转成有限部分的系数仍为 $-2\pi$。
+
+\subsection{径向问题和相对谱密度}
+
+采用 AdS 林德勒楔的度量 \cite[第 2 节]{Sugishita}，
+\begin{equation*}
+ \dif s^{2}=L^{2}\left(-(r^{2}-1)\dif t^{2}
+   +\frac{\dif r^{2}}{r^{2}-1}+r^{2}\dif s^{2}_{H^{2}}\right),
+ \qquad r=\coth u,\qquad 0<u<\infty .
+\end{equation*}
+单位 $H^{2}$ 上，$-\nabla^{2}$ 的本征值为 $k^{2}+1/4$，单位面积谱测度为 $k\tanh(\pi k)\dif k/(2\pi)$ \cite{CH}。
+将模态写成 $e^{-i\omega t}Y_{k}\psi(u)/r$ 后，克莱因–戈尔登方程化为 $L^{2}(\dif u)$ 上的 $P\psi=\omega^{2}\psi$，其中
+\begin{equation}\label{eq:radial}
+ P=-\partial_{u}^{2}+\frac{\nu^{2}-1/4}{\sinh^{2}u}
+                      +\frac{k^{2}+1/4}{\cosh^{2}u}.
+\end{equation}
+在零点两个 Frobenius 解都平方可积，无穷远是极限点。
+自伴实现 $P_{\pm}$ 在零点选取纯支 $u^{1/2\pm\nu}$，即令另一支的系数为零 \cite[第 9 章]{Teschl}。
+对 $s>0$，用 $H_{\pm}(s;u,v)$ 表示相应热核。
+
+\begin{lemma}\label{lem:resolvent}
+固定 $k\ge0$ 时，差 $H_{-}-H_{+}$ 逐点非负。对几乎处处的 $s>0$，
+\begin{equation}\label{eq:density}
+ \begin{aligned}
+ \int_{0}^{\infty}(H_{-}-H_{+})(s;u,u)\dif u
+   &=\int_{0}^{\infty}e^{-s\omega^{2}}
+         \bigl(K_{\nu}^{*}(k-\omega)+K_{\nu}^{*}(k+\omega)\bigr)\dif\omega,\\
+ K_{\nu}^{*}(x)&=\frac{\sin(\pi\nu)}{2\bigl(\cosh(\pi x)+\cos(\pi\nu)\bigr)} .
+ \end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+令 $\omega=ip$，其中 $p>0$，并令 $y=\tanh^{2}u$。
+对两个符号分别记 $a_{\pm}=(1\pm\nu+p+ik)/2$、$b_{\pm}=(1\pm\nu+p-ik)/2$、$c_{\pm}=1\pm\nu$。
+代入式 \eqref{eq:radial} 可得 $(P+p^{2})\phi=0$ 在左端首项系数为一的解
+\begin{equation*}
+ \phi_{\pm}=y^{1/4\pm\nu/2}(1-y)^{p/2}
+ {}_{2}F_{1}(a_{\pm},b_{\pm};c_{\pm};y).
+\end{equation*}
+去掉前因子后，其级数系数均为正。用 $y=1$ 处的连接公式，得 $e^{pu}$ 的系数
+\begin{equation}\label{eq:jost}
+ A_{\pm}(p)=2^{-p}
+       \frac{\Gamma(1\pm\nu)\Gamma(p)}{\Gamma(a_{\pm})\Gamma(b_{\pm})}>0 .
+\end{equation}
+因 $c_{\pm}-a_{\pm}-b_{\pm}=-p$，先作欧拉变换再作高斯求和即可涵盖正整数 $p$。
+取右端解 $w\sim e^{-pu}$，用 $\phi_{+}\int_{u}^{\infty}\phi_{+}(v)^{-2}\dif v$ 降阶可知它为正。
+约定 $W(f,g)=f'g-fg'$。则 $W_{\pm}=W(\phi_{\pm},w)=2pA_{\pm}$，格林核为 $\phi_{\pm}(u_{<})w(u_{>})/W_{\pm}$。
+零点附近平方可积，尾部按 $|u-v|$ 指数衰减，故这些核对所有 $p>0$ 都给出有界逆。特别地，$P_{\pm}\ge0$。
+由朗斯基行列式 $W(\phi_{+},\phi_{-})=2\nu$，得正的核差
+\begin{equation*}
+ (P_{-}+p^{2})^{-1}-(P_{+}+p^{2})^{-1}
+       =\frac{2\nu}{W_{-}W_{+}}\,w\otimes w .
+\end{equation*}
+两个预解算符都保持函数的非负性。
+迭代后取 $(1+sP_{\pm}/n)^{-n}$ 的强极限，就得到热半群作用在非负函数上的排序。
+内部核的连续性给出逐点排序。此处利用的是核的正性次序，无须假定指数函数具有算符单调性。
+
+为直接计算迹，用点表示 $\partial_{p^{2}}$。
+则 $\partial_{u}W(\dot{\phi}_{\pm},w)=\phi_{\pm}w$。因首项系数已固定且 $\nu<1$，左边的朗斯基行列式在零端趋于零。
+在 $u=T$ 处，它与 $W_{\pm}$ 之比为
+$\partial_{p^{2}}\log A_{\pm}+(T+1/(2p))/(2p)+o(1)$。
+事实上，增长解的相对修正指数趋零，对 $p$ 求导后至多多出关于 $T$ 的多项式因子。
+这从式 \eqref{eq:radial} 中指数衰减势的常数变易法或 $y=1$ 处的展开均可得出。
+公共项抵消，积分给出
+\begin{equation}\label{eq:resolvent}
+ \Tr\bigl((P_{-}+p^{2})^{-1}-(P_{+}+p^{2})^{-1}\bigr)
+    =\frac{D_{k}(p)}{2p},\qquad
+ D_{k}(p)=\partial_{p}\log\frac{A_{-}(p)}{A_{+}(p)} .
+\end{equation}
+
+对数求导时公共伽马因子消去。
+余下的对数伽马函数的导数之差在 $\operatorname{Re}p>0$ 全纯，在闭半平面连续，固定 $k$ 时在无穷远为 $O(1/|p|)$。
+反射公式 $\psi(1-z)-\psi(z)=\pi\cot(\pi z)$ 给出
+\begin{equation*}
+ \operatorname{Re}D_{k}(i\omega)
+   =\pi\bigl(K_{\nu}^{*}(k-\omega)+K_{\nu}^{*}(k+\omega)\bigr).
+\end{equation*}
+由半平面泊松公式，在实数 $p>0$ 处，$D_{k}(p)/(2p)$ 就是两个 $K_{\nu}^{*}$ 之和在正半轴上关于 $\dif\omega/(p^{2}+\omega^{2})$ 的积分。
+
+这正是式 \eqref{eq:density} 右边关于 $s$ 的拉普拉斯变换。
+对左边，先将算符压缩到 $0<u<\infty$ 内的紧区间。
+其上具有连续核的正预解算符之迹等于对角积分。
+由谱定理及各项非负性，可分别计算压缩热迹的拉普拉斯变换。
+相减后用紧区间穷尽半轴，已证的逐点次序允许对差用单调收敛定理。
+再用式 \eqref{eq:resolvent} 及拉普拉斯变换的唯一性即得结论。
+\end{proof}
+
+
+\subsection{径向与横向相互关联的圆球截断}
+
+记 $h(\omega)$ 为玻色振子的熵，$g_{\nu}$ 为对相对谱密度作横向积分的结果，
+\begin{equation}\label{eq:bose}
+ \begin{aligned}
+ h(\omega)&=\frac{2\pi|\omega|}{e^{2\pi|\omega|}-1}
+                       -\log(1-e^{-2\pi|\omega|}),\\
+ g_{\nu}(\omega)&=\frac{1}{2\pi}(f_{0}*K_{\nu}^{*})(\omega),
+ \qquad f_{0}(k)=k\tanh(\pi k) .
+ \end{aligned}
+\end{equation}
+卷积在整个实轴上进行。$f_{0}$ 的偶性对应式 \eqref{eq:density} 的两个核项。
+固定 $0<\nu<1$ 时，核指数衰减，故 $g_{\nu}(\omega)=O(1+|\omega|)$。
+$h$ 的对数奇性可积，尾部指数衰减。
+
+\begin{lemma}\label{lem:trace}
+单位横向面积上的积分热熵差为有限正值。按第~\ref{sec:scalar} 节的处方，其圆球有限部分为
+\begin{equation}\label{eq:thermaltrace}
+ S^{\mathrm{sp}}_{-+}=-2\pi\int_{0}^{\infty}g_{\nu}(\omega)h(\omega)\dif\omega .
+\end{equation}
+\end{lemma}
+\begin{proof}
+对 $x>0$，函数 $h(\sqrt{x})$ 在无穷远趋于零，且满足
+\begin{equation*}
+ -\partial_{x}h(\sqrt{x})=2\pi^{2}\sum_{m\ge1}m e^{-2\pi m\sqrt{x}},\qquad
+ e^{-b\sqrt{x}}=\frac{b}{2\sqrt{\pi}}\int_{0}^{\infty}
+            s^{-3/2}e^{-b^{2}/(4s)}e^{-sx}\dif s\quad(b>0).
+\end{equation*}
+第二式是高斯积分。对 $x$ 积分到无穷远，可把 $h(\sqrt{x})$ 写成热核关于 $s$ 的绝对连续正测度的混合。
+将引理~\ref{lem:resolvent} 的对角热核差对此测度及横向谱测度积分，得到非负径向密度 $j_{\nu}(u)$。
+由 Tonelli 定理与式 \eqref{eq:density}，
+\begin{equation*}
+ \int_{0}^{\infty}j_{\nu}(u)\dif u
+       =\int_{0}^{\infty}g_{\nu}(\omega)h(\omega)\dif\omega\in(0,\infty).
+\end{equation*}
+这也允许在球半径固定时移除共同的短时截断。
+
+在欧氏嵌入中，以单位 $H^{2}$ 上选定原点到考察点的距离为 $v$，则 $\cosh x=r\cosh v$。
+这是因为双曲面的时间分量为 $Lr\cosh v$，旋转二平面内的半径为 $L\sqrt{r^{2}-1}$。
+故给定 $u$ 时可用的横向面积为 $2\pi(C\tanh u-1)_{+}$。
+取 $u_{c}=\operatorname{arccoth}C$，将局域迹除以 $2\pi$ 得
+\begin{equation*}
+ C\int_{0}^{\infty}\tanh u\,j_{\nu}(u)\dif u
+ -\int_{0}^{\infty}j_{\nu}(u)\dif u
+ +\int_{0}^{u_{c}}(1-C\tanh u)j_{\nu}(u)\dif u .
+\end{equation*}
+第一项没有关于 $\epsilon$ 的常数项。末项介于零与 $\int_{0}^{u_{c}}j_{\nu}(u)\dif u=o(1)$ 之间，其中用到了可积性。式 \eqref{eq:thermaltrace} 得证。
+\end{proof}
+
+
+\subsection{傅里叶求值}
+
+\begin{lemma}\label{lem:evaluation}
+式 \eqref{eq:thermaltrace} 的积分值为式 \eqref{eq:spectrum} 的右端。
+横向卷积还具有如下表达式，
+\begin{equation}\label{eq:g}
+ g_{\nu}(\omega)=
+ \frac{2\nu\omega\sinh(2\pi\omega)
+        +(\omega^{2}+1/4-\nu^{2})\sin(2\pi\nu)}
+ {4\pi\bigl(\cosh(2\pi\omega)+\cos(2\pi\nu)\bigr)} .
+\end{equation}
+当 $\nu=1/2$ 时，上式化为 $\omega\coth(\pi\omega)/(4\pi)$，零点取其连续值。
+\end{lemma}
+\begin{proof}
+采用 $\widehat{f}(q)=\int_{\RR}e^{-iqx}f(x)\dif x$。所需变换为
+\begin{equation}\label{eq:transform}
+ \begin{aligned}
+ \widehat{K_{\nu}^{*}}(q)&=\frac{\sinh(\nu q)}{\sinh q},&
+ \widehat{f}_{0}(q)&=\partial_{q}\operatorname{pv}\frac{1}{\sinh(q/2)},\\
+ \widehat{h}(q)&=\frac{\pi}{q}\coth(q/2)-\frac{\pi}{2\sinh^{2}(q/2)},&
+ \widehat{h}(0)&=\pi/3 .
+ \end{aligned}
+\end{equation}
+第一式可在 $q>0$ 时将积分路径下移 $2i$。
+两极点 $-i(1\mp\nu)$ 的留数相加再乘 $-2\pi i$，得 $e^{-(1-\nu)q}-e^{-(1+\nu)q}$。
+除以 $1-e^{-2q}$ 再用偶性即可。
+对第二式，用 $y=e^{2\pi x}$ 的贝塔积分可得 $\pi/\cosh^{2}(\pi x)$ 的变换为 $q/\sinh(q/2)$。
+由奇性，$\tanh(\pi x)$ 的变换确定为 $-i\operatorname{pv}(1/\sinh(q/2))$。乘以 $x$ 就给出式 \eqref{eq:transform} 中的导数。
+对末式，将 $h$ 的指数级数逐项积分。在 $q=0$ 处的收敛保证了绝对可积性。
+得到 $8\pi\sum_{m\ge1}(2\pi m)^{2}/((2\pi m)^{2}+q^{2})^{2}$，对 $\coth(q/2)$ 的部分分式展开求导即可求和。
+
+以下傅里叶积分中的 $\operatorname{fp}$ 指在积分下端截断 $q=\eta\downarrow0$ 时取常数项。
+它来自对主值分布求导，与式 \eqref{eq:target} 的物理减除无关。特别地，
+\begin{equation*}
+ \widehat{g}_{\nu}(q)=-\frac{1}{8\pi}\operatorname{fp}
+                        \frac{\sinh(\nu q)}{\sinh^{3}(q/2)} .
+\end{equation*}
+这里没有任意的狄拉克项。在 $|q|>\eta$ 上对光滑检验函数分部积分时，因 $1/\sinh(q/2)$ 的洛朗级数只含奇次幂，两下端只产生补偿发散的负幂项。
+求式 \eqref{eq:thermaltrace} 时可将分布 $\widehat{f}_{0}$ 与 $\widehat{K_{\nu}^{*}}\widehat{h}$ 配对，后者由式 \eqref{eq:transform} 知为 Schwartz 函数。
+利用偶性得
+\begin{equation}\label{eq:parseval}
+ S^{\mathrm{sp}}_{-+}=\frac{1}{8}\operatorname{fp}\int_{0}^{\infty}
+   \frac{\sinh(\nu q)}{\sinh^{3}(q/2)}
+   \left(\frac{\coth(q/2)}{q}-\frac{1}{2\sinh^{2}(q/2)}\right)\dif q .
+\end{equation}
+
+为计算此式，对正奇数 $m$ 及 $|\operatorname{Re}z|<m/2$ 定义
+\begin{equation*}
+ J_{m}(z)=\operatorname{fp}\int_{0}^{\infty}\sinh(zq)U_{m}(q)\dif q,\qquad
+ U_{m}(q)=\sinh^{-m}(q/2).
+\end{equation*}
+零点附近的展开仅含偶次幂。减除有限个负幂后，由局部一致控制，积分在此带域内全纯。
+当 $m=1$ 时，按 $e^{-q}$ 展开得到 $2z\sum_{n\ge0}((n+1/2)^{2}-z^{2})^{-1}=\pi\tan(\pi z)$。
+由 $4U_{m}''=m^{2}U_{m}+m(m+1)U_{m+2}$，两次分部积分得
+\begin{equation*}
+ J_{m+2}(z)=\frac{4z^{2}-m^{2}}{m(m+1)}J_{m}(z).
+\end{equation*}
+零端的边界表达式仅含奇次幂，故没有常数项。
+递推式起初在较窄的带域内成立。全纯延拓并补上可去点给出
+\begin{equation}\label{eq:J}
+ J_{3}(z)=2\pi(z^{2}-1/4)\tan(\pi z),\qquad
+ J_{5}(z)=\frac{z^{2}-9/4}{3}J_{3}(z).
+\end{equation}
+对 $\widehat{g}_{\nu}$ 作逆变换，得 $g_{\nu}(\omega)=-\operatorname{Re}J_{3}(\nu+i\omega)/(8\pi^{2})$，即式 \eqref{eq:g}。
+对式 \eqref{eq:parseval} 求导时，采用相同的局部一致减除，并用 $U_{3}'=-3U_{3}\coth(q/2)/2$。
+作一次分部积分，端点仍然没有常数项，得到
+\begin{equation*}
+ \frac{\dif S^{\mathrm{sp}}_{-+}}{\dif\nu}
+ =\frac{\nu}{12}J_{3}(\nu)-\frac{1}{16}J_{5}'(\nu)
+ =-A'(\nu)+\frac{\dif}{\dif\nu}
+       \left(\frac{\nu^{2}-9/4}{4\nu}A'(\nu)\right).
+\end{equation*}
+各项积分在 $\nu=0$ 处的连续极限均为零。对热迹可直接在式 \eqref{eq:bose} 至 \eqref{eq:thermaltrace} 中用控制收敛，因为 $\nu=0$ 附近 $K_{\nu}^{*}$ 趋于零并有一致的指数衰减界。
+由此固定积分常数并证得式 \eqref{eq:spectrum}。
+\end{proof}

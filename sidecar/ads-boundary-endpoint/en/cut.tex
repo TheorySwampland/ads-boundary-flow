@@ -1,0 +1,112 @@
+\section{Comparison on an inherited cut}\label{sec:cut}
+
+\subsection{What the trace fixes}
+
+Use the following regional hypothesis.
+At each regulator the same UV cut variables, projections, sector weights and gluing measure are used throughout the flow.
+For the endpoints, an open angular evolution with period $2\pi$ included in its generator sews to the unnormalized smooth ball.
+In a reflection sewing frame this means
+\begin{equation}\label{eq:sew}
+ T_{B}=\exp(-K^{\mathrm{un}}_{B})\ge 0,\qquad
+ \tau(T_{B})=|Z_{B}|,\qquad
+ \varrho_{B}=\frac{T_{B}}{\tau(T_{B})}.
+\end{equation}
+Here $\tau$ is the inherited trace. Any permitted overall framing phase is removed.
+A phase that affects relative sector amplitudes must be kept in the sewing.
+Positivity, the choice of regional algebra, and the recovery of this particular amplitude are part of the hypothesis.
+No hemisphere is independently normalized.
+
+For a state with density $p$ write $S_{\tau}(p)=-\tau(p\log p)$.
+We use the support of the density in logarithms and require finite terms at the regulator, or a common finite approximation on which the identities below hold.
+Writing $E_{B}=\tau(\varrho_{B}K^{\mathrm{un}}_{B})$ gives the exact relation
+\begin{equation}\label{eq:thermal}
+ S_{\tau}(\varrho_{B})=E_{B}+\log|Z_{B}|,
+ \qquad [E]-[S_{\tau}(\varrho)]=-\Delta F .
+\end{equation}
+The first equality follows from $-\log\varrho_{B}=K^{\mathrm{un}}_{B}+\log|Z_{B}|$.
+The second is read after the relative operations of \eqref{eq:target}, applied linearly to the entire identity.
+Curvature contact contributions must be assigned consistently on both sides.
+Rescaling $T_{B}$ by a positive scalar would leave $\varrho_{B}$ unchanged and shift $E_{B}$ by a scalar. This explains why \eqref{eq:sew} needs the original amplitude.
+
+\subsection{Sectors and the trace convention}
+
+\begin{lemma}\label{lem:block}
+Suppose the two states on an extended regulated cut have the form
+\begin{equation*}
+ \rho_{\mathrm{ext}}=\bigoplus_{\alpha}p_{\alpha}\rho_{\alpha}\otimes
+ \frac{\mathbf{1}_{d_{\alpha}}}{d_{\alpha}},
+ \qquad
+ \sigma_{\mathrm{ext}}=\bigoplus_{\alpha}q_{\alpha}\sigma_{\alpha}\otimes
+ \frac{\mathbf{1}_{d_{\alpha}}}{d_{\alpha}} .
+\end{equation*}
+The multiplicities are common, each inner density has trace one, and $\operatorname{supp}\rho_{\mathrm{ext}}\subseteq\operatorname{supp}\sigma_{\mathrm{ext}}$. Then
+\begin{equation}\label{eq:block}
+ D(\rho_{\mathrm{ext}}\Vert\sigma_{\mathrm{ext}})
+ =\sum_{\alpha}p_{\alpha}\log\frac{p_{\alpha}}{q_{\alpha}}
+ +\sum_{\alpha}p_{\alpha}D(\rho_{\alpha}\Vert\sigma_{\alpha}).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The logarithm in a block has three contributions, $\log p_{\alpha}$, $\log\rho_{\alpha}$ and $-\log d_{\alpha}$.
+The last cancels between the logarithms. Tracing the remaining two gives \eqref{eq:block}, omitting blocks with $p_{\alpha}=0$.
+The extra entropy $\sum_{\alpha}p_{\alpha}\log d_{\alpha}$ is accompanied by exactly the same extra expectation of the reference modular Hamiltonian.
+\end{proof}
+
+Arbitrary gauge and matter correlations can occur inside the blocks. The classical relative entropy of their weights survives.
+In particular the formula does not justify projecting away sectors, and an extension to continuous labels needs the common regulated limit.
+
+It is useful to remove a fixed central term $\Xi$ from the two energy calculations together.
+This term records a choice of where to place a cut weight.
+It may depend on the cut and regulator but is the same operator for both states compared on that cut.
+Set
+\begin{equation}\label{eq:center}
+ \begin{aligned}
+ \bar{S}(p)&=S_{\tau}(p)-\langle\Xi\rangle_{p},&
+ \bar{E}_{B}&=E_{B}-\langle\Xi\rangle_{\varrho_{B}},\\
+ \bar{M}(R)&=\delta_{\gamma}\langle K_{\UV,R}-\Xi\rangle,&
+ \ell_{p}(t)&=\log\tau\bigl(p^{1+t}e^{t\Xi}\bigr).
+ \end{aligned}
+\end{equation}
+In particular $\ell_{p}(0)=0$ and $\ell_{p}'(0)=-\bar{S}(p)$ by spectral calculus.
+For a fixed positive invertible central weight $W$ the replacements
+\begin{equation*}
+ \tau'(\cdot)=\tau(W\,\cdot),\qquad
+ p'=W^{-1}p,\qquad T'_{B}=W^{-1}T_{B},\qquad
+ \Xi'=\Xi+\log W
+\end{equation*}
+leave $\tau(T_{B})$, the three barred quantities and every $\ell_{p}(t)$ unchanged.
+Indeed both generators gain $\log W$, while in the trace moment the factors $W$, $W^{-1-t}$ and $W^{t}$ cancel.
+For the extension in Lemma~\ref{lem:block} use $\Xi_{\alpha}=\log d_{\alpha}$ with the ordinary extended trace.
+One can equally use $\Xi=0$ on the block algebra with the correspondingly transformed angular operator.
+A physical change in a sector probability cannot be absorbed by this convention.
+
+\subsection{The comparison identity}
+
+At finite regulators form
+\begin{equation}\label{eq:moment}
+ \begin{aligned}
+ b_{R}(t)&=\Secant\bigl(\ell_{\rho_{R}}(t)-\ell_{\sigma_{R}}(t)\bigr)
+              -[\ell_{\varrho}(t)],\\
+ k_{R}&=\Secant\bar{M}(R)-[\bar{E}] .
+ \end{aligned}
+\end{equation}
+The operator $\Secant$ acts only on radii, before subtracting the round endpoint difference.
+The logarithms compare positive real powers of regulated densities. They need no choice of a continuation from integer powers.
+
+\begin{theorem}[Comparison identity]\label{thm:identity}
+With the trace and regional assumptions above,
+\begin{equation}\label{eq:identity}
+ \boxed{\quad \Delta F+\Secant D(R)=k_{R}+b_{R}'(0) .\quad}
+\end{equation}
+At finite cutoff $\Delta F$ denotes the regulated logarithm.
+The same equality holds for the combined relative finite parts under compatible linear subtraction.
+\end{theorem}
+\begin{proof}
+Equations \eqref{eq:relative} and \eqref{eq:thermal} still hold with bars, since each central term cancels locally.
+The derivative of $b_{R}$ in \eqref{eq:moment} is $-\Secant\delta_{\gamma}\bar{S}(R)+[\bar{S}(\varrho)]$ at zero.
+Adding $k_{R}$ gives $\Secant D(R)-[F]$.
+\end{proof}
+
+No separate limit of a divergent term is inferred here.
+In particular, convergence of the left side does not justify differentiating a limit of moments on the right.
+Sections~\ref{sec:energy}--\ref{sec:improvement} evaluate $k_{R}$ under local hypotheses, and Section~\ref{sec:criterion} gives a sufficient condition on $b_{R}$.

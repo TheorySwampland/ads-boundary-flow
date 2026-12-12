@@ -1,0 +1,126 @@
+\begin{summary}
+考虑 $\AdS_{4}$ 中的边界重整化群流，固定体理论与反德西特半径。以零锥相对熵的普适端点差 $\cQ\le0$ 为输入，将它与球面配分函数之比的对数的实有限部分作比较。
+用径向平均计算体模能量，无须假定未经减除的零锥积分收敛。所得端点系数恰为重整化双曲体积的负值。
+在比较视界荷、外表面响应及扇区缝合之后，一条恒等式把余下的问题归结为切割态的对数矩之差在一阶处的斜率。
+在文中规定的响应与缝合条件下，一阶附近的单侧估计给出 $\Delta F=F_{\UV}-F_{\IR}\ge-\cQ\ge0$。双侧控制则给出两种降幅相等。
+这些条件涉及区域态的构造，尚不能由光滑球面数据对任意流一概推出。标量算例进一步分离出曲率改进项对比较的贡献。
+\end{summary}
+
+\section{两种端点观测量}\label{sec:endpoint}
+
+即使体作用量固定，改变边界条件也可能改变整个反德西特空间的真空应力。
+考察一次角演化就能看出困难所在。若未归一化的角演化缝合成球面振幅，熵便同时包含振幅的对数和角生成元的期望值。
+沿流计算相对熵时，两次取期望用的却都是紫外真空的模生成元。要从熵的排序推出配分函数不等式，必须先比较这两种能量差。
+
+Bason、Copetti、Di Pietro、Ji 与 Komatsu 为非共形体理论提出了 AdS 自由能，并在 $\AdS_{2}$ 证明了边界流的相应结果 \cite{Bason}。本文研究文献 \cite{Atlas} 明确规定的四维相对量。
+连接两种比较的系数已经可以从下面的公式看出。考虑半径为 $R$ 的圆盘，记庞加莱坐标中沿流的体应力径向混合分量为 $f(z)$，两端值为 $c_{\UV}$ 和 $c_{\IR}$。
+消去零锥体荷 $H$ 的周长项后得到
+\begin{equation}\label{eq:average}
+ \Average H(R)=-\frac{V_{4}}{R}\int_{0}^{R}\bigl(f(z)-c_{\UV}\bigr)\dif z,
+ \qquad \Average=1-R\partial_{R},\qquad V_{4}=\frac{4\pi^{2}L^{4}}{3}.
+\end{equation}
+这里的 $\Average H$ 先在固定径向截断下作用 $\Average$，随后取极限。
+红外值为 $-V_{4}(c_{\IR}-c_{\UV})$。圆球上的角荷也含有同一个 $V_{4}$。
+定理~\ref{thm:endpoint} 给出完整比较的判据。
+一个有用的特例如下。取 $1+t$ 阶迹矩的对数，计算沿流的变化，用两个半径消去周长项，再扣除相应的角向端点差。
+若对某个 $t\downarrow0$ 的序列，每个给定阶数的余量在移除截断并取红外极限后都趋于零，则在下文给出的能量与缝合条件下，只要余量的二阶导数在零附近有一致上界，就足以判定符号。
+这样便把局域应力计算与区域态的谱问题分开了。
+
+\subsection{固定体理论及其边界流}
+
+取 $L>0$。在洛伦兹 $\AdS_{4}$ 的万有覆盖上固定紫外完备、幺正、局域且在此背景上稳定的理论，设它有到 $H^{4}_{L}$ 的反射正欧氏延拓。
+半径 $L$、所有体质量与耦合、曲率耦合及改进项、背景接触项、全局扇区和自旋数据均保持不变。
+不引入体形变或动力学引力，也不要求存在平直空间真空。
+在边界不动点以有限个厄米标量扰动出发，
+\begin{equation}\label{eq:flow}
+ \delta I=\sum_{j}\lambda_{j}\int \dif^{3}y\,\widehat{\mathcal{O}}_{j}(y),
+ \qquad \Delta_{j}<3 .
+\end{equation}
+并包括所有诱生边界耦合。额外的三维局域场须属于最初的体边联合系统。边界描述无需有单独守恒的应力张量。
+不包括从边缘相关算符出发的流。
+
+两端 $B_{\UV},B_{\IR}$ 保持连通 AdS 等距群，各有唯一不变真空、重数有限的离散边界径向谱及有限非零的重整化球面振幅。
+排除未固定的真空混合、连续真空简并和共形对称性自发破缺。精确边缘耦合的取值属于端点数据。
+端点由圆 $S^{3}$ 及其光滑共形代表上的完整重整化真空泛函与源泛函认定，包含双曲体空间的贡献。
+单位算符、测度、空配边和缝合的约定，连同一切已有定义的全局数据，都从同一紫外轨迹继承。
+由此保留涌现的拓扑因子，禁止独立缩放任一端点，或人为增删扇区。非共形流上允许局域的真空与曲率减除。
+
+\subsection{相对实有限部分}
+
+采用固有长度为 $a$ 的局域协变调节器及圆球的测地定义函数 $w$，
+\begin{equation}\label{eq:round}
+ \dif s^{2}=\frac{L^{2}}{w^{2}}
+ \left[\dif w^{2}+\left(1-\frac{w^{2}}{4}\right)^{2}\dif\Omega_{3}^{2}\right],
+ \qquad \epsilon\le w\le 2.
+\end{equation}
+下文一律记 $[X]=X_{\IR}-X_{\UV}$。自由能降幅取相反的次序，
+\begin{equation}\label{eq:target}
+ \Delta F=-[F]=
+ \FP_{\epsilon\downarrow0}\Ren_{a\downarrow0}
+ \left(-\log\left|\frac{Z_{B_{\UV}}(a,\epsilon)}{Z_{B_{\IR}}(a,\epsilon)}\right|\right).
+\end{equation}
+先在固定 $\epsilon$ 时移除固有长度调节器。只假定相对有限部分存在，记号不要求单独定义绝对体自由能。
+按文献 \cite[式 (1)--(3)]{Bason} 的约定，公共球面减除在取差时抵消，边界维数为三时符号为正。
+先对全部扇区求和，再取模以得到对数的实部。逐扇区先取模通常会改变结果。
+
+式 \eqref{eq:target} 中的两步减除均须局域协变。
+端点处允许的方案变化是背景源、曲率、调节面的外曲率及有限阶协变导数的多项式，系数光滑依赖于固定的无量纲参数，并保持 Ward 恒等式和幺正欧氏实性条件。
+在算符源与背景规范场源为零时，相对泛函的实部对任意光滑变换 $\widehat{h}\mapsto e^{2\sigma}\widehat{h}$ 不变，$L$ 与体参数不随 Weyl 变换而变。
+只要求这一共形类及其固定的双曲填充。
+
+\begin{lemma}\label{lem:scheme}
+在上述约定下，允许的几何反项不能使 $\Delta F$ 平移一个有限实常数。
+\end{lemma}
+\begin{proof}
+固定的体反项相消，其中包括带规定边界补项的欧拉项。
+圆截断面的体积因子为 $L^{3}\epsilon^{-3}(1-\epsilon^{2}/4)^{3}$，混合指标的外曲率为单位矩阵乘以 $L^{-1}(1+\epsilon^{2}/4)/(1-\epsilon^{2}/4)$。
+内禀曲率、其缩并以及这些混合张量的法向导数都有偶次展开，因为作用于标量的法向导数为 $-L^{-1}\epsilon\partial_{\epsilon}$。
+不变张量的切向导数为零。积分后的幂为 $\epsilon^{-3+2j}$，不会产生 $\epsilon^{0}$ 项。
+
+极限球面没有独立可调的外曲率源。圆球上不为零的内禀度量多项式在此化成曲率的幂。
+其积分随半径按 $3-2j$ 次幂缩放，任何组合都不能给出非零的不变常数。
+特别地，$L^{-3}\int\sqrt{\widehat{h}}$ 与 $L^{-1}\int\sqrt{\widehat{h}}\,\widehat{\mathcal{R}}$ 均违反 Weyl 恒等式。
+宇称奇的引力 Chern--Simons 接触项歧义为纯虚数 \cite[第 1 节]{GGK}，在式 \eqref{eq:target} 中消失。
+\end{proof}
+
+非局域泛函、$\widehat{\mathcal{R}}^{3/2}$ 和不具协变源反项解释的显式定义函数幂均在允许范围之外。
+改变动力学边界相互作用会改变理论。
+引理只限制几何方案自由度，并未给出动力学算符在移动截断面上的期望值展开。
+
+\subsection{熵不可逆性输入}
+
+在同一边界圆盘的零锥上比较流动理论的真空 $\rho_{R}$ 与紫外真空 $\sigma_{R}$。
+以 $\delta_{\gamma}$ 表示在固定 $R$ 时流态减紫外态。在共同调节下，若 $\operatorname{supp}\rho_{R}\subseteq\operatorname{supp}\sigma_{R}$，则
+\begin{equation}\label{eq:relative}
+ \begin{aligned}
+ D(R)&=D(\rho_{R}\Vert\sigma_{R})=M(R)-\delta_{\gamma}S(R),\\
+ M(R)&=\delta_{\gamma}\langle K_{\UV,R}\rangle,\qquad K_{\UV,R}=-\log\sigma_{R}.
+ \end{aligned}
+\end{equation}
+沿用文献 \cite{Atlas} 列入基线的熵端点排序 \cite[第 5.3、7 节]{CST}。
+在三维边界上，令紫外参考值为零，普适端点差的符号为
+\begin{equation}\label{eq:input}
+ \cQ=\mathcal{F}_{\mathrm{ent},\IR}-\mathcal{F}_{\mathrm{ent},\UV}\le 0 .
+\end{equation}
+本文以这一符号为输入。
+文献 \cite{CST} 的 PDF 版式 (5.16)、(5.19)--(5.21) 确定了 $\Average D=D-RD'$ 的约定。\footnote{该文式 (4.25) 最右端的端点顺序，与按式 (4.4)、(4.24) 取流态减紫外态之差再代入式 (4.26) 所得的顺序相反。本文依照式 (5.19) 的定义和式 (5.21) 的符号确定次序。}
+该文第 7 节末段把相对熵普适项的不可逆性推广到有边界流的一般 AdS 理论，未计算有质量体理论的能量修正，也未将之与式 \eqref{eq:target} 等同。
+应用式 \eqref{eq:input} 时，须保证它针对正在比较的区域构造。
+本文不另证不可逆性，也不通过相减两个无穷大的相对熵来断定有限部分的凸性。
+
+抽取常数时用两个半径处的差。记号 $\Secant X(R)$ 始终表示在同一调节器下取此差。
+\begin{lemma}\label{lem:secant}
+若 $X$ 局部绝对连续，则
+\begin{equation}\label{eq:secant}
+ \Secant X(R):=2X(R)-X(2R)=2R\int_{R}^{2R}\frac{\Average X(r)}{r^{2}}\dif r .
+\end{equation}
+若 $\Average X$ 趋于 $q$，则 $\Secant X$ 也趋于 $q$。若已有 $X(R)=bR+q+o(1)$，无须对余项求导也可得后一结论。
+\end{lemma}
+\begin{proof}
+对 $(X(r)/r)'=-\Average X(r)/r^{2}$ 积分即得。所得权重为正且积分为一。具有仿射渐近式的情形直接相减即可。
+\end{proof}
+
+因此，下文采用的输入形式是在共同局域减除后 $\lim_{R\to\infty}\Secant D(R)=\cQ$。
+即使 $D$ 本身没有未经减除的极限，周长发散 $b(a,\delta)R$ 仍会精确抵消。这里 $\delta$ 指庞加莱径向截断，有别于式 \eqref{eq:round} 的 $\epsilon$。
+所有零锥量都先在固定 $\delta$ 时移除 $a$，再在半径固定时移除 $\delta$，最后才令 $R$ 趋于无穷。
+若熵输入的某种实现不容许这种减除，便需另行论证。

@@ -1,0 +1,222 @@
+\section{Evaluation of the scalar thermal trace}\label{sec:spectrum}
+
+This appendix gives a spectral proof of \eqref{eq:spectrum}. In particular, the factor $-2\pi$ that converts a transverse density into a finite part must survive a cutoff that also restricts the radial coordinate.
+
+\subsection{Radial problem and relative density}
+
+Use the metric of the AdS Rindler wedge \cite[Sec.~2]{Sugishita},
+\begin{equation*}
+ \dif s^{2}=L^{2}\left(-(r^{2}-1)\dif t^{2}
+   +\frac{\dif r^{2}}{r^{2}-1}+r^{2}\dif s^{2}_{H^{2}}\right),
+ \qquad r=\coth u,\qquad 0<u<\infty .
+\end{equation*}
+The unit $H^{2}$ harmonics have eigenvalue $k^{2}+1/4$ for $-\nabla^{2}$ and measure $k\tanh(\pi k)\dif k/(2\pi)$ per unit area \cite{CH}.
+Writing a mode as $e^{-i\omega t}Y_{k}\psi(u)/r$ reduces the Klein--Gordon equation to $P\psi=\omega^{2}\psi$ on $L^{2}(\dif u)$, where
+\begin{equation}\label{eq:radial}
+ P=-\partial_{u}^{2}+\frac{\nu^{2}-1/4}{\sinh^{2}u}
+                      +\frac{k^{2}+1/4}{\cosh^{2}u}.
+\end{equation}
+At zero both Frobenius solutions are square integrable, and infinity is limit point.
+The self-adjoint realizations $P_{\pm}$ select the pure branch $u^{1/2\pm\nu}$ at zero, setting the coefficient of the other branch to zero \cite[Chap.~9]{Teschl}.
+For $s>0$ write $H_{\pm}(s;u,v)$ for their heat kernels.
+
+\begin{lemma}\label{lem:resolvent}
+For fixed $k\ge0$ the difference $H_{-}-H_{+}$ is pointwise nonnegative. For almost every $s>0$,
+\begin{equation}\label{eq:density}
+ \begin{aligned}
+ \int_{0}^{\infty}(H_{-}-H_{+})(s;u,u)\dif u
+   &=\int_{0}^{\infty}e^{-s\omega^{2}}
+         \bigl(K_{\nu}^{*}(k-\omega)+K_{\nu}^{*}(k+\omega)\bigr)\dif\omega,\\
+ K_{\nu}^{*}(x)&=\frac{\sin(\pi\nu)}{2\bigl(\cosh(\pi x)+\cos(\pi\nu)\bigr)} .
+ \end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $\omega=ip$ with $p>0$ and $y=\tanh^{2}u$.
+For each choice of sign let $a_{\pm}=(1\pm\nu+p+ik)/2$, $b_{\pm}=(1\pm\nu+p-ik)/2$, $c_{\pm}=1\pm\nu$.
+Substitution in \eqref{eq:radial} gives the left solution of $(P+p^{2})\phi=0$ with unit leading coefficient,
+\begin{equation*}
+ \phi_{\pm}=y^{1/4\pm\nu/2}(1-y)^{p/2}
+ {}_{2}F_{1}(a_{\pm},b_{\pm};c_{\pm};y).
+\end{equation*}
+Its series has positive coefficients after the prefactors are removed.
+The connection formula at $y=1$ gives the coefficient of $e^{pu}$ as
+\begin{equation}\label{eq:jost}
+ A_{\pm}(p)=2^{-p}
+       \frac{\Gamma(1\pm\nu)\Gamma(p)}{\Gamma(a_{\pm})\Gamma(b_{\pm})}>0 .
+\end{equation}
+This follows also for integral $p$ by Euler transformation followed by Gauss summation, since $c_{\pm}-a_{\pm}-b_{\pm}=-p$.
+Take the right solution $w\sim e^{-pu}$, positive by reduction of order using $\phi_{+}\int_{u}^{\infty}\phi_{+}(v)^{-2}\dif v$.
+Use $W(f,g)=f'g-fg'$.
+Then $W_{\pm}=W(\phi_{\pm},w)=2pA_{\pm}$, and the Green kernels are $\phi_{\pm}(u_{<})w(u_{>})/W_{\pm}$.
+They give bounded inverses for all $p>0$ by square integrability at zero and exponential decay in $|u-v|$ in the tail. In particular $P_{\pm}\ge0$.
+The Wronskian $W(\phi_{+},\phi_{-})=2\nu$ gives the positive kernel difference
+\begin{equation*}
+ (P_{-}+p^{2})^{-1}-(P_{+}+p^{2})^{-1}
+       =\frac{2\nu}{W_{-}W_{+}}\,w\otimes w .
+\end{equation*}
+Both resolvents preserve nonnegative functions.
+Iteration and the strong limit of $(1+sP_{\pm}/n)^{-n}$ thus order the heat semigroups on nonnegative functions.
+Continuity of their interior kernels gives pointwise order.
+This use of positivity is an order of kernels, with no assumption of operator monotonicity of the exponential.
+
+For completeness, let a dot mean $\partial_{p^{2}}$.
+Then $\partial_{u}W(\dot{\phi}_{\pm},w)=\phi_{\pm}w$, and the Wronskian on the left vanishes at zero because the leading coefficient was fixed and $\nu<1$.
+At $u=T$ its ratio to $W_{\pm}$ equals
+$\partial_{p^{2}}\log A_{\pm}+(T+1/(2p))/(2p)+o(1)$.
+Indeed the growing solution has a relative correction tending exponentially to zero, also after differentiating with respect to $p$ up to polynomial factors in $T$.
+This follows by variation of constants in the exponentially decaying potential of \eqref{eq:radial}, or from the expansion at $y=1$.
+The common terms cancel, and integration gives
+\begin{equation}\label{eq:resolvent}
+ \Tr\bigl((P_{-}+p^{2})^{-1}-(P_{+}+p^{2})^{-1}\bigr)
+    =\frac{D_{k}(p)}{2p},\qquad
+ D_{k}(p)=\partial_{p}\log\frac{A_{-}(p)}{A_{+}(p)} .
+\end{equation}
+
+The common gamma factors cancel in this logarithmic derivative.
+The remaining digamma difference is holomorphic for $\operatorname{Re}p>0$, continuous on its closure and $O(1/|p|)$ at infinity for fixed $k$.
+The reflection formula $\psi(1-z)-\psi(z)=\pi\cot(\pi z)$ gives
+\begin{equation*}
+ \operatorname{Re}D_{k}(i\omega)
+   =\pi\bigl(K_{\nu}^{*}(k-\omega)+K_{\nu}^{*}(k+\omega)\bigr).
+\end{equation*}
+By the half-plane Poisson formula, $D_{k}(p)/(2p)$ for real $p>0$ is the integral of the sum of the two $K_{\nu}^{*}$ terms against $\dif\omega/(p^{2}+\omega^{2})$ on the positive axis.
+
+This is the Laplace transform in $s$ of the right side of \eqref{eq:density}.
+To see the same on the left, first compress to a compact interval in $0<u<\infty$.
+The continuous positive resolvents there have trace equal to the integral of the diagonal.
+The spectral theorem with nonnegative summands gives the Laplace transform of each compressed heat trace separately.
+Subtract and exhaust the half-line. The pointwise order just proved permits monotone convergence for the difference.
+Equation \eqref{eq:resolvent} and uniqueness of the Laplace transform finish the proof.
+\end{proof}
+
+
+\subsection{The correlated round cutoff}
+
+Let $h(\omega)$ be the entropy of a Bose oscillator and let $g_{\nu}$ be the transverse integral of the relative spectral density,
+\begin{equation}\label{eq:bose}
+ \begin{aligned}
+ h(\omega)&=\frac{2\pi|\omega|}{e^{2\pi|\omega|}-1}
+                       -\log(1-e^{-2\pi|\omega|}),\\
+ g_{\nu}(\omega)&=\frac{1}{2\pi}(f_{0}*K_{\nu}^{*})(\omega),
+ \qquad f_{0}(k)=k\tanh(\pi k) .
+ \end{aligned}
+\end{equation}
+The convolution is on the real line. Evenness of $f_{0}$ accounts for the two terms of \eqref{eq:density}.
+For fixed $0<\nu<1$ the kernel decays exponentially, so $g_{\nu}(\omega)=O(1+|\omega|)$.
+The logarithmic singularity of $h$ is integrable and the tail decays exponentially.
+
+\begin{lemma}\label{lem:trace}
+The integrated relative thermal entropy per unit transverse area is finite and positive.
+Its round finite part in the prescription of Section~\ref{sec:scalar} is
+\begin{equation}\label{eq:thermaltrace}
+ S^{\mathrm{sp}}_{-+}=-2\pi\int_{0}^{\infty}g_{\nu}(\omega)h(\omega)\dif\omega .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For $x>0$ the function $h(\sqrt{x})$ tends to zero at infinity and satisfies
+\begin{equation*}
+ -\partial_{x}h(\sqrt{x})=2\pi^{2}\sum_{m\ge1}m e^{-2\pi m\sqrt{x}},\qquad
+ e^{-b\sqrt{x}}=\frac{b}{2\sqrt{\pi}}\int_{0}^{\infty}
+            s^{-3/2}e^{-b^{2}/(4s)}e^{-sx}\dif s\quad(b>0).
+\end{equation*}
+The second formula is a Gaussian integral.
+Integration in $x$ up to infinity thus expresses $h(\sqrt{x})$ as a positive mixture of heat kernels with an absolutely continuous measure in $s$.
+Integrate the diagonal heat-kernel difference of Lemma~\ref{lem:resolvent} against this measure and the transverse spectral measure. The result is a nonnegative radial density $j_{\nu}(u)$.
+Tonelli's theorem and \eqref{eq:density} give
+\begin{equation*}
+ \int_{0}^{\infty}j_{\nu}(u)\dif u
+       =\int_{0}^{\infty}g_{\nu}(\omega)h(\omega)\dif\omega\in(0,\infty).
+\end{equation*}
+This also justifies removing a common short-time cutoff at fixed ball radius.
+
+In the Euclidean embedding, $\cosh x=r\cosh v$ for transverse distance $v$ on the unit $H^{2}$ from the angular axis chosen as origin.
+Indeed the hyperboloid time component is $Lr\cosh v$ and the rotating two-plane has radius $L\sqrt{r^{2}-1}$.
+The available transverse area at $u$ is therefore $2\pi(C\tanh u-1)_{+}$.
+For $u_{c}=\operatorname{arccoth}C$, the localized trace divided by $2\pi$ equals
+\begin{equation*}
+ C\int_{0}^{\infty}\tanh u\,j_{\nu}(u)\dif u
+ -\int_{0}^{\infty}j_{\nu}(u)\dif u
+ +\int_{0}^{u_{c}}(1-C\tanh u)j_{\nu}(u)\dif u .
+\end{equation*}
+The first term has no constant in $\epsilon$. The last term is bounded between zero and $\int_{0}^{u_{c}}j_{\nu}(u)\dif u=o(1)$ by integrability. This proves \eqref{eq:thermaltrace}.
+\end{proof}
+
+
+\subsection{Fourier evaluation}
+
+\begin{lemma}\label{lem:evaluation}
+The integral in \eqref{eq:thermaltrace} has the value \eqref{eq:spectrum}.
+The transverse convolution also admits the formula
+\begin{equation}\label{eq:g}
+ g_{\nu}(\omega)=
+ \frac{2\nu\omega\sinh(2\pi\omega)
+        +(\omega^{2}+1/4-\nu^{2})\sin(2\pi\nu)}
+ {4\pi\bigl(\cosh(2\pi\omega)+\cos(2\pi\nu)\bigr)} .
+\end{equation}
+At $\nu=1/2$ this is $\omega\coth(\pi\omega)/(4\pi)$ with its continuous value at zero.
+\end{lemma}
+\begin{proof}
+Take $\widehat{f}(q)=\int_{\RR}e^{-iqx}f(x)\dif x$.
+The transforms needed are
+\begin{equation}\label{eq:transform}
+ \begin{aligned}
+ \widehat{K_{\nu}^{*}}(q)&=\frac{\sinh(\nu q)}{\sinh q},&
+ \widehat{f}_{0}(q)&=\partial_{q}\operatorname{pv}\frac{1}{\sinh(q/2)},\\
+ \widehat{h}(q)&=\frac{\pi}{q}\coth(q/2)-\frac{\pi}{2\sinh^{2}(q/2)},&
+ \widehat{h}(0)&=\pi/3 .
+ \end{aligned}
+\end{equation}
+For the first, translate the contour down by $2i$ when $q>0$.
+The two residues at $-i(1\mp\nu)$ give $e^{-(1-\nu)q}-e^{-(1+\nu)q}$ after multiplication by $-2\pi i$.
+Divide by $1-e^{-2q}$ and use evenness.
+For the second, the transform of $\pi/\cosh^{2}(\pi x)$ is $q/\sinh(q/2)$ by the beta integral with $y=e^{2\pi x}$.
+This determines the transform of $\tanh(\pi x)$ as $-i\operatorname{pv}(1/\sinh(q/2))$ by oddness. Multiplication by $x$ gives the derivative in \eqref{eq:transform}.
+For the last, integrate the exponential series of $h$ termwise. Absolute integrability of the sum follows at $q=0$.
+The result is $8\pi\sum_{m\ge1}(2\pi m)^{2}/((2\pi m)^{2}+q^{2})^{2}$, which sums by differentiating the partial fractions of $\coth(q/2)$.
+
+Here $\operatorname{fp}$ in a Fourier integral means the constant term at a lower cutoff $q=\eta\downarrow0$.
+It comes from differentiating the principal value and is unrelated to the physical subtraction in \eqref{eq:target}.
+In particular
+\begin{equation*}
+ \widehat{g}_{\nu}(q)=-\frac{1}{8\pi}\operatorname{fp}
+                        \frac{\sinh(\nu q)}{\sinh^{3}(q/2)} .
+\end{equation*}
+There is no free delta term. Integration by parts on $|q|>\eta$ against a smooth test function produces only the compensating inverse power at the lower endpoints, by the odd Laurent series of $1/\sinh(q/2)$.
+For \eqref{eq:thermaltrace} one can pair the distribution $\widehat{f}_{0}$ with $\widehat{K_{\nu}^{*}}\widehat{h}$, a Schwartz function by \eqref{eq:transform}. Evenness gives
+\begin{equation}\label{eq:parseval}
+ S^{\mathrm{sp}}_{-+}=\frac{1}{8}\operatorname{fp}\int_{0}^{\infty}
+   \frac{\sinh(\nu q)}{\sinh^{3}(q/2)}
+   \left(\frac{\coth(q/2)}{q}-\frac{1}{2\sinh^{2}(q/2)}\right)\dif q .
+\end{equation}
+
+To evaluate it define for positive odd $m$ and $|\operatorname{Re}z|<m/2$
+\begin{equation*}
+ J_{m}(z)=\operatorname{fp}\int_{0}^{\infty}\sinh(zq)U_{m}(q)\dif q,\qquad
+ U_{m}(q)=\sinh^{-m}(q/2).
+\end{equation*}
+The local expansion at zero has only even powers.
+After subtracting its finitely many negative powers the integral is holomorphic in that strip by locally uniform domination.
+For $m=1$ expand in $e^{-q}$ to obtain $2z\sum_{n\ge0}((n+1/2)^{2}-z^{2})^{-1}=\pi\tan(\pi z)$.
+Since $4U_{m}''=m^{2}U_{m}+m(m+1)U_{m+2}$, integration by parts twice gives
+\begin{equation*}
+ J_{m+2}(z)=\frac{4z^{2}-m^{2}}{m(m+1)}J_{m}(z).
+\end{equation*}
+The boundary expressions at zero have only odd powers and hence no constant.
+The recurrence holds initially on the narrower strip. Holomorphic continuation gives, with removable poles filled in,
+\begin{equation}\label{eq:J}
+ J_{3}(z)=2\pi(z^{2}-1/4)\tan(\pi z),\qquad
+ J_{5}(z)=\frac{z^{2}-9/4}{3}J_{3}(z).
+\end{equation}
+Inverting $\widehat{g}_{\nu}$ gives $g_{\nu}(\omega)=-\operatorname{Re}J_{3}(\nu+i\omega)/(8\pi^{2})$, yielding \eqref{eq:g}.
+To differentiate \eqref{eq:parseval} use the same locally uniform subtractions and $U_{3}'=-3U_{3}\coth(q/2)/2$.
+One integration by parts, again with no endpoint constant, gives
+\begin{equation*}
+ \frac{\dif S^{\mathrm{sp}}_{-+}}{\dif\nu}
+ =\frac{\nu}{12}J_{3}(\nu)-\frac{1}{16}J_{5}'(\nu)
+ =-A'(\nu)+\frac{\dif}{\dif\nu}
+       \left(\frac{\nu^{2}-9/4}{4\nu}A'(\nu)\right).
+\end{equation*}
+All integrated terms vanish at $\nu=0$ by continuity. For the trace this follows directly from dominated convergence in \eqref{eq:bose}--\eqref{eq:thermaltrace}, since $K_{\nu}^{*}$ tends to zero and is uniformly exponentially bounded near $\nu=0$.
+This fixes the integration constant and proves \eqref{eq:spectrum}.
+\end{proof}

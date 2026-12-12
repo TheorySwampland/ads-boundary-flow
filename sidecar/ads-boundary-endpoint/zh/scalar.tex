@@ -1,0 +1,112 @@
+\section{标量场对能量修正的检验}\label{sec:scalar}
+
+对单个自由实标量场，记
+\begin{equation*}
+ \nu=\sqrt{9/4+m_{\mathrm{eff}}^{2}L^{2}},\qquad
+ 0<\nu<1,\qquad \Delta_{\pm}=3/2\pm\nu .
+\end{equation*}
+以维数为 $3-2\nu$ 的 $\widehat{\mathcal{O}}_{-}^{2}$ 作正耦合形变，流从备选量子化走向标准量子化。
+本节下标 $-+$ 表示备选减标准，次序与 $\Delta F$ 一致。
+相应的行列式已有计算 \cite[第 3 节]{GK}，\cite[表 I]{Bason}。
+正支导数为 $-\pi\nu(1-4\nu^{2})\tan(\pi\nu)/48$。备选支是在 $-\nu$ 处对同一个带符号谱参数的函数求值。
+两支相减，利用零点处两支重合，得
+\begin{equation}\label{eq:det}
+ A(\nu)=F_{-}-F_{+}
+     =\frac{\pi}{24}\int_{0}^{\nu}u(1-4u^{2})\tan(\pi u)\dif u>0 .
+\end{equation}
+$u=1/2$ 处的两次变号相互抵消，取可去极限得 $A'(1/2)=1/12$。
+这一族的符号可以独立于定理~\ref{thm:endpoint} 确定。这里要检验的是熵常数与 $-A$ 究竟相差多少。
+
+\subsection{局域计算}
+
+取重合点时，传播子之差有限。在庞加莱坐标中，对欧氏边界动量的模 $p$，两个格林核为
+\begin{equation*}
+ \mathcal{G}_{\pm}(p;z,z')=\frac{(zz')^{3/2}}{L^{2}}
+ I_{\pm\nu}(p z_{<})K_{\nu}(p z_{>}) .
+\end{equation*}
+其中 $z_{<}$ 与 $z_{>}$ 分别为两个宗量中较小和较大者。边界衰减与内部正则性固定两个解，贝塞尔函数的朗斯基行列式给出单位源的归一化。
+用 $I_{-\nu}-I_{\nu}=2\sin(\pi\nu)K_{\nu}/\pi$，在 $z=z'$ 处对差值按 $\dif^{3}p/(2\pi)^{3}$ 积分，得
+\begin{equation}\label{eq:coincident}
+ \begin{aligned}
+ v_{-+}&=\langle\phi^{2}\rangle_{-}-\langle\phi^{2}\rangle_{+}
+ =\frac{\sin(\pi\nu)}{\pi^{3}L^{2}}\int_{0}^{\infty}y^{2}K_{\nu}(y)^{2}\dif y\\
+ &=\frac{(1-4\nu^{2})\tan(\pi\nu)}{32\pi L^{2}}
+ =\frac{L^{2}}{\nu V_{4}}A'(\nu).
+ \end{aligned}
+\end{equation}
+求积分时，两次代入表示式
+$K_{\nu}(y)=\tfrac{1}{2}(y/2)^{\nu}\int_{0}^{\infty}s^{-\nu-1}e^{-s-y^{2}/(4s)}\dif s$。
+高斯矩给出 $\Gamma(3/2+\nu)$。将余下两个变量换成它们的和以及第一个变量所占的比例，得到 $\Gamma(3/2-\nu)B(3/2,3/2)$。
+再用 $B(3/2,3/2)=\pi/8$ 及伽马函数反射公式即得所示结果。
+
+两支的体接触项相同。对 $\phi^{2}$ 作用 $\mdwhtsquare$，由波动方程及 $v_{-+}$ 为常数得 $\langle(\nabla\phi)^{2}\rangle_{-+}=-m_{\mathrm{eff}}^{2}v_{-+}$。
+由不变性，导数张量等于其迹的四分之一乘以度量。
+用式 \eqref{eq:scalarstress} 和命题~\ref{st:scalar} 的视界荷，得
+\begin{equation}\label{eq:energytest}
+ \begin{aligned}
+ c_{-+}&=-\frac{m_{0}^{2}}{4}v_{-+},\qquad
+ Q_{\mathcal{H},-+}=-4\pi^{2}\kappa L^{2}v_{-+},\\
+ -V_{4}c_{-+}+Q_{\mathcal{H},-+}
+ &=\frac{V_{4}m_{\mathrm{eff}}^{2}}{4}v_{-+}
+   =\frac{\nu^{2}-9/4}{4\nu}A'(\nu).
+ \end{aligned}
+\end{equation}
+
+\subsection{独立的热谱计算}
+
+先确定熵的处方，以便无须对复制配分函数求导就能检验上式。
+在完整的 AdS 林德勒楔上，取角逆温度 $2\pi$，考虑两个玻色熵算符之差的空间对角核。
+差值采用附录~\ref{sec:spectrum} 的公共热核表示，再把迹限制到测地球并取有限部分。
+这里局域化的是固定算符的迹。若用边界墙改变其定义域，就涉及另一种调节。
+
+\begin{theorem}[标量谱恒等式]\label{thm:scalar}
+在上述处方中，记两种热谱的熵之差为 $S^{\mathrm{sp}}_{-+}$，则
+\begin{equation}\label{eq:spectrum}
+ \boxed{\quad S^{\mathrm{sp}}_{-+}
+ =-A(\nu)+\frac{\nu^{2}-9/4}{4\nu}A'(\nu) .\quad}
+\end{equation}
+这里的 $S^{\mathrm{sp}}_{-+}$ 是熵差，要与相对熵 $D$ 区分。
+\end{theorem}
+\begin{proof}
+引理~\ref{lem:resolvent} 计算径向谱密度。引理~\ref{lem:trace} 在对横向谱积分后确定局域热迹的有限部分。
+引理~\ref{lem:evaluation} 的求值只用到式 \eqref{eq:det} 的积分，从而得到式 \eqref{eq:spectrum}。
+\end{proof}
+
+因此式 \eqref{eq:spectrum} 的第二项与含改进项的式 \eqref{eq:energytest} 一致。
+当 $\nu=1/2$、$\kappa=1/6$、$m_{0}=0$ 时，这一项完全来自视界，并且
+\begin{equation*}
+ S^{\mathrm{sp}}_{-+}(1/2)=-\frac{1}{12}-\frac{\zeta(3)}{8\pi^{2}} .
+\end{equation*}
+为求 $A(1/2)$，将式 \eqref{eq:det} 对 $\log\cos(\pi u)$ 分部积分，再对 $\log(2\cos(\pi u))$ 作阿贝尔求和的余弦级数展开。
+常数项与 $1-12u^{2}$ 的乘积积分为零，且
+$\int_{0}^{1/2}u^{2}\cos(2\pi n u)\dif u=(-1)^{n}/(4\pi^{2}n^{2})$，故得到 $\zeta(3)/(8\pi^{2})$。
+在非共形算例 $\nu=3/4$，有 $A\simeq0.04233682$、$S^{\mathrm{sp}}_{-+}\simeq-0.11136595$。
+两个数的量值不同，直接显示了漏掉能量项的后果。
+
+文献 \cite[式 (49)、第 3.2 节及脚注 2]{MST} 的平面复制表达式含有 $u\tan(\pi u)$ 的积分，在 $1/2$ 处有极点。
+该文对低维适用性的保留在此十分重要。以上正则结果针对指定的热迹，不对该复制处方中的极限交换作断言。
+
+\begin{fact}
+取 $n$ 个初始均为备选量子化、改进项相同且固定的全同独立标量场。只引入无导数边界耦合 $\tfrac{1}{2}\widehat{\mathcal{O}}^{T}B\widehat{\mathcal{O}}$，其中 $B=B^{T}\succeq0$ 的秩为 $r$。同一计算给出
+\begin{equation}\label{eq:rank}
+ \Delta F=rA(\nu),\qquad
+ S^{\mathrm{sp}}_{\UV}-S^{\mathrm{sp}}_{\IR}=rS^{\mathrm{sp}}_{-+}.
+\end{equation}
+事实上，正交转动在保持高斯体测度和二点核不变的同时将 $B$ 对角化。
+每个正本征值使一个通道转为标准量子化，合计 $r$ 个通道。每个零本征值对应的通道不变。
+对行列式作乘积、对振子熵求和便得式 \eqref{eq:rank}。当 $r>0$ 时降幅严格为正。
+此约化用到了质量相同的条件。若质量互异，对角化 $B$ 的转动未必保持质量矩阵不变。
+\end{fact}
+
+\subsection{适用范围}
+
+本文只使用熵输入中的端点排序。
+定理~\ref{thm:endpoint} 说明怎样结合局域能量计算与区域态矩的控制，得到实不等式 \eqref{eq:result}。
+光滑球面上的收敛并未给出式 \eqref{eq:variance} 中方差之差的界，也未固定完整的开角演化插入，或排除第~\ref{sec:wall} 节的边界层。
+标量谱恒等式检验了端点处的能量系数，不能由此对任意相互作用轨迹确立上述假设。
+
+端点与沿流球面函数的区别具有物理内容。
+在标量算例中，整个 $0<\nu<1$ 区间都满足式 \eqref{eq:det}，但文献 \cite[第 VI.1 节]{Scardino} 指定处方中的多项式减除仅在 $\nu\le\sqrt{37/13}/2$ 时能得到单调函数。
+另一个三球面插值量可以在红外端点之前回升 \cite{Santoni}。
+文献 \cite[第 4.3 节]{Abate} 考察的体形变与内部球域改变了研究对象。
+本文不主张沿流球面函数单调，也不主张条件不等式严格成立或给出取等分类。

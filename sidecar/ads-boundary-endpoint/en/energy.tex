@@ -1,0 +1,133 @@
+\section{From a null cone to a round ball}\label{sec:energy}
+
+The local calculation uses a definite representation of the two generators after the central convention in \eqref{eq:center} is fixed.
+In the interior we assume the geometric stress charge of the UV generator on the null cone and the ordinary angular lapse insertion on the ball.
+We also specify the horizon and outer contributions. Such a representation concerns the generator of the regulated evolution, including contact terms \cite[Sec.~3.3 and App.~B]{Chen}.
+Identifying only its commutator with interior observables would leave its central and surface parts undetermined.
+
+\subsection{The radial stress}
+
+In Lorentzian Poincaré coordinates take
+\begin{equation*}
+ \dif s^{2}=\frac{L^{2}}{z^{2}}\bigl(\dif z^{2}-\dif t^{2}+\dif\symbf{x}^{2}\bigr),
+ \quad \symbf{x}\in\RR^{2},\qquad
+ r^{2}=z^{2}+|\symbf{x}|^{2},\qquad t=r-R .
+\end{equation*}
+Boundary Poincaré symmetry and bulk conservation give
+\begin{equation}\label{eq:stress}
+ \langle T^{z}{}_{z}\rangle=f(z),\qquad
+ \langle T^{a}{}_{b}\rangle=h(z)\delta^{a}_{b},\qquad
+ f'-\frac{3}{z}(f-h)=0 .
+\end{equation}
+Indeed the radial divergence is $\partial_{z}f-4f/z+(f+3h)/z$.
+This is the stress entering the UV modular insertion evaluated in the flowing state.
+We require its two limits to be the corresponding invariant stresses of the same bulk theory, $\langle T^{\mu}{}_{\nu}\rangle_{B}=c_{B}\delta^{\mu}_{\nu}$.
+There is no trace-free assumption.
+
+Let $k$ be the null tangent $\partial_{t}+\partial_{r}$ at fixed $v=z/r$ and azimuth $\varphi$.
+On the cone the disk Killing field, null surface element and stress contraction are
+\begin{equation*}
+ \xi=\frac{2\pi}{R}r(R-r)k,\qquad
+ \dif\Sigma^{\mu}=k^{\mu}\frac{L^{2}}{z^{2}}r^{2}\dif v\,\dif\varphi\,\dif r,\qquad
+ T_{kk}=\frac{L^{2}z}{3r^{2}}f'(z).
+\end{equation*}
+We suppress expectation brackets on the last quantity.
+The constant UV reference stress has zero null contraction.
+Using $\dif v=\dif z/r$ at fixed $r$ and integrating $R-r$ over $z\le r\le R$ gives, with $z\ge\delta$,
+\begin{equation}\label{eq:bulk}
+ H_{\delta}(R)=\frac{V_{4}}{2R}\int_{\delta}^{R}
+             \frac{f'(z)}{z}(R-z)^{2}\dif z .
+\end{equation}
+
+\begin{lemma}\label{lem:bulk}
+For $f$ locally absolutely continuous on $(0,\infty)$ with finite endpoint limits $c_{\UV}$ and $c_{\IR}$, one has
+\begin{equation}\label{eq:fixed}
+ \Average H_{\delta}(R)=-\frac{V_{4}}{R}\int_{\delta}^{R}
+                         \bigl(f(z)-f(\delta)\bigr)\dif z .
+\end{equation}
+Both $\Average H_{\delta}$ and $\Secant H_{\delta}$ tend to $-V_{4}[c]$ as $\delta\downarrow0$ followed by $R\to\infty$. Their UV limits after removal of $\delta$ are zero.
+\end{lemma}
+\begin{proof}
+At fixed $\delta$, the upper endpoint in \eqref{eq:bulk} contributes zero.
+The scale operator takes $(R-z)^{2}/R$ to $-2z(1-z/R)$, so the result is
+\begin{equation*}
+ -V_{4}\int_{\delta}^{R}(1-z/R)f'(z)\dif z
+ =V_{4}(1-\delta/R)f(\delta)-\frac{V_{4}}{R}\int_{\delta}^{R}f(z)\dif z .
+\end{equation*}
+This proves \eqref{eq:fixed}. On compact intervals of positive radii the cutoff limit is uniform and gives \eqref{eq:average}.
+For every $Z<R$ the error in replacing the mean of $f$ by $c_{\IR}$ is at most
+\begin{equation*}
+ \frac{1}{R}\int_{0}^{Z}|f(z)-c_{\IR}|\dif z
+ +\sup_{z\ge Z}|f(z)-c_{\IR}| .
+\end{equation*}
+Let $R$ and then $Z$ tend to infinity. At small $R$ use the supremum of $|f-c_{\UV}|$ on $(0,R)$.
+Equation \eqref{eq:secant} gives the assertions for $\Secant$.
+\end{proof}
+
+For example, a term $z^{\alpha}$ near zero with $0<\alpha\le 1$ makes the raw integral divergent.
+The lemma still applies and even allows convergence to the IR constant as slow as $1/\log z$.
+It imposes no extra upper bound on the dimensions in \eqref{eq:flow} and establishes no finiteness assertion for unsubtracted relative entropy.
+
+\subsection{Round angular energy}
+
+Set $w=2e^{-x}$ and write the sphere metric as
+\begin{equation*}
+ \dif\Omega_{3}^{2}=\dif\theta^{2}+\sin^{2}\theta\,\dif\tau^{2}
+                         +\cos^{2}\theta\,\dif\varphi^{2},
+ \qquad 0\le\theta\le\frac{\pi}{2},\qquad \tau,\varphi\ \bmod 2\pi .
+\end{equation*}
+Here $\tau$ is an angular coordinate. The lapse is $N=L\sinh x\sin\theta$.
+The three-volume element of an angular slice is $L^{3}\sinh^{2}x\cos\theta\,\dif x\,\dif\theta\,\dif\varphi$.
+With $x_{c}=\log(2/\epsilon)$ and $C=\cosh x_{c}=\epsilon^{-1}+\epsilon/4$, one obtains
+\begin{equation}\label{eq:volume}
+ \begin{aligned}
+ 2\pi\int_{\Sigma_{\epsilon}}N\dif V_{\Sigma}
+   &=2\pi^{2}L^{4}\int_{0}^{x_{c}}\sinh^{3}x\dif x
+     =2\pi^{2}L^{4}\left(\frac{C^{3}}{3}-C+\frac{2}{3}\right),\\
+ |\mathcal{H}_{\epsilon}|&=2\pi L^{2}\int_{0}^{x_{c}}\sinh x\dif x
+     =2\pi L^{2}(C-1).
+ \end{aligned}
+\end{equation}
+The bifurcation surface $\mathcal{H}$ is at $\theta=0$.
+Odd powers of $C$ have no constant term. The finite volume is $V_{4}$ and the finite area is $-2\pi L^{2}$.
+The invariant mixed stress gives Lorentzian energy density $-c_{B}$, so the round bulk term from this profile is $-V_{4}[c]$.
+This agrees with Lemma~\ref{lem:bulk}. A physical cutoff may disturb the profile, which is why Section~\ref{sec:wall} treats the regulated stress separately.
+
+\subsection{Horizon extraction}
+
+On the disk bifurcation surface $r=R$ the azimuthally integrated area is $2\pi L^{2}R\,\dif z/z^{2}$.
+Consider a local horizon density whose flow-minus-UV expectation is a finite sum $\sum_{n=0}^{m} a_{n}(z)(z/R)^{2n}$.
+The powers describe contractions of a radial tensor with the plane normal to the surface.
+For example a scalar charge uses only $n=0$.
+Such an expansion is a hypothesis on the local terms, with the same coefficients in the angular and null prescriptions. It does not represent an arbitrary entropy functional.
+
+\begin{lemma}\label{lem:horizon}
+Suppose the $a_{n}$ are continuous with finite limits at both ends, $a_{0}(0)=0$, $a_{0}(\infty)=[q]$, and $a_{n}(0)=a_{n}(\infty)=0$ for $n\ge1$.
+Then either extraction, $\Average$ or $\Secant$, applied to
+\begin{equation*}
+ Q_{\delta}(R)=2\pi L^{2}\sum_{n=0}^{m}J_{n,\delta}(R),
+ \qquad J_{n,\delta}(R)=R^{1-2n}\int_{\delta}^{R}z^{2n-2}a_{n}(z)\dif z ,
+\end{equation*}
+gives the infrared value $-2\pi L^{2}[q]$ in the prescribed order of limits.
+This is precisely the difference of the angular finite parts for invariant densities $q_{B}$.
+\end{lemma}
+\begin{proof}
+Direct differentiation gives $\Average J_{n,\delta}=2nJ_{n,\delta}-a_{n}(R)$.
+For $n=0$ the lower endpoint drops out identically. For $n\ge1$ the cutoff limit of $J_{n,\delta}$ is
+\begin{equation*}
+ \int_{0}^{1}v^{2n-2}a_{n}(Rv)\dif v
+ \ \longrightarrow\ \frac{a_{n}(\infty)}{2n-1}=0
+ \qquad (R\to\infty).
+\end{equation*}
+Boundedness gives dominated convergence. Removal of $\delta$ in the projected expressions is uniform on compact intervals of positive radii.
+Use \eqref{eq:secant} for $\Secant$ and \eqref{eq:volume} for the angular area.
+\end{proof}
+
+Two qualifications concern the ends of the horizon.
+First, the same round answer holds if the excess of the regulated relative density over $[q]$, in the coordinate $u=\cosh x$, is $g(u/C)+r_{\epsilon}(u)$ with continuous $g$, $g(0)=0$ and $\int_{1}^{C}|r_{\epsilon}|\dif u=o(1)$.
+Indeed the extra integral is $C\int_{0}^{1}g(v)\dif v+o(1)$, with zero finite part.
+Second, a term supported on the horizon circle is a different integral.
+On the round ball a density $d_{0}+o(\epsilon)$ times $2\pi L\sinh x_{c}$ has zero finite part.
+On the cone a bounded density independent of $R$ times $2\pi L\sqrt{R^{2}-\delta^{2}}/\delta$ is a perimeter plus $O(\delta/R)$ at fixed radius.
+More generally complement symmetry excludes a term linear in the signed extrinsic curvature of the circle for a pure state with a symmetric local prescription \cite{CHMY}.
+An uncancelled circle constant or a nonlocal term must be kept in \eqref{eq:identity}.
