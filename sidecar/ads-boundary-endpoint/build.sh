@@ -6,11 +6,7 @@ export TZ=UTC SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1
 mkdir -p .aux output/pdf
 
 compile_document() {
-    if [ -n "${TEX_LOCK:-}" ]; then
-        lockf -k "$TEX_LOCK" nice -n 12 latexmk "$@"
-    else
-        latexmk "$@"
-    fi
+    latexmk "$@"
 }
 
 if [ "$#" -eq 0 ]; then
