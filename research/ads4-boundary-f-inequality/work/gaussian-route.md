@@ -23,7 +23,7 @@ A(\nu):=F_--F_+
 =\frac{\pi}{24}\int_0^\nu du\,u(1-4u^2)\tan(\pi u).
 \]
 
-The normalization is the real relative finite part used by the problem, rather than either absolute bulk partition function. The common bulk subtraction cancels. In [Bason et al., arXiv:2512.18392v1](https://arxiv.org/abs/2512.18392v1), the free-scalar table gives the derivative of each branch as \(-\pi\nu(1-4\nu^2)\tan(\pi\nu)/48\), so the alternate-minus-standard difference has the factor above. See the [local source](../input/arxiv-2512.18392v1/source/DraftPRL.tex), lines 475–486. The same determinant follows from the boundary kernel in [Giombi–Klebanov, arXiv:1409.1937v4, Section 3](https://arxiv.org/html/1409.1937v4).
+The normalization is the real relative finite part used by the problem, rather than either absolute bulk partition function. The common bulk subtraction cancels. In [Bason et al., arXiv:2512.18392v1](https://arxiv.org/abs/2512.18392v1), the free-scalar table gives the derivative of each branch as \(-\pi\nu(1-4\nu^2)\tan(\pi\nu)/48\), so the alternate-minus-standard difference has the factor above. See the [local source](../input/arxiv-2512.18392v1/README.md), lines 475–486. The same determinant follows from the boundary kernel in [Giombi–Klebanov, arXiv:1409.1937v4, Section 3](https://arxiv.org/html/1409.1937v4).
 
 There is no pole at \(\nu=1/2\):
 

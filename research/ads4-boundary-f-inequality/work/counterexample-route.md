@@ -110,7 +110,7 @@ Changing the split between \(m_0^2\) and \(\xi\) at fixed \(m_{\mathrm{eff}}^2\)
 
 Metric variations away from that background can nevertheless change stress-tensor improvements and curvature-contact terms on a replica cone. This is a diagnostic for an overly quick entropy/free-energy identification; it is not a mechanism for changing the target \(\Delta F\). A new \(K\phi^2\) boundary completion cannot be added silently: if it changes the total regulated boundary action or physical boundary condition, the premise of equal determinants fails. Likewise, varying \(\xi\) along a trajectory is forbidden by the fixed-bulk hypothesis.
 
-The supplied [Bason et al. source](../input/arxiv-2512.18392v1/source/DraftPRL.tex), its discussion of stress-tensor improvement and supplemental double-trace section, is directly relevant to this distinction.
+The supplied [Bason et al. source](../input/arxiv-2512.18392v1/README.md), its discussion of stress-tensor improvement and supplemental double-trace section, is directly relevant to this distinction.
 
 ## Gaussian and topological candidate
 

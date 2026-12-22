@@ -27,7 +27,7 @@ Here the regions are AdS causal wedges of boundary disks, compared on a common n
 
 Then \(\mathscr C_D'(R)=-R D''(R)\leq0\). If the ultraviolet limit is zero and the infrared limit equals \(-\Delta F\), the proposed inequality follows. No positivity assumption about a subtracted finite part of \(D\) is needed.
 
-The input's [entropic reference](../input/arxiv-2303.16935v2/source/draftv9.tex), Section 7, supplies the generic-AdS entropic direction. Its identification with the prescribed partition-function constant is the additional issue being investigated here. The route notes [entropic-bridge.md](entropic-bridge.md) and [entropic-uv.md](entropic-uv.md) derive the stress and subtraction terms.
+The input's [entropic reference](../input/arxiv-2303.16935v2/README.md), Section 7, supplies the generic-AdS entropic direction. Its identification with the prescribed partition-function constant is the additional issue being investigated here. The route notes [entropic-bridge.md](entropic-bridge.md) and [entropic-uv.md](entropic-uv.md) derive the stress and subtraction terms.
 
 ## Angular quantization
 

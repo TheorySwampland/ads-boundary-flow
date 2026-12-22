@@ -6,7 +6,7 @@ The later [algebraic QNEC analysis](algebraic-qnec.md) makes an important logica
 
 ## Source and scope
 
-The baseline is [Casini, Salazar Landea and Torroba, arXiv:2303.16935v2](../input/arxiv-2303.16935v2/source/draftv9.tex), especially Sections 2.2, 5.2, 5.3 and 7. Their boundary-dimension-three inequality is
+The baseline is [Casini, Salazar Landea and Torroba, arXiv:2303.16935v2](../input/arxiv-2303.16935v2/README.md), especially Sections 2.2, 5.2, 5.3 and 7. Their boundary-dimension-three inequality is
 
 \[
 S_{\rm rel}''(R)\geq0.

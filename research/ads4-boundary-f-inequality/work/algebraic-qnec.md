@@ -66,7 +66,7 @@ s=s_0-\frac{L^2}{r\sin^2\theta}.
 
 Converting affine convexity to variations of the radial cut produces the kernel combination $r S_{12}+2\delta S_1$ used in [the ultraviolet note](entropic-uv.md). Boundary Lorentz invariance supplies the independent kernel identity needed for $S_{\rm rel}''(R)\geq0$.
 
-One must retain the off-diagonal input as well: convexity along every nonnegative profile does not by itself imply that every off-diagonal kernel entry is positive. The standard proof uses SSA together with the ultraviolet vacuum Markov property, or equivalently the cancellation of the corresponding modular-Hamiltonian SSA combination. The broad generic-AdS statement in [arXiv:2303.16935v2, Section 7](../input/arxiv-2303.16935v2/source/draftv9.tex) is the baseline for that step. The new HST theorem strengthens the convexity ingredient; it is not, on its own, an arbitrary-cut Markov theorem.
+One must retain the off-diagonal input as well: convexity along every nonnegative profile does not by itself imply that every off-diagonal kernel entry is positive. The standard proof uses SSA together with the ultraviolet vacuum Markov property, or equivalently the cancellation of the corresponding modular-Hamiltonian SSA combination. The broad generic-AdS statement in [arXiv:2303.16935v2, Section 7](../input/arxiv-2303.16935v2/README.md) is the baseline for that step. The new HST theorem strengthens the convexity ingredient; it is not, on its own, an arbitrary-cut Markov theorem.
 
 ## Normality and infinite relative entropy
 

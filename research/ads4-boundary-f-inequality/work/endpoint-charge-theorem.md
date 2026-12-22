@@ -20,7 +20,7 @@ This is a physics proof using the standard local-QFT and regulator meaning of th
 
 ## Accepted input
 
-The local [Casini–Salazar Landea–Torroba source](../input/arxiv-2303.16935v2/source/draftv9.tex), Section 5.3, obtains the ordering of the three-dimensional endpoint charge from the universal relative-entropy term. Section 7 explicitly extends irreversibility of universal relative-entropy terms to generic fixed-bulk QFTs in AdS using nonexpanding causal horizons. Its generic-AdS paragraph does not compute the round partition-function charge. That computation is the task here.
+The local [Casini–Salazar Landea–Torroba source](../input/arxiv-2303.16935v2/README.md), Section 5.3, obtains the ordering of the three-dimensional endpoint charge from the universal relative-entropy term. Section 7 explicitly extends irreversibility of universal relative-entropy terms to generic fixed-bulk QFTs in AdS using nonexpanding causal horizons. Its generic-AdS paragraph does not compute the round partition-function charge. That computation is the task here.
 
 The accepted statement is endpoint irreversibility, not merely the differential inequality \(D''(R)\geq0\). In particular, its endpoint charge is the fixed-point entropy contribution together with the complete modular-energy contribution, in the regional construction used along the flow. Requiring another infrared entropy-convergence theorem after accepting that endpoint statement would repeat part of the baseline. If only a bare differential inequality were accepted instead, the scope would be different and the older convergence discussion would again apply.
 
